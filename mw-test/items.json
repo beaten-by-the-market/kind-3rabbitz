@@ -1,8 +1,68 @@
 {
  "items": [
   {
+   "id": "kosdaq-disclosure-ch1",
+   "name": "ch1 제1장 총칙"
+  },
+  {
    "id": "kosdaq-disclosure-ch2",
-   "name": "코스닥시장 공시규정 제2장 신고의무사항"
+   "name": "ch2 제2장 공시의무"
+  },
+  {
+   "id": "kosdaq-disclosure-ch3",
+   "name": "ch3 제3장 자율공시 사항"
+  },
+  {
+   "id": "kosdaq-disclosure-ch4",
+   "name": "ch4 제4장 불성실공시"
+  },
+  {
+   "id": "kosdaq-disclosure-ch5",
+   "name": "ch5 제5장 상장법인 관리"
+  },
+  {
+   "id": "kosdaq-disclosure-ch6",
+   "name": "ch6 제1장 통칙"
+  },
+  {
+   "id": "kosdaq-disclosure-ch7",
+   "name": "ch7 제2장 기업성장집합투자증권 상장법인의 공시의무"
+  },
+  {
+   "id": "kosdaq-disclosure-ch8",
+   "name": "ch8 제3장 불성실공시"
+  },
+  {
+   "id": "kosdaq-disclosure-ch9",
+   "name": "ch9 제4장 기업성장집합투자증권 상장법인 관리"
+  },
+  {
+   "id": "kosdaq-disclosure-ch10",
+   "name": "ch10 제1장 총칙"
+  },
+  {
+   "id": "kosdaq-disclosure-ch11",
+   "name": "ch11 제2장 전자문서의 작성 및 제출"
+  },
+  {
+   "id": "kosdaq-disclosure-ch12",
+   "name": "ch12 제1장 총칙"
+  },
+  {
+   "id": "kosdaq-disclosure-ch13",
+   "name": "ch13 제2장 집합투자업자등의 의결권행사 내용의 공시"
+  },
+  {
+   "id": "kosdaq-disclosure-ch14",
+   "name": "ch14 제3장 불성실공시"
+  },
+  {
+   "id": "kosdaq-disclosure-ch15",
+   "name": "ch15 제5편 보칙"
+  },
+  {
+   "id": "kosdaq-disclosure-addenda",
+   "name": "addenda 부칙"
   }
  ]
 }

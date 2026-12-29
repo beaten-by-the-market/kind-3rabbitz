@@ -1,0 +1,73 @@
+{
+ "elements": [
+  {
+   "id": "note-ch14",
+   "type": "normal",
+   "content": "시험용 book입니다. KRX 법무포털의 코스닥시장 공시규정을 옮긴 사본이며 효력이 없습니다.",
+   "option": {
+    "alias": "note-ch14"
+   }
+  },
+  {
+   "id": "71",
+   "type": "heading2",
+   "content": "제71조(불성실공시 유형)",
+   "option": {
+    "alias": "71"
+   }
+  },
+  {
+   "id": "71-t0",
+   "type": "normal",
+   "content": "거래소는 집합투자업자등이 제68조의 규정에서 정하는 공시사항을 해당 공시기한 이내에 공시하지 아니한 경우에는 이를 불성실공시로 본다. <small>&lt;개정 2009. 1. 28., 2013. 2. 22.&gt;</small>"
+  },
+  {
+   "id": "71-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 삭제 <small>&lt;2013. 2. 22.&gt;</small></span>",
+   "option": {
+    "alias": "71-0-1"
+   }
+  },
+  {
+   "id": "71-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 삭제 <small>&lt;2013. 2. 22.&gt;</small></span>",
+   "option": {
+    "alias": "71-0-2"
+   }
+  },
+  {
+   "id": "71-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 삭제 <small>&lt;2013. 2. 22.&gt;</small></span>",
+   "option": {
+    "alias": "71-0-3"
+   }
+  },
+  {
+   "id": "72",
+   "type": "heading2",
+   "content": "제72조(불성실공시 사실의 공표)",
+   "option": {
+    "alias": "72"
+   }
+  },
+  {
+   "id": "72-1",
+   "type": "normal",
+   "content": "① 거래소는 집합투자업자등이 제71조의 규정에 의한 불성실공시를 한 경우에는 그 사실과 경위 등을 공표한다. <small>&lt;개정 2009. 1. 28., 2012. 4. 18.&gt;</small>",
+   "option": {
+    "alias": "72-1"
+   }
+  },
+  {
+   "id": "72-2",
+   "type": "normal",
+   "content": "② 제1항에 따라 거래소가 집합투자업자등의 불성실공시 사실을 공표하는 경우에는 불성실공시 사실과 경위 등을 증권시장지에 불성실공시를 한 날부터 5일간, 전자공시매체에 1월간 각각 게재한다. <small>&lt;개정 2009. 1. 28., 2012. 4. 18.&gt;</small>",
+   "option": {
+    "alias": "72-2"
+   }
+  }
+ ]
+}

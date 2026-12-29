@@ -1,0 +1,139 @@
+{
+ "elements": [
+  {
+   "id": "note-ch12",
+   "type": "normal",
+   "content": "시험용 book입니다. KRX 법무포털의 코스닥시장 공시규정을 옮긴 사본이며 효력이 없습니다.",
+   "option": {
+    "alias": "note-ch12"
+   }
+  },
+  {
+   "id": "ch12-amend",
+   "type": "normal",
+   "content": "<small>제4편 [개정 2009. 1. 28.,2026. 3. 4.]</small>"
+  },
+  {
+   "id": "63",
+   "type": "heading2",
+   "content": "제63조(목적)",
+   "option": {
+    "alias": "63"
+   }
+  },
+  {
+   "id": "63-t0",
+   "type": "normal",
+   "content": "이 편은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제87조\">제87조</a>제8항, <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제112조\">제112조</a>제7항, <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제186조\">제186조</a>제2항의 규정에 의하여 집합투자업자·신탁업자 및 투자회사등(이하 \"집합투자업자등\"이라 한다)가 코스닥시장상장법인에 대한 의결권 행사내용을 공시함에 있어 필요한 사항을 규정함을 목적으로 한다. <small>&lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "64",
+   "type": "heading2",
+   "content": "제64조(정의)",
+   "option": {
+    "alias": "64"
+   }
+  },
+  {
+   "id": "64-1",
+   "type": "normal",
+   "content": "① 이 편에서 \"집합투자업자\"라 함은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제8조\">제8조</a>제4항의 규정에 의한 집합투자업자를 말한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "64-1"
+   }
+  },
+  {
+   "id": "64-2",
+   "type": "normal",
+   "content": "② 이 편에서 \"투자회사등\"이라 함은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제182조\">제182조</a>제1항의 규정에 의한 투자회사등을 말한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "64-2"
+   }
+  },
+  {
+   "id": "64-3",
+   "type": "normal",
+   "content": "③ 이 편에서 \"공시책임자\"라 함은 상근이사(투자회사등의 경우에는 법인이사를 말한다) 또는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제401조의2\">제401조의2</a>제1항제3호의 규정에 해당하는 상근 자로서 해당 집합투자업자등을 대표하여 공시를 담당하는 자를 말한다. 다만, 「<a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">채무자회생및파산에관한법률</a>」에 의한 회생절차개시신청을 하였거나 회생절차개시가 결정된 법인의 경우에는 <a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">동법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률/제74조\">제74조</a>의 규정에 의한 관리인 또는 <a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">동법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률/제85조\">제85조</a>의 규정에 의한 보전관리인을 공시책임자로 본다. <small>&lt;개정 2008. 9. 12., 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "64-3"
+   }
+  },
+  {
+   "id": "64-4",
+   "type": "normal",
+   "content": "④ 이 편에서 \"불성실공시\"라 함은 집합투자업자등이 관련 법규 및 이 편의 규정에 의한 공시사항을 성실히 이행하지 아니하는 것을 말한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "64-4"
+   }
+  },
+  {
+   "id": "64-5",
+   "type": "normal",
+   "content": "⑤ 이 편에서 \"의결권공시대상법인\"이라 함은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제87조\">제87조</a>제7항의 규정에 의한 의결권공시대상법인 중 코스닥시장상장법인을 말한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "64-5"
+   }
+  },
+  {
+   "id": "65",
+   "type": "heading2",
+   "content": "제65조(공시의무의 성실이행등)",
+   "option": {
+    "alias": "65"
+   }
+  },
+  {
+   "id": "65-1",
+   "type": "normal",
+   "content": "① 집합투자업자등은 관련 법규 및 이 편의 규정에 의한 공시사항을 자발적으로 성실히 공시하여야 한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "65-1"
+   }
+  },
+  {
+   "id": "65-2",
+   "type": "normal",
+   "content": "② 집합투자업자등은 제1항의 공시사항을 공시하기 이전에는 동 내용이 코스닥시장에 풍문 또는 보도 등으로 누설되거나 유포되지 않도록 하여야 한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "65-2"
+   }
+  },
+  {
+   "id": "66",
+   "type": "heading2",
+   "content": "제66조(신고 및 서류제출방법)",
+   "option": {
+    "alias": "66"
+   }
+  },
+  {
+   "id": "66-t0",
+   "type": "normal",
+   "content": "집합투자업자등이 이 편의 규정에 의하여 거래소에 공시하여야 할 사항은 제2편의 규정에 의한 전자문서의 방법으로 제출하여야 한다. 다만, 거래소가 불가피하다고 인정하는 경우에는 우편·인편 또는 모사전송의 방법으로 제출할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "67",
+   "type": "heading2",
+   "content": "제67조(공시책임자의 지정)",
+   "option": {
+    "alias": "67"
+   }
+  },
+  {
+   "id": "67-1",
+   "type": "normal",
+   "content": "① 집합투자업자등은 해당 회사를 대표하여 공시를 담당할 공시책임자(정·부 각각 1인)를 지정하여야 한다. 이 경우 투자회사등은 해당 회사의 법인이사 외에 해당 회사가 업무위탁계약을 체결한 집합투자업자, 신탁업자, 투자매매업자·투자중개업자,일반사무관리회사 중에서 적합하다고 인정하는 회사의 담당자를 공시책임자 부로 지정할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "67-1"
+   }
+  },
+  {
+   "id": "67-2",
+   "type": "normal",
+   "content": "② 집합투자업자등은 제1항의 규정에 의하여 공시책임자를 지정하거나 변경하는 경우에는 해당 공시책임자가 공시를 성실하게 이행하겠다는 내용의 서류를 첨부하여 이를 지체없이 거래소에 문서로 통보하여야 한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "67-2"
+   }
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "elements": [
+  {
+   "id": "note-ch3",
+   "type": "normal",
+   "content": "시험용 book입니다. KRX 법무포털의 코스닥시장 공시규정을 옮긴 사본이며 효력이 없습니다.",
+   "option": {
+    "alias": "note-ch3"
+   }
+  },
+  {
+   "id": "ch3-amend",
+   "type": "normal",
+   "content": "<small>제3장 &lt;개정 2005. 12. 23., 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "26",
+   "type": "heading2",
+   "content": "제26조(자율공시)",
+   "option": {
+    "alias": "26"
+   }
+  },
+  {
+   "id": "26-1",
+   "type": "normal",
+   "content": "① 코스닥시장상장법인은 제6조 규정에 의한 주요경영사항 이외에 회사의 경영·재산 및 투자자의 투자판단에 영향을 미칠 수 있다고 판단되는 세칙에서 정하는 사항의 발생 또는 결정이 있는 때에는 그 내용을 사유발생일 다음날까지 거래소에 신고할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "26-1"
+   }
+  },
+  {
+   "id": "26-2",
+   "type": "normal",
+   "content": "② 삭제 <small>&lt;2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "26-2"
+   }
+  },
+  {
+   "id": "26-t2",
+   "type": "normal",
+   "content": "[전문개정 2005. 12. 23.]"
+  },
+  {
+   "id": "26_2",
+   "type": "heading2",
+   "content": "제26조의2(풍문 또는 보도 등에 대한 해명)",
+   "option": {
+    "alias": "26_2"
+   }
+  },
+  {
+   "id": "26_2-1",
+   "type": "normal",
+   "content": "① 코스닥시장상장법인은 다음 각 호의 어느 하나에 해당하는 사항과 관련된 풍문 또는 보도 등에 대하여 해명하고자 하는 경우에는 그 내용을 거래소에 신고할 수 있다. 다만, 제10조제1항에 따른 조회공시를 요구받은 경우에는 그러하지 아니하다.",
+   "option": {
+    "alias": "26_2-1"
+   }
+  },
+  {
+   "id": "26_2-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제6조부터 제9조의2까지, 제12조, 제13조 및 제26조에서 정하는 사항</span>",
+   "option": {
+    "alias": "26_2-1-1"
+   }
+  },
+  {
+   "id": "26_2-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 그 밖에 코스닥시장상장법인의 주가 및 거래량에 영향을 미칠 수 있다고 인정되는 사항</span>",
+   "option": {
+    "alias": "26_2-1-2"
+   }
+  },
+  {
+   "id": "26_2-2",
+   "type": "normal",
+   "content": "② 제11조는 제1항에 따른 신고에 관하여 준용한다.",
+   "option": {
+    "alias": "26_2-2"
+   }
+  },
+  {
+   "id": "26_2-3",
+   "type": "normal",
+   "content": "③ 제1항의 풍문 또는 보도 등에 대한 해명과 관련하여 대상법인, 신고시한 및 해명대상 풍문 또는 보도 등의 범위 등 필요한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "26_2-3"
+   }
+  },
+  {
+   "id": "26_2-t5",
+   "type": "normal",
+   "content": "[본조신설 2015. 7. 22.]"
+  }
+ ]
+}

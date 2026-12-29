@@ -1,0 +1,805 @@
+{
+ "elements": [
+  {
+   "id": "note-ch7",
+   "type": "normal",
+   "content": "시험용 book입니다. KRX 법무포털의 코스닥시장 공시규정을 옮긴 사본이며 효력이 없습니다.",
+   "option": {
+    "alias": "note-ch7"
+   }
+  },
+  {
+   "id": "ch7-amend",
+   "type": "normal",
+   "content": "<small>제2장 [신설 2026. 3. 4.]</small>"
+  },
+  {
+   "id": "ch7-jeol-1",
+   "type": "heading1",
+   "content": "제1절 기업성장투자신탁수익증권 상장법인의 공시의무[신설 2026. 3. 4.]"
+  },
+  {
+   "id": "50_7",
+   "type": "heading2",
+   "content": "제50조의7(공시신고사항)",
+   "option": {
+    "alias": "50_7"
+   }
+  },
+  {
+   "id": "50_7-t0",
+   "type": "normal",
+   "content": "기업성장투자신탁수익증권 상장법인은 다음 각 호의 어느 하나에 해당하는 경우에는 그 사실 또는 결정의 내용을 각 호에 따른 기한까지 거래소에 신고하여야 한다. 이 경우 부득이한 사유로 세칙에서 정하는 바에 따라 신고한 경우에는 기한 내에 신고한 것으로 본다."
+  },
+  {
+   "id": "50_7-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 기업성장투자신탁이 투자한 자산(<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제81조\">제81조</a>제5항제4호에 따른 자산은 제외한다)에 관한 다음 각 목에 해당하는 사실이 발생한 경우 그 내용을 사유발생일 다음 날까지 거래소에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_7-0-1"
+   }
+  },
+  {
+   "id": "50_7-0-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제241조의3\">제241조의3</a>제9항제1호와 관련하여 자산총액의 100분의 5를 초과하여 자산(조합등을 통해 투자한 경우를 포함한다. 이하 이 호에서 같다)을 해당 분기 중 취득·처분한 때</span>",
+   "option": {
+    "alias": "50_7-0-1-ga"
+   }
+  },
+  {
+   "id": "50_7-0-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 자산총액의 100분의 5를 초과하는 자산[법 제9조제15항제3호가목에 따른 자산(이하 \"상장주식\"이라 한다)은 제외한다]의 평가금액이 직전 평가일 대비 100분의 50 이상 변동한 때(다만, 직전 평가일 이후 해당 자산을 취득한 경우에는 취득한 시점의 평가금액 대비 100분의 50 이상 변동한 때)</span>",
+   "option": {
+    "alias": "50_7-0-1-na"
+   }
+  },
+  {
+   "id": "50_7-0-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 자산총액의 100분의 5를 초과하여 취득한 상장주식(조합등을 통해 투자한 경우를 포함한다)을 기존 보유수량 대비 100분의 20을 초과하여 해당 분기 중 추가취득하거나 일부 또는 전부 처분한 때</span>",
+   "option": {
+    "alias": "50_7-0-1-da"
+   }
+  },
+  {
+   "id": "50_7-0-1-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 자산총액의 100분의 5를 초과하여 취득한 주권비상장법인의 주식 등(<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제139조\">제139조</a>에 따른 증권으로서 조합등을 통해 투자한 경우를 포함한다)을 기존 보유수량 대비 100분의 10을 초과하여 해당 분기 중 추가취득하거나 일부 또는 전부 처분한 때</span>",
+   "option": {
+    "alias": "50_7-0-1-ra"
+   }
+  },
+  {
+   "id": "50_7-0-1-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 자산총액의 100분의 5를 초과하여 취득한 자산(다·라목의 자산은 제외한다)을 직전 평가일 기준 평가금액의 100분의 50을 초과하여 해당 분기 중 추가취득하거나 일부 또는 전부 처분한 때(다만, 직전 평가일 이후 해당 자산을 취득한 경우에는 취득한 시점의 평가금액 대비 100분의 50을 초과하여 해당 분기 중 추가취득하거나 일부 또는 전부 처분한 때)</span>",
+   "option": {
+    "alias": "50_7-0-1-ma"
+   }
+  },
+  {
+   "id": "50_7-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제241조의3\">제241조의3</a>제9항제2호와 관련하여 해당 기업성장투자신탁이 자산총액의 100분의 5를 초과하여 투자한 주투자대상기업(조합등을 통해 투자한 경우를 포함한다)에 관한 다음 각 목에 해당하는 사실이 확인된 경우에는 그 내용을 확인한 날의 다음 날까지 거래소에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_7-0-2"
+   }
+  },
+  {
+   "id": "50_7-0-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 발행한 어음 또는 수표가 부도로 되거나 은행과의 당좌거래가 정지 또는 금지된 때</span>",
+   "option": {
+    "alias": "50_7-0-2-ga"
+   }
+  },
+  {
+   "id": "50_7-0-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">채무자 회생 및 파산에 관한 법률</a>」에 따른 회생절차개시 또는 간이회생절차개시의 신청이 있은 때</span>",
+   "option": {
+    "alias": "50_7-0-2-na"
+   }
+  },
+  {
+   "id": "50_7-0-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 영업의 전부가 정지된 때</span>",
+   "option": {
+    "alias": "50_7-0-2-da"
+   }
+  },
+  {
+   "id": "50_7-0-2-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」<a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제517조\">제517조</a> 또는 그 밖의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 따른 해산사유가 발생한 때</span>",
+   "option": {
+    "alias": "50_7-0-2-ra"
+   }
+  },
+  {
+   "id": "50_7-0-2-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제81조의2\">제81조의2</a>제3항제2호가목의 주권상장법인으로서 다음의 어느 하나에 해당하는 때</span>",
+   "option": {
+    "alias": "50_7-0-2-ma"
+   }
+  },
+  {
+   "id": "50_7-0-2-ma-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 상장폐지된 때(신청에 따른 상장폐지는 제외한다)</span>",
+   "option": {
+    "alias": "50_7-0-2-ma-1"
+   }
+  },
+  {
+   "id": "50_7-0-2-ma-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「코넥스시장 상장규정」제28조제1항제11호에 따라 유가증권시장 또는 코스닥시장에 상장하기 위하여 상장폐지를 신청한 때</span>",
+   "option": {
+    "alias": "50_7-0-2-ma-2"
+   }
+  },
+  {
+   "id": "50_7-0-2-ba",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">바. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제81조의2\">제81조의2</a>제3항제2호나목의 주권상장법인으로서 다음 어느 하나에 해당하는 때</span>",
+   "option": {
+    "alias": "50_7-0-2-ba"
+   }
+  },
+  {
+   "id": "50_7-0-2-ba-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 상장폐지된 때(신청에 따른 상장폐지는 제외한다)</span>",
+   "option": {
+    "alias": "50_7-0-2-ba-1"
+   }
+  },
+  {
+   "id": "50_7-0-2-ba-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「코스닥시장 상장규정」 제54조제9호에 따른 이전상장을 위한 상장폐지를 신청한 때</span>",
+   "option": {
+    "alias": "50_7-0-2-ba-2"
+   }
+  },
+  {
+   "id": "50_7-0-2-sa",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">사. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제161조\">제161조</a>제1항제6호의 사항이 발생한 때</span>",
+   "option": {
+    "alias": "50_7-0-2-sa"
+   }
+  },
+  {
+   "id": "50_7-0-2-a",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">아. 「코넥스시장 상장규정」 제12조에 따른 신규상장신청을 한 때</span>",
+   "option": {
+    "alias": "50_7-0-2-a"
+   }
+  },
+  {
+   "id": "50_7-0-2-ja",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">자. 「코스닥시장 상장규정」 제5조에 따른 상장예비심사신청을 한 때</span>",
+   "option": {
+    "alias": "50_7-0-2-ja"
+   }
+  },
+  {
+   "id": "50_7-0-2-cha",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">차. 「유가증권시장 상장규정」 제21조에 따른 상장예비심사신청을 한 때</span>",
+   "option": {
+    "alias": "50_7-0-2-cha"
+   }
+  },
+  {
+   "id": "50_7-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 해당 기업성장투자신탁의 존립과 구조에 관한 다음 각 목에 해당하는 사실이 발생한 경우에는 그 내용을 사유발생일 다음 날까지 거래소에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_7-0-3"
+   }
+  },
+  {
+   "id": "50_7-0-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제182조\">제182조</a>제8항에 따라 변경등록을 한 때</span>",
+   "option": {
+    "alias": "50_7-0-3-ga"
+   }
+  },
+  {
+   "id": "50_7-0-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제188조\">제188조</a>제2항에 따른 신탁계약의 변경이 있은 때</span>",
+   "option": {
+    "alias": "50_7-0-3-na"
+   }
+  },
+  {
+   "id": "50_7-0-3-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제193조\">제193조</a>에 따라 합병을 한 때</span>",
+   "option": {
+    "alias": "50_7-0-3-da"
+   }
+  },
+  {
+   "id": "50_7-0-3-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제192조\">제192조</a>에 따라 신탁계약을 해지한 때</span>",
+   "option": {
+    "alias": "50_7-0-3-ra"
+   }
+  },
+  {
+   "id": "50_7-0-3-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제253조\">제253조</a>에 따른 금융위원회의 등록취소 처분을 받은 때</span>",
+   "option": {
+    "alias": "50_7-0-3-ma"
+   }
+  },
+  {
+   "id": "50_7-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 해당 기업성장투자신탁수익증권 상장법인에 관한 다음 각 목에 해당하는 사실이 발생한 경우에는 그 내용을 사유발생일 다음 날까지 거래소에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_7-0-4"
+   }
+  },
+  {
+   "id": "50_7-0-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 금융위원회로부터 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제420조\">제420조</a>에 따른 기업성장집합투자기구 운용을 위한 인가 취소처분을 받은 때</span>",
+   "option": {
+    "alias": "50_7-0-4-ga"
+   }
+  },
+  {
+   "id": "50_7-0-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 금융위원회로부터 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제420조\">제420조</a>에 따른 업무의 전부정지 처분을 받은 때</span>",
+   "option": {
+    "alias": "50_7-0-4-na"
+   }
+  },
+  {
+   "id": "50_7-0-4-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 금융위원회로부터 「여신전문금융업법」 제57조에 따른 업무의 전부정지를 명받은 때</span>",
+   "option": {
+    "alias": "50_7-0-4-da"
+   }
+  },
+  {
+   "id": "50_7-0-4-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 중소벤처기업부장관으로부터 「벤처투자 촉진에 관한 법률」 제49조에 따른 업무정지명령을 받은 때</span>",
+   "option": {
+    "alias": "50_7-0-4-ra"
+   }
+  },
+  {
+   "id": "50_7-0-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 해당 기업성장투자신탁과 관련한 다음 각 목에 해당하는 사실이 발생한 경우에는 그 내용을 사유발생일 다음 날까지 거래소에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_7-0-5"
+   }
+  },
+  {
+   "id": "50_7-0-5-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 수익자총회의 결과</span>",
+   "option": {
+    "alias": "50_7-0-5-ga"
+   }
+  },
+  {
+   "id": "50_7-0-5-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제242조\">제242조</a>에 따른 이익금의 분배에 관한 결정이 있는 때</span>",
+   "option": {
+    "alias": "50_7-0-5-na"
+   }
+  },
+  {
+   "id": "50_7-0-5-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 최근 회계기간의 말일을 기준으로 신탁원본액이 50억원 미만인 경우</span>",
+   "option": {
+    "alias": "50_7-0-5-da"
+   }
+  },
+  {
+   "id": "50_7-0-5-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제240조\">제240조</a>에 따라 회계감사인으로부터 감사보고서를 제출받은 때</span>",
+   "option": {
+    "alias": "50_7-0-5-ra"
+   }
+  },
+  {
+   "id": "50_7-0-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 제1호부터 제5호까지 이외에 해당 기업성장투자신탁수익증권 상장법인의 주가 또는 투자자의 투자판단에 중대한 영향을 미치거나 미칠 수 있는 사항으로서 세칙으로 정하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "50_7-0-6"
+   }
+  },
+  {
+   "id": "50_7-t39",
+   "type": "normal",
+   "content": "[신설 2026. 3. 4.]"
+  },
+  {
+   "id": "50_8",
+   "type": "heading2",
+   "content": "제50조의8(정기보고서 등의 제출)",
+   "option": {
+    "alias": "50_8"
+   }
+  },
+  {
+   "id": "50_8-t0",
+   "type": "normal",
+   "content": "기업성장투자신탁수익증권 상장법인은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제88조\">제88조</a>에 따른 자산운용보고서, <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제90조\">제90조</a>에 따른 영업보고서, <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제239조\">제239조</a>에 따른 결산서류를 법정제출기한내에 거래소에 제출하여야 한다."
+  },
+  {
+   "id": "50_8-t1",
+   "type": "normal",
+   "content": "[신설 2026. 3. 4.]"
+  },
+  {
+   "id": "50_9",
+   "type": "heading2",
+   "content": "제50조의9(조회공시)",
+   "option": {
+    "alias": "50_9"
+   }
+  },
+  {
+   "id": "50_9-1",
+   "type": "normal",
+   "content": "① 거래소는 제50조의7과 제50조의8에서 정하는 사항 중 중요한 사항으로서 풍문 또는 보도 등의 사실여부를 확인하기 위하여 기업성장투자신탁수익증권 상장법인에게 조회공시를 요구하고 공시매체를 통하여 해당 조회공시 요구사실과 그 내용을 공표한다.",
+   "option": {
+    "alias": "50_9-1"
+   }
+  },
+  {
+   "id": "50_9-2",
+   "type": "normal",
+   "content": "② 제1항에 따른 사실여부확인 요구를 받은 해당 법인은 요구일 다음 날까지 제50조의6에 따른 방법에 따라서 공시내용을 거래소에 제출하여야 한다.",
+   "option": {
+    "alias": "50_9-2"
+   }
+  },
+  {
+   "id": "50_9-3",
+   "type": "normal",
+   "content": "③ 거래소는 제1항에도 불구하고 풍문 또는 보도의 내용이 1월 이내에 해당 법인이 이미 공시한 사항인 경우에는 조회공시를 요구하지 아니할 수 있다.",
+   "option": {
+    "alias": "50_9-3"
+   }
+  },
+  {
+   "id": "50_9-4",
+   "type": "normal",
+   "content": "④ 제1항에 따른 조회공시 대상, 풍문 또는 보도의 범위, 그 밖에 조회공시와 관련한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "50_9-4"
+   }
+  },
+  {
+   "id": "50_9-t4",
+   "type": "normal",
+   "content": "[신설 2026. 3. 4.]"
+  },
+  {
+   "id": "ch7-jeol-2",
+   "type": "heading1",
+   "content": "제2절 기업성장투자회사주권 상장법인의 공시의무[신설 2026. 3. 4.]"
+  },
+  {
+   "id": "50_10",
+   "type": "heading2",
+   "content": "제50조의10(공시신고사항)",
+   "option": {
+    "alias": "50_10"
+   }
+  },
+  {
+   "id": "50_10-t0",
+   "type": "normal",
+   "content": "기업성장투자회사주권 상장법인은 다음 각 호의 어느 하나에 해당하는 경우에는 그 사실 또는 결정의 내용을 각 호에 따른 기한까지 거래소에 신고하여야 한다. 이 경우 부득이한 사유로 세칙에서 정하는 바에 따라 신고한 경우에는 기한 내에 신고한 것으로 본다."
+  },
+  {
+   "id": "50_10-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 해당 기업성장투자회사주권 상장법인이 투자한 자산(<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제81조\">제81조</a>제5항제4호에 따른 자산은 제외한다)에 관한 다음 각 목에 해당하는 사실이 발생한 경우 그 내용을 사유발생일 다음 날까지 거래소에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_10-0-1"
+   }
+  },
+  {
+   "id": "50_10-0-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제241조의3\">제241조의3</a>제9항제1호와 관련하여 자산총액의 100분의 5를 초과하여 자산(조합등을 통해 투자한 경우를 포함한다. 이하 이 호에서 같다)을 해당 분기 중 취득·처분한 때</span>",
+   "option": {
+    "alias": "50_10-0-1-ga"
+   }
+  },
+  {
+   "id": "50_10-0-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 자산총액의 100분의 5를 초과하는 자산(상장주식은 제외한다)의 평가금액이 직전 평가일 대비 100분의 50 이상 변동한 때(다만, 직전 평가일 이후 해당 자산을 취득한 경우에는 취득한 시점의 평가금액 대비 100분의 50 이상 변동한 때)</span>",
+   "option": {
+    "alias": "50_10-0-1-na"
+   }
+  },
+  {
+   "id": "50_10-0-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 자산총액의 100분의 5를 초과하여 취득한 상장주식(조합등을 통해 투자한 경우를 포함한다)을 기존 보유수량 대비 100분의 20을 초과하여 해당 분기 중 추가취득하거나 일부 또는 전부 처분한 때</span>",
+   "option": {
+    "alias": "50_10-0-1-da"
+   }
+  },
+  {
+   "id": "50_10-0-1-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 자산총액의 100분의 5를 초과하여 취득한 주권비상장법인의 주식 등(<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제139조\">제139조</a>에 따른 증권으로서 조합등을 통해 투자한 경우를 포함한다)을 기존 보유수량 대비 100분의 10을 초과하여 해당 분기 중 추가취득하거나 일부 또는 전부 처분한 때</span>",
+   "option": {
+    "alias": "50_10-0-1-ra"
+   }
+  },
+  {
+   "id": "50_10-0-1-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 자산총액의 100분의 5를 초과하여 취득한 자산(다·라목의 자산은 제외한다)을 직전 평가일 기준 평가금액의 100분의 50을 초과하여 해당 분기 중 추가취득하거나 일부 또는 전부 처분한 때(다만, 직전 평가일 이후 해당 자산을 취득한 경우에는 취득한 시점의 평가금액 대비 100분의 50을 초과하여 해당 분기 중 추가취득하거나 일부 또는 전부 처분한 때)</span>",
+   "option": {
+    "alias": "50_10-0-1-ma"
+   }
+  },
+  {
+   "id": "50_10-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제241조의3\">제241조의3</a>제9항제2호와 관련하여 해당 기업성장투자회사주권 상장법인이 자산총액의 100분의 5를 초과하여 투자한 주투자대상기업(조합등을 통해 투자한 경우를 포함한다)에 관한 다음 각 목에 해당하는 사실이 확인된 경우에는 그 내용을 확인한 날의 다음 날까지 거래소에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_10-0-2"
+   }
+  },
+  {
+   "id": "50_10-0-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 발행한 어음 또는 수표가 부도로 되거나 은행과의 당좌거래가 정지 또는 금지된 때</span>",
+   "option": {
+    "alias": "50_10-0-2-ga"
+   }
+  },
+  {
+   "id": "50_10-0-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">채무자 회생 및 파산에 관한 법률</a>」에 따른 회생절차개시 또는 간이회생절차개시의 신청이 있은 때</span>",
+   "option": {
+    "alias": "50_10-0-2-na"
+   }
+  },
+  {
+   "id": "50_10-0-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 영업의 전부가 정지된 때</span>",
+   "option": {
+    "alias": "50_10-0-2-da"
+   }
+  },
+  {
+   "id": "50_10-0-2-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」<a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제517조\">제517조</a> 또는 그 밖의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 따른 해산사유가 발생한 때</span>",
+   "option": {
+    "alias": "50_10-0-2-ra"
+   }
+  },
+  {
+   "id": "50_10-0-2-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제81조의2\">제81조의2</a>제3항제2호가목의 주권상장법인으로서 다음의 어느 하나에 해당하는 때</span>",
+   "option": {
+    "alias": "50_10-0-2-ma"
+   }
+  },
+  {
+   "id": "50_10-0-2-ma-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 상장폐지된 때(신청에 따른 상장폐지는 제외한다)</span>",
+   "option": {
+    "alias": "50_10-0-2-ma-1"
+   }
+  },
+  {
+   "id": "50_10-0-2-ma-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「코넥스시장 상장규정」제28조제1항제11호에 따라 유가증권시장 또는 코스닥시장에 상장하기 위하여 상장폐지를 신청한 때</span>",
+   "option": {
+    "alias": "50_10-0-2-ma-2"
+   }
+  },
+  {
+   "id": "50_10-0-2-ba",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">바. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제81조의2\">제81조의2</a>제3항제2호나목의 주권상장법인으로서 다음 어느 하나에 해당하는 때</span>",
+   "option": {
+    "alias": "50_10-0-2-ba"
+   }
+  },
+  {
+   "id": "50_10-0-2-ba-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 상장폐지된 때(신청에 따른 상장폐지는 제외한다)</span>",
+   "option": {
+    "alias": "50_10-0-2-ba-1"
+   }
+  },
+  {
+   "id": "50_10-0-2-ba-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「코스닥시장 상장규정」 제54조제9호에 따른 이전상장을 위한 상장폐지를 신청한 때</span>",
+   "option": {
+    "alias": "50_10-0-2-ba-2"
+   }
+  },
+  {
+   "id": "50_10-0-2-sa",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">사. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제161조\">제161조</a>제1항제6호의 사항이 발생한 때</span>",
+   "option": {
+    "alias": "50_10-0-2-sa"
+   }
+  },
+  {
+   "id": "50_10-0-2-a",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">아. 「코넥스시장 상장규정」 제12조에 따른 신규상장신청을 한 때</span>",
+   "option": {
+    "alias": "50_10-0-2-a"
+   }
+  },
+  {
+   "id": "50_10-0-2-ja",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">자. 「코스닥시장 상장규정」 제5조에 따른 상장예비심사신청을 한 때</span>",
+   "option": {
+    "alias": "50_10-0-2-ja"
+   }
+  },
+  {
+   "id": "50_10-0-2-cha",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">차. 「유가증권시장 상장규정」 제21조에 따른 상장예비심사신청을 한 때</span>",
+   "option": {
+    "alias": "50_10-0-2-cha"
+   }
+  },
+  {
+   "id": "50_10-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 해당 기업성장투자회사주권 상장법인의 존립과 구조에 관한 다음 각 목에 해당하는 사실이 발생한 경우에는 그 내용을 사유발생일 다음 날까지 거래소에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_10-0-3"
+   }
+  },
+  {
+   "id": "50_10-0-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제182조\">제182조</a>제8항에 따라 변경등록을 한 때</span>",
+   "option": {
+    "alias": "50_10-0-3-ga"
+   }
+  },
+  {
+   "id": "50_10-0-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제204조\">제204조</a>에 따라 합병을 한 때</span>",
+   "option": {
+    "alias": "50_10-0-3-na"
+   }
+  },
+  {
+   "id": "50_10-0-3-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제202조\">제202조</a>에 따른 해산사유가 발생한 때</span>",
+   "option": {
+    "alias": "50_10-0-3-da"
+   }
+  },
+  {
+   "id": "50_10-0-3-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제253조\">제253조</a>에 따른 금융위원회의 등록취소 처분을 받은 때</span>",
+   "option": {
+    "alias": "50_10-0-3-ra"
+   }
+  },
+  {
+   "id": "50_10-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 해당 기업성장투자회사를 설립한 기업성장집합투자업자에 관한 다음 각 목에 해당하는 사실이 발생한 경우에는 그 내용을 사유발생일 다음 날까지 거래소에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_10-0-4"
+   }
+  },
+  {
+   "id": "50_10-0-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 금융위원회로부터 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제420조\">제420조</a>에 따른 기업성장집합투자기구 운용을 위한 인가 취소처분을 받은 때</span>",
+   "option": {
+    "alias": "50_10-0-4-ga"
+   }
+  },
+  {
+   "id": "50_10-0-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 금융위원회로부터 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제420조\">제420조</a>에 따른 업무의 전부정지 처분을 받은 때</span>",
+   "option": {
+    "alias": "50_10-0-4-na"
+   }
+  },
+  {
+   "id": "50_10-0-4-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 금융위원회로부터 「여신전문금융업법」 제57조에 따른 업무의 전부정지를 명받은 때</span>",
+   "option": {
+    "alias": "50_10-0-4-da"
+   }
+  },
+  {
+   "id": "50_10-0-4-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 중소벤처기업부장관으로부터 「벤처투자 촉진에 관한 법률」 제49조에 따른 업무정지명령을 받은 때</span>",
+   "option": {
+    "alias": "50_10-0-4-ra"
+   }
+  },
+  {
+   "id": "50_10-0-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 해당 기업성장투자회사주권 상장법인의 기업경영활동과 관련한 다음 각 목에 해당하는 사실이 발생한 경우에는 그 내용을 사유발생일 다음 날까지 거래소에 신고하여야 한다. 다만, 라목에 해당하는 경우에는 해당 사실을 확인한 날의 다음 날까지 신고하여야 한다.</span>",
+   "option": {
+    "alias": "50_10-0-5"
+   }
+  },
+  {
+   "id": "50_10-0-5-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 주주총회의 결과</span>",
+   "option": {
+    "alias": "50_10-0-5-ga"
+   }
+  },
+  {
+   "id": "50_10-0-5-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제242조\">제242조</a>에 따른 이익금의 분배에 관한 결정이 있는 때</span>",
+   "option": {
+    "alias": "50_10-0-5-na"
+   }
+  },
+  {
+   "id": "50_10-0-5-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 증자 또는 감자에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "50_10-0-5-da"
+   }
+  },
+  {
+   "id": "50_10-0-5-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 해당 기업성장투자회사주권 상장법인에 대하여 세칙에서 정하는 소송 등의 절차가 제기·신청된 때</span>",
+   "option": {
+    "alias": "50_10-0-5-ra"
+   }
+  },
+  {
+   "id": "50_10-0-5-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 최근 회계기간의 말일을 기준으로 자기자본이 50억원 미만인 경우</span>",
+   "option": {
+    "alias": "50_10-0-5-ma"
+   }
+  },
+  {
+   "id": "50_10-0-5-ba",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">바. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제240조\">제240조</a>에 따라 회계감사인으로부터 감사보고서를 제출받은 때</span>",
+   "option": {
+    "alias": "50_10-0-5-ba"
+   }
+  },
+  {
+   "id": "50_10-0-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 제1호부터 제5호까지 이외에 해당 기업성장투자회사주권 상장법인의 주가 또는 투자자의 투자판단에 중대한 영향을 미치거나 미칠 수 있는 사항으로서 세칙으로 정하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "50_10-0-6"
+   }
+  },
+  {
+   "id": "50_10-t40",
+   "type": "normal",
+   "content": "[신설 2026. 3. 4.]"
+  },
+  {
+   "id": "50_11",
+   "type": "heading2",
+   "content": "제50조의11(정기보고서 등의 제출)",
+   "option": {
+    "alias": "50_11"
+   }
+  },
+  {
+   "id": "50_11-t0",
+   "type": "normal",
+   "content": "기업성장투자회사주권 상장법인은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제88조\">제88조</a>에 따른 자산운용보고서, <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제90조\">제90조</a>에 따른 영업보고서, <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제239조\">제239조</a>에 따른 결산서류를 법정제출기한내에 거래소에 제출하여야 한다."
+  },
+  {
+   "id": "50_11-t1",
+   "type": "normal",
+   "content": "[신설 2026. 3. 4.]"
+  },
+  {
+   "id": "50_12",
+   "type": "heading2",
+   "content": "제50조의12(조회공시)",
+   "option": {
+    "alias": "50_12"
+   }
+  },
+  {
+   "id": "50_12-1",
+   "type": "normal",
+   "content": "① 거래소는 제50조의10과 제50조의11에서 정하는 사항 중 중요한 사항으로서 풍문 또는 보도 등의 사실여부를 확인하기 위하여 기업성장투자회사주권 상장법인에게 조회공시를 요구하고 공시매체를 통하여 해당 조회공시 요구사실과 그 내용을 공표한다.",
+   "option": {
+    "alias": "50_12-1"
+   }
+  },
+  {
+   "id": "50_12-2",
+   "type": "normal",
+   "content": "② 제1항에 따른 사실여부확인 요구를 받은 해당 법인은 요구일 다음 날까지 제50조의6에 따른 방법에 따라서 공시내용을 거래소에 제출하여야 한다.",
+   "option": {
+    "alias": "50_12-2"
+   }
+  },
+  {
+   "id": "50_12-3",
+   "type": "normal",
+   "content": "③ 거래소는 제1항에도 불구하고 풍문 또는 보도의 내용이 1월 이내에 해당 법인이 이미 공시한 사항인 경우에는 조회공시를 요구하지 아니할 수 있다.",
+   "option": {
+    "alias": "50_12-3"
+   }
+  },
+  {
+   "id": "50_12-4",
+   "type": "normal",
+   "content": "④ 제1항에 따른 조회공시 대상, 풍문 또는 보도의 범위, 그 밖에 조회공시와 관련한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "50_12-4"
+   }
+  },
+  {
+   "id": "50_12-t4",
+   "type": "normal",
+   "content": "[신설 2026. 3. 4.]"
+  }
+ ]
+}
