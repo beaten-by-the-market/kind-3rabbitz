@@ -3,9 +3,17 @@
   {
    "id": "note",
    "type": "normal",
-   "content": "시험용 book입니다. KRX 법무포털의 코스닥시장 공시규정을 옮긴 사본이며 효력이 없습니다. (업데이트 시험 1차)",
+   "content": "시험용 book입니다. KRX 법무포털의 코스닥시장 공시규정을 옮긴 사본이며 효력이 없습니다. (업데이트 시험 2차)",
    "option": {
     "alias": "note"
+   }
+  },
+  {
+   "id": "added",
+   "type": "normal",
+   "content": "업데이트 때 새로 생긴 단락",
+   "option": {
+    "alias": "added"
    }
   },
   {
