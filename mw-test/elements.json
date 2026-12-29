@@ -1,68 +1,2151 @@
 {
  "elements": [
   {
-   "id": "p1",
+   "id": "note",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:2em\">[1 style] 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. </span>",
+   "content": "시험용 book입니다. KRX 법무포털의 코스닥시장 공시규정을 옮긴 사본이며 효력이 없습니다.",
    "option": {
-    "alias": "p1"
+    "alias": "note"
    }
   },
   {
-   "id": "p2",
+   "id": "jeol-1",
+   "type": "heading1",
+   "content": "제1절 주요경영사항 신고 및 공시"
+  },
+  {
+   "id": "6",
+   "type": "heading2",
+   "content": "제6조(공시신고 사항)",
+   "option": {
+    "alias": "6"
+   }
+  },
+  {
+   "id": "6-1",
    "type": "normal",
-   "content": "<span class=\"krx-lv2\">[2 class] 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. </span>",
+   "content": "① 코스닥시장상장법인은 다음 각 호의 어느 하나에 해당하는 경우에는 그 사실 또는 결정[이사회의 결의 또는 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다. 이하 같다) 그 밖의 사실상의 권한이 있는 임원·주요주주 등의 결정을 말하며, 이사회의 결의는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제393조의2\">제393조의2</a>에 따른 이사회내 위원회의 결의를 포함한다. 이하 같다]의 내용을 그 사유발생일 당일까지 [부득이한 사유로 세칙에서 정하는 바에 따라 신고한 경우에는 사유발생일 당일에 신고한 것으로 본다. 이하 제6조의2제1항 단서, 제7조제1항 단서·제2항(사유발생일 당일에 신고하여야 하는 경우로 한정한다), 제12조제4항 및 제30조에서 같다]거래소에 신고하여야 한다. 다만, 제1호다목, 제2호가목의 (9), 제2호나목의 (7), 제2호다목의 (4) 중 채무자가 제3호나목의 (1)부터 (3)까지의 어느 하나에 해당하는 때, 제2호라목(7), 제3호나목의 (5)에 해당하는 경우에는 사유발생일 다음날까지 신고하여야 한다. <small>&lt;개정 2005. 12. 23., 2006. 9. 8., 2006. 9. 29., 2007. 5. 11., 2008. 9. 12., 2009. 1. 28., 2009. 4. 15., 2009. 7. 1., 2009. 12. 18., 2010. 4. 21., 2010. 12. 1., 2011. 3. 2., 2011. 11. 4., 2012. 4. 18., 2013. 2. 22., 2013. 9. 11., 2015. 4. 29., 2015. 7. 22., 2015. 12. 30., 2016. 12. 28., 2018. 5. 2., 2019. 5. 2., 2021. 8. 25., 2021. 11. 24., 2022. 12. 7., 2024. 11. 13.,2025. 10. 1.&gt;</small>",
    "option": {
-    "alias": "p2"
+    "alias": "6-1"
    }
   },
   {
-   "id": "p3",
+   "id": "6-1-1",
    "type": "normal",
-   "content": "&emsp;&emsp;[3 emsp] 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. ",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 해당 코스닥시장상장법인의 영업 및 생산활동에 관한 다음 각목의 어느 하나에 해당하는 사실 또는 결정이 있은 때</span>",
    "option": {
-    "alias": "p3"
+    "alias": "6-1-1"
    }
   },
   {
-   "id": "p4",
+   "id": "6-1-1-ga",
    "type": "normal",
-   "content": "[4 br] 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. <br />&emsp;&emsp;(가) 둘째 줄",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 최근사업연도 매출액의 100분의 10 이상에 해당하는 영업 또는 주된 영업의 일부 또는 전부가 정지되거나 그 정지에 관한 행정처분이 있은 때(그 영업의 인가·허가 또는 면허의 취소·반납과 그에 상당하는 생산품에 대한 판매활동의 정지를 포함한다)</span>",
    "option": {
-    "alias": "p4"
+    "alias": "6-1-1-ga"
    }
   },
   {
-   "id": "p5",
-   "type": "pre",
-   "content": "    [5 pre] 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. \n        (가) 둘째 줄",
+   "id": "6-1-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 최근사업연도 매출액의 100분의 10 이상을 차지하는 거래처와의 거래가 중단된 때</span>",
    "option": {
-    "alias": "p5"
+    "alias": "6-1-1-na"
    }
   },
   {
-   "id": "p6",
-   "type": "unordered_list",
-   "content": "** [6 list2] 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. ",
+   "id": "6-1-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 최근사업연도 매출액의 100분의 10 이상(계약금액이 세칙으로 정하는 금액 이상인 경우에 한정한다)의 단일판매계약 또는 공급계약을 체결하거나 그 계약을 해지한 때</span>",
    "option": {
-    "alias": "p6"
+    "alias": "6-1-1-da"
    }
   },
   {
-   "id": "p7",
-   "type": "unordered_list",
-   "content": "* [7 list] 1. 첫 단계\n** 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. \n*** (1) 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. ",
+   "id": "6-1-1-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 최근 사업연도 매출액의 100분의 10(대규모법인의 경우 100분의 5) 이상에 해당하는 제품에 대한 수거·파기 등을 실시하기로 결정한 때</span>",
    "option": {
-    "alias": "p7"
+    "alias": "6-1-1-ra"
    }
   },
   {
-   "id": "p8",
-   "type": "unordered_list",
-   "content": "* [8 list+] 1. 첫 단계\n+ 가. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. 가. 견본 문장입니다. 이 문장은 두 줄 이상이 되도록 길게 써서 둘째 줄이 어디에서 시작하는지 봅니다. ",
+   "id": "6-1-1-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 최근 사업연도 매출액의 100분의 10 이상을 생산하는 공장에서 생산활동이 중단되거나 폐업된 때</span>",
    "option": {
-    "alias": "p8"
+    "alias": "6-1-1-ma"
    }
+  },
+  {
+   "id": "6-1-1-ba",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">바. 해당 코스닥시장상장법인에서 발생한 중대재해와 관련하여 다음의 어느 하나에 해당하는 사실이 있는 때 <small>&lt;신설 2025. 10. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-1-ba"
+   }
+  },
+  {
+   "id": "6-1-1-ba-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 「산업안전보건법」제54조제2항에 따라 중대재해가 발생한 사실을 고용노동부장관에게 보고한 때 <small>&lt;신설 2025. 10. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-1-ba-1"
+   }
+  },
+  {
+   "id": "6-1-1-ba-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/중대재해처벌등에관한법률\">중대재해 처벌 등에 관한 법률</a>」<a class=\"link\" href=\"https://www.law.go.kr/법령/중대재해처벌등에관한법률/제6조\">제6조</a> 또는 제7조에 따라 해당 법인 또는 그 임원 등(퇴직한 자를 포함한다)에 대해 중대산업재해의 발생으로 인한 형사처벌 사실이 확인된 때 <small>&lt;신설 2025. 10. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-1-ba-2"
+   }
+  },
+  {
+   "id": "6-1-1-ba-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/중대재해처벌등에관한법률\">중대재해 처벌 등에 관한 법률</a>」<a class=\"link\" href=\"https://www.law.go.kr/법령/중대재해처벌등에관한법률/제10조\">제10조</a> 또는 제11조에 따라 해당 법인 또는 그 임원 등(퇴직한 자를 포함한다)에 대해 중대시민재해의 발생으로 인한 형사처벌 사실이 확인된 때 <small>&lt;신설 2025. 10. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-1-ba-3"
+   }
+  },
+  {
+   "id": "6-1-1-sa",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">사. 상장 후 5년이 경과하지 않은 기술성장기업이 주주총회에서 정관변경을 통한 사업목적 추가·변경을 결의한 때. 이 경우 해당 내용이 안건으로 포함된 주주총회 결과를 제1항제3호라목에 따라 신고하는 날과 같은 날에 신고하여야 한다. <small>&lt;신설 2026. 7. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-1-sa"
+   }
+  },
+  {
+   "id": "6-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 해당 코스닥시장상장법인의 재무구조에 중대한 변경을 초래하는 다음 각목의 어느 하나에 해당하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2"
+   }
+  },
+  {
+   "id": "6-1-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 해당 코스닥시장상장법인이 발행하는 증권에 관한 다음에 해당하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-ga"
+   }
+  },
+  {
+   "id": "6-1-2-ga-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 증자 또는 감자에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-1"
+   }
+  },
+  {
+   "id": "6-1-2-ga-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 주식소각에 관한 결정이 있은 때. 이 경우 (1)에 따른 자본금 감소의 방법으로 하는 사항은 (1)에 의하여 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-2-ga-2"
+   }
+  },
+  {
+   "id": "6-1-2-ga-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 자기주식의 취득 또는 처분(신탁계약 등의 체결, 해지 또는 연장을 포함한다)에 관한 결정이 있은 때 <small>&lt;개정 2026. 7. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-ga-3"
+   }
+  },
+  {
+   "id": "6-1-2-ga-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(4) 주권 또는 증권예탁증권(이하 \"주권등\"이라 한다. 이하 같다)의 분할 또는 병합(자본감소를 위한 주식병합은 제외한다)에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-4"
+   }
+  },
+  {
+   "id": "6-1-2-ga-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(5) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제329조\">제329조</a>에 따라 액면주식을 무액면주식으로 전환하거나 무액면주식을 액면주식으로 전환하기로 결정한 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-5"
+   }
+  },
+  {
+   "id": "6-1-2-ga-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(6) 주권 관련 사채권(법 제165조의10제1항에 따른 사채와 「은행법」 제33조제1항제3호에 따른 은행주식 전환형 조건부자본증권을 말한다. 이하 같다) 등과 관련하여 다음의 어느 하나에 해당하는 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-6"
+   }
+  },
+  {
+   "id": "6-1-2-ga-6-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 전환사채, 신주인수권부사채, 교환사채 또는 증권예탁증권(외국에서 이와 유사한 증권 또는 증서가 발행되는 때를 포함한다)의 발행에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-6-ga"
+   }
+  },
+  {
+   "id": "6-1-2-ga-6-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나) 조건부자본증권(<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제165조의11\">제165조의11</a>제1항에 따른 조건부자본증권과 「은행법」 제33조제1항제2호부터 제4호까지의 규정에 따른 조건부자본증권을 말한다. 이하 같다)의 발행에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-6-na"
+   }
+  },
+  {
+   "id": "6-1-2-ga-6-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(다) 조건부자본증권이 주식으로 전환되는 사유가 발생하거나 그 조건부자본증권의 상환과 이자지급 의무가 감면되는 사유가 발생한 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-6-da"
+   }
+  },
+  {
+   "id": "6-1-2-ga-6-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(라) 전환사채, 신주인수권부사채 또는 교환사채를 만기 전에 취득하기로 결정한 때 또는 만기 전에 취득한 해당 사채를 매도하기로 결정한 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-6-ra"
+   }
+  },
+  {
+   "id": "6-1-2-ga-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(7) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-ga-7"
+   }
+  },
+  {
+   "id": "6-1-2-ga-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(8) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-ga-8"
+   }
+  },
+  {
+   "id": "6-1-2-ga-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(9) 해외증권시장에 주권등의 상장을 추진하거나 이미 상장한 코스닥시장상장법인이 다음에 해당하는 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-9"
+   }
+  },
+  {
+   "id": "6-1-2-ga-9-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 해외증권시장에 주권등을 상장하기 위한 결정이 있은 때 및 해당 주권등을 상장한 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-9-ga"
+   }
+  },
+  {
+   "id": "6-1-2-ga-9-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나) 해외증권시장에 상장 후 해당국 증권감독기관 또는 증권거래소 등에 기업내용을 정기 또는 수시로 신고, 공시할 것을 결정하거나 보고서 그 밖에 관련 서류를 제출하기로 결정한 때. 다만, 국내 증권관계법령 및 이 규정에 의하여 신고 또는 공시하거나 제출하는 사항과 중복되는 경우는 제외</span>",
+   "option": {
+    "alias": "6-1-2-ga-9-na"
+   }
+  },
+  {
+   "id": "6-1-2-ga-9-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(다) 해외증권시장에서의 상장폐지를 결정하거나 해당국 증권감독기관 또는 증권거래소로부터 매매거래정지, 상장폐지, 그 밖의 조치(해당 법인이 이를 요청한 때를 포한한다)를 받은 때 또는 상장폐지된 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-9-da"
+   }
+  },
+  {
+   "id": "6-1-2-ga-9-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(라) 해당국 증권거래소로부터 조회공시를 요구받은 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-9-ra"
+   }
+  },
+  {
+   "id": "6-1-2-ga-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(10) 해당 법인이 상장을 폐지하기로 결정한 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-10"
+   }
+  },
+  {
+   "id": "6-1-2-ga-11",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(11) 발행한 어음의 위·변조된 사실을 확인한 때</span>",
+   "option": {
+    "alias": "6-1-2-ga-11"
+   }
+  },
+  {
+   "id": "6-1-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 해당 코스닥시장상장법인의 투자활동에 관한 다음에 해당하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-na"
+   }
+  },
+  {
+   "id": "6-1-2-na-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 삭제 <small>&lt;2009. 1. 28.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-na-1"
+   }
+  },
+  {
+   "id": "6-1-2-na-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-na-2"
+   }
+  },
+  {
+   "id": "6-1-2-na-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-na-3"
+   }
+  },
+  {
+   "id": "6-1-2-na-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(4) 자기자본의 100분의 10(대규모법인의 경우 100분의 5) 이상의 신규시설투자, 세칙에서 정하는 시설외 투자, 시설증설 또는 별도 공장의 신설에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-na-4"
+   }
+  },
+  {
+   "id": "6-1-2-na-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(5) 최근 사업연도말 자산총액의 100분의 10 이상의 유형자산(임대를 목적으로 하는 부동산을 포함한다. 이하 같다)의 취득 또는 처분[법상의 특정금전신탁 또는 사모집합투자기구(해당 법인이 자산운용에 사실상의 영향력을 행사하는 경우에 한한다)에 의한 취득 또는 처분을 포함한다. 이하 이 목 (6)에서의 취득 또는 처분에서 같다]에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-na-5"
+   }
+  },
+  {
+   "id": "6-1-2-na-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(6) 최근 6월 이내에 제3자배정으로 해당 코스닥시장상장법인의 신주를 취득한 자에 대한 출자(타법인이 발행한 주식 또는 출자증권의 취득을 말한다. 이하 같다) 또는 주권 관련 사채권의 취득에 관한 결정이 있거나, 자기자본의 100분의 10(대기업의 경우 100분의 5) 이상의 출자, 출자지분의 처분 또는 주권 관련 사채권의 취득·처분에 관한 결정이 있는 때. 다만, 다음 어느 하나에 해당하는 때에는 그러하지 아니하며, 자기자본의 100분의 10(대기업의 경우 100분의 5) 이상의 출자 또는 주권 관련 사채권의 취득의 경우 상대방에 대한 세칙이 정하는 사항을 포함하여 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-2-na-6"
+   }
+  },
+  {
+   "id": "6-1-2-na-6-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 공개매수에 의한 출자. 다만, 외국기업이 발행한 주권을 대상으로 하는 외국 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 의한 공개매수의 경우 해당 국가에서 공개매수신고서 또는 이에 준하는 서류를 제출하는 때에 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-2-na-6-ga"
+   }
+  },
+  {
+   "id": "6-1-2-na-6-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나) 금융기관(「금융위원회의설치등에관한법률」 제38조 각 호의 어느 하나에 해당하는 기관을 말한다. 이하 같다)의 단기매매증권의 취득․처분(담보권 등 권리실행에 의한 출자․출자지분 처분을 포함한다)</span>",
+   "option": {
+    "alias": "6-1-2-na-6-na"
+   }
+  },
+  {
+   "id": "6-1-2-na-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(7) 자기자본의 100분의 10(대기업의 경우 100분의 5)이상을 출자(최근 사업연도말 재무상태표상의 가액을 기준으로 한다)하고 있는 경우로서 유가증권시장주권상장법인이나 코스닥시장상장법인이 아닌 법인이 제3호나목의 (1) 내지 (3)의 어느 하나에 해당하는 때</span>",
+   "option": {
+    "alias": "6-1-2-na-7"
+   }
+  },
+  {
+   "id": "6-1-2-na-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(8) 삭제 <small>&lt;2015. 7. 22.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-na-8"
+   }
+  },
+  {
+   "id": "6-1-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 해당 코스닥시장상장법인의 채권·채무에 관한 다음에 해당하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-da"
+   }
+  },
+  {
+   "id": "6-1-2-da-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 자기자본의 100분의 10이상에 해당하는 단기차입금의 증가에 관한 결정이 있은 때. 이 경우 단기차입금에는 모집 외의 방법으로 발행되는 만기 1년 이하의 사채금액을 포함하며, 기존의 단기차입금 상환을 위한 차입금은 제외한다.</span>",
+   "option": {
+    "alias": "6-1-2-da-1"
+   }
+  },
+  {
+   "id": "6-1-2-da-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-da-2"
+   }
+  },
+  {
+   "id": "6-1-2-da-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 자기자본의 100분의 10(대기업의 경우 100분의 5)이상의 채무를 면제·인수하기로 결정한 때</span>",
+   "option": {
+    "alias": "6-1-2-da-3"
+   }
+  },
+  {
+   "id": "6-1-2-da-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(4) 자기자본의 100분의 10(대기업의 경우 100분의 5) 이상의 담보제공(타인을 위하여 담보를 제공하는 경우에 한한다) 또는 채무보증(입찰·계약·하자·차액보증 등의 이행보증 및 납세보증을 위한 채무보증을 제외한다)에 관한 결정이 있은 때 및 그 채무자가 제3호나목의 (1) 내지 (3)의 어느 하나에 해당하는 때. 이 경우 그 결정일 또는 사유발생일 현재의 채무자별 담보제공 또는 채무보증잔액 및 채무자에 대한 세칙이 정하는 사항을 포함하여 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-2-da-4"
+   }
+  },
+  {
+   "id": "6-1-2-da-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(5) 최근 6월 이내에 제3자배정으로 해당 코스닥시장상장법인의 신주를 취득한 자에 대한 선급금 지급, 금전의 가지급, 금전대여 또는 증권(<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제4조\">제4조</a>제2항 각 호의 증권, 어음 또는 양도성예금증서를 말한다. 이하 이 목에서 같다)의 대여에 관한 결정이 있거나, 자기자본의 100분의 10(대기업의 경우 100분의 5) 이상의 타인에 대한 선급금 지급, 금전의 가지급, 금전대여 또는 증권의 대여에 관한 결정이 있은 때. 다만, 종업원·우리사주조합에 대한 대여의 경우에는 그러하지 아니하며, 자기자본의 100분의 10(대기업의 경우 100분의 5) 이상의 선급금 지급, 금전의 가지급, 금전대여 또는 증권의 대여의 경우 지급 또는 대여 상대방에 대한 세칙이 정하는 사항을 포함하여 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-2-da-5"
+   }
+  },
+  {
+   "id": "6-1-2-da-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(6) 발행한 사채와 관련하여 자기자본의 100분의 10(대기업의 경우 100분의 5) 이상의 금액에 상당하는 원리금의 지급을 이행하지 못한 때. 이 경우 신고금액의 산정은 해당 사업연도에 발생한 미지급금액 중 기신고분을 제외한 미지급된 누계금액을 기준으로 한다.</span>",
+   "option": {
+    "alias": "6-1-2-da-6"
+   }
+  },
+  {
+   "id": "6-1-2-da-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(7) 「신용정보의 이용 및 보호에 관한 법률 시행령」 제21조제2항의 금융기관으로부터 받은 대출금과 관련하여 자기자본 100분의 10(대기업의 경우 100분의 5) 이상의 금액에 상당하는 원리금의 지급을 이행하지 못한 때. 이 경우 신고금액의 산정은 해당 사업연도에 발생한 미지급금액 중 기신고분을 제외한 미지급된 누계금액을 기준으로 한다.</span>",
+   "option": {
+    "alias": "6-1-2-da-7"
+   }
+  },
+  {
+   "id": "6-1-2-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 해당 코스닥시장상장법인의 손익에 관한 다음에 해당하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-ra"
+   }
+  },
+  {
+   "id": "6-1-2-ra-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 천재·지변·전시·사변 또는 화재 등으로 인하여 최근사업연도말 자산총액의 100분의 10(대기업의 경우 100분의 5) 이상의 재해(최근 사업연도말 재무상태표상의 가액을 기준으로 한다)가 발생한 때</span>",
+   "option": {
+    "alias": "6-1-2-ra-1"
+   }
+  },
+  {
+   "id": "6-1-2-ra-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-ra-2"
+   }
+  },
+  {
+   "id": "6-1-2-ra-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 삭제 <small>&lt;2007. 5. 11.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-ra-3"
+   }
+  },
+  {
+   "id": "6-1-2-ra-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(4) 자기자본의 100분의 5(대기업의 경우 100분의 3)이상의 벌금·과태료·과징금 또는 추징금 등이 부과된 사실을 확인한 때</span>",
+   "option": {
+    "alias": "6-1-2-ra-4"
+   }
+  },
+  {
+   "id": "6-1-2-ra-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(5) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-ra-5"
+   }
+  },
+  {
+   "id": "6-1-2-ra-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(6) 임원·직원 등(퇴직한 자 포함)의 횡령·배임혐의를 확인한 때 및 횡령금액 상환(고소취하 포함) 등의 진행사항이 확인되거나 횡령·배임혐의가 사실로 확인된 때. 이 경우 직원 등의 경우에는 자기자본의 100분의 5(대기업의 경우 100분의3) 이상의 금액에 한한다</span>",
+   "option": {
+    "alias": "6-1-2-ra-6"
+   }
+  },
+  {
+   "id": "6-1-2-ra-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(7) 파생상품의 거래(위험회피 목적의 거래로서 <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률/제5조\">제5조</a>제1항제1호에 따른 회계처리기준에 따른 높은 위험회피효과를 기대할 수 있는 경우는 제외한다)로 인하여 자기자본의 100분의 10(대기업의 경우 100분의 5)이상의 손실(미실현분을 포함한다)이 발생한 때. 이 경우 신고금액의 산정은 해당사업연도에 발생한 손실 중 기 신고분을 제외한 누계손실을 기준으로 하며, 다수의 파생상품 거래가 있는 경우에는 손실과 이익을 상계한다.</span>",
+   "option": {
+    "alias": "6-1-2-ra-7"
+   }
+  },
+  {
+   "id": "6-1-2-ra-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(8) 매출채권 이외의 채권에서 발생한 손상차손(채권별 손상차손 금액을 합산하여 산정하며 해당 사업연도에 발생한 누계금액을 기준으로 한다)이 자기자본의 100분의 50 이상인 사실을 확인한 때. 이 경우 손상차손 대상 채권의 채무자에 대한 세칙이 정하는 사항을 포함하여 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-2-ra-8"
+   }
+  },
+  {
+   "id": "6-1-2-ra-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(9) 임원 등(퇴직한 자를 포함한다)의 가장납입혐의를 확인한 때 및 가장납입금액 상환 등의 진행사항이 확인되거나 가장납입혐의가 사실로 확인된 때</span>",
+   "option": {
+    "alias": "6-1-2-ra-9"
+   }
+  },
+  {
+   "id": "6-1-2-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 해당 코스닥시장상장법인의 결산에 관한 다음에 해당하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-2-ma"
+   }
+  },
+  {
+   "id": "6-1-2-ma-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률/제23조\">제23조</a>제1항에 따라 회계감사인으로부터 감사보고서를 제출받은 때. 다만, 해당 감사보고서상 다음의 어느 하나에 해당하는 사실이 확인된 때에는 이를 함께 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-2-ma-1"
+   }
+  },
+  {
+   "id": "6-1-2-ma-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 감사의견(지주회사 또는 지배회사인 코스닥시장상장법인의 경우에는 연결재무제표 및 별도재무제표에 대한 감사의견을 말한다. 이하 같다)이 부적정, 의견거절 또는 감사범위의 제한으로 인한 한정</span>",
+   "option": {
+    "alias": "6-1-2-ma-1-ga"
+   }
+  },
+  {
+   "id": "6-1-2-ma-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나) 최근 사업연도말의 자본잠식률이 100분의 50이상(자본전액잠식 포함) 또는 자기자본 10억원 미만</span>",
+   "option": {
+    "alias": "6-1-2-ma-1-na"
+   }
+  },
+  {
+   "id": "6-1-2-ma-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(다) 최근 사업연도의 매출액이 100억원 미만이거나 법인세비용차감전계속사업손실인 사실이 확인된 때</span>",
+   "option": {
+    "alias": "6-1-2-ma-1-da"
+   }
+  },
+  {
+   "id": "6-1-2-ma-1-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(라) <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률/제8조\">제8조</a>에 따른 내부회계관리제도의 운영실태에 대해 감사인이 검토하거나 감사한 결과 중요한 취약점이 발견되거나 중요한 범위제한 또는 검토․감사의견이 표명되지 아니하는 때 <small>&lt;개정 2025. 7. 9.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-ma-1-ra"
+   }
+  },
+  {
+   "id": "6-1-2-ma-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 반기검토(감사)보고서 또는 분기보고서상 다음의 어느 하나에 해당하는 사실이 확인된 때.</span>",
+   "option": {
+    "alias": "6-1-2-ma-2"
+   }
+  },
+  {
+   "id": "6-1-2-ma-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 회계감사인의 반기 검토의견․감사의견(지주회사 또는 지배회사인 코스닥시장상장법인의 경우에는 연결재무제표 및 별도재무제표에 대한 검토의견․감사의견을 말한다. 이하 같다)이 부적정, 의견거절 또는 감사범위의 제한으로 인한 한정</span>",
+   "option": {
+    "alias": "6-1-2-ma-2-ga"
+   }
+  },
+  {
+   "id": "6-1-2-ma-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나) 최근 반기말의 자본잠식률이 100분의 50이상(자본전액잠식 포함) 또는 자기자본 10억원 미만</span>",
+   "option": {
+    "alias": "6-1-2-ma-2-na"
+   }
+  },
+  {
+   "id": "6-1-2-ma-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(다) 최근 반기 매출액 7억원 미만 또는 최근 분기 매출액 3억원 미만. 다만, 「코스닥시장 상장규정 시행세칙」 제61조제1항제4호라목 단서에 해당하는 경우는 제외한다.</span>",
+   "option": {
+    "alias": "6-1-2-ma-2-da"
+   }
+  },
+  {
+   "id": "6-1-2-ma-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 최근 사업연도 결산 결과 다음의 어느 하나에 해당하는 사실이나 결정이 있은 때. 이 경우 결산주주총회의 소집을 통지·공고하기 이전까지 하여야 하며, 매출액·영업손익·당기순손익 항목 및 자산·부채·자본총계 현황을 함께 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-2-ma-3"
+   }
+  },
+  {
+   "id": "6-1-2-ma-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 최근 사업연도 매출액, 영업손익 또는 당기순손익이 직전사업연도 대비 100분의 30(대규모법인의 경우 100분의 15) 이상 증가 또는 감소</span>",
+   "option": {
+    "alias": "6-1-2-ma-3-ga"
+   }
+  },
+  {
+   "id": "6-1-2-ma-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나) 「코스닥시장 상장규정」 제53조제1항제1호부터 제4호까지의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "6-1-2-ma-3-na"
+   }
+  },
+  {
+   "id": "6-1-2-ma-3-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(다) 「코스닥시장 상장규정」 제54조제1항제6호 및 제56조제1항제15호부터 제18호까지의 어느 하나에 해당하는 경우 <small>&lt;개정 2025. 7. 9.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-ma-3-da"
+   }
+  },
+  {
+   "id": "6-1-2-ma-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(4) 주식배당에 관한 결정이 있은 때. 이 경우 기준일 10일 전까지 그 예정내용을 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-2-ma-4"
+   }
+  },
+  {
+   "id": "6-1-2-ma-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(5) 현금·현물배당(분기·중간배당을 포함한다)에 관한 결의를 한 때 및 그 배당을 위한 주주명부폐쇄기간 또는 기준일을 결정한 때(정관에서 특정한 일자를 배당기준일로 정한 경우는 제외한다). 이 경우 해당 배당신고는 세칙이 정하는 시가배당률에 의하여야 하며 액면배당률은 표시하지 아니한다.</span>",
+   "option": {
+    "alias": "6-1-2-ma-5"
+   }
+  },
+  {
+   "id": "6-1-2-ma-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(6) <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률/제5조\">제5조</a>제3항 위반행위(이하 \"회계처리기준 위반행위\"라 한다)와 관련하여 다음의 어느 하나에 해당하는 때</span>",
+   "option": {
+    "alias": "6-1-2-ma-6"
+   }
+  },
+  {
+   "id": "6-1-2-ma-6-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 해당 코스닥시장상장법인 또는 그 임·직원(퇴직한 자를 포함한다)이 「외부감사 및 회계 등에 관한 규정」에 따라 증권선물위원회로부터 검찰고발 또는 검찰통보 의결된 사실이 확인된 때</span>",
+   "option": {
+    "alias": "6-1-2-ma-6-ga"
+   }
+  },
+  {
+   "id": "6-1-2-ma-6-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나) 해당 코스닥시장상장법인 또는 그 임·직원(퇴직한 자를 포함한다)이 회계처리기준 위반행위로 검찰에 의하여 기소된 사실이 확인된 때</span>",
+   "option": {
+    "alias": "6-1-2-ma-6-na"
+   }
+  },
+  {
+   "id": "6-1-2-ma-6-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(다) 임원이 「외부감사 및 회계 등에 관한 규정」에 따라 증권선물위원회로부터 해임권고 의결된 사실이 확인된 때</span>",
+   "option": {
+    "alias": "6-1-2-ma-6-da"
+   }
+  },
+  {
+   "id": "6-1-2-ma-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(7) 삭제 <small>&lt;2013. 2. 22.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-2-ma-7"
+   }
+  },
+  {
+   "id": "6-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 해당 코스닥시장상장법인의 기업경영활동에 관한 다음 각목의 어느 하나에 해당하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-3"
+   }
+  },
+  {
+   "id": "6-1-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 해당 코스닥시장상장법인의 지배구조 또는 구조개편에 관한 다음에 해당하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-3-ga"
+   }
+  },
+  {
+   "id": "6-1-3-ga-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 최대주주 또는 대표이사가 변경된 때. 이 경우 최대주주 또는 대표이사에 대한 세칙이 정하는 사항을 포함하여 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-3-ga-1"
+   }
+  },
+  {
+   "id": "6-1-3-ga-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-ga-2"
+   }
+  },
+  {
+   "id": "6-1-3-ga-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 삭제 <small>&lt;2015. 7. 22.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-ga-3"
+   }
+  },
+  {
+   "id": "6-1-3-ga-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(4) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-ga-4"
+   }
+  },
+  {
+   "id": "6-1-3-ga-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(5) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-ga-5"
+   }
+  },
+  {
+   "id": "6-1-3-ga-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(6) 지주회사인 코스닥시장상장법인의 자회사가 새로이 편입 또는 탈퇴된 때</span>",
+   "option": {
+    "alias": "6-1-3-ga-6"
+   }
+  },
+  {
+   "id": "6-1-3-ga-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(7) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 제3편제4장제2절제2관 및 제3관의 규정에 의한 주식교환 또는 주식이전의 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-3-ga-7"
+   }
+  },
+  {
+   "id": "6-1-3-ga-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(8) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제374조\">제374조</a>, <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제522조\">제522조</a>, <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제527조의2\">제527조의2</a>, <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제527조의3\">제527조의3</a>, <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제530조의2\">제530조의2</a>, <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제530조의12\">제530조의12</a> 및 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제171조\">제171조</a>제2항제1호부터 제3호까지에서 규정한 사실에 관한 결정이나 이사회결의가 있은 때</span>",
+   "option": {
+    "alias": "6-1-3-ga-8"
+   }
+  },
+  {
+   "id": "6-1-3-ga-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(9) 최대주주 또는 경영권 변경과 관련하여 다음의 어느 하나에 해당하는 계약 등을 체결하거나 그 계약 등의 해제·취소 등이 발생한 때</span>",
+   "option": {
+    "alias": "6-1-3-ga-9"
+   }
+  },
+  {
+   "id": "6-1-3-ga-9-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 최대주주 변경을 수반하는 주식양수도 계약 등(매매의 예약 등의 방법 포함) 또는 임원의 임면, 정관변경 등 경영권 변경을 목적으로 하는 계약 또는 이에 준하는 내용의 계약 등. 이 경우 세칙으로 정하는 주식양수인 또는 경영권 양수인에 관한 사항을 포함하여 신고하여야 한다.</span>",
+   "option": {
+    "alias": "6-1-3-ga-9-ga"
+   }
+  },
+  {
+   "id": "6-1-3-ga-9-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나) 최대주주가 소유하는 주식의 전부 또는 일부를 담보로 제공하는 계약 등(담보권이 실행될 경우 최대주주가 변경될 수 있는 경우에 한한다)</span>",
+   "option": {
+    "alias": "6-1-3-ga-9-na"
+   }
+  },
+  {
+   "id": "6-1-3-ga-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(10) 「벤처기업육성에 관한 특별법」 제16조의11제1항에 따라 발행한 복수의결권주식이 보통주식으로 전환되는 사유가 발생한 때 <small>&lt;신설 2026. 7. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-ga-10"
+   }
+  },
+  {
+   "id": "6-1-3-ga-11",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(11) 「코스닥시장 상장규정」제19조의2에 따른 종속회사등 상장에 대하여 다음의 어느 하나에 해당하는 결의가 있은 때</span>",
+   "option": {
+    "alias": "6-1-3-ga-11"
+   }
+  },
+  {
+   "id": "6-1-3-ga-11-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가)「코스닥시장 상장규정」 제19조의2제1항제1호에 따른 종속회사등 상장이 주주에게 미치는 영향의 평가 및 같은 항 제2호에 따른 주주에 대한 보호방안의 마련에 관한 결의가 있은 때</span>",
+   "option": {
+    "alias": "6-1-3-ga-11-ga"
+   }
+  },
+  {
+   "id": "6-1-3-ga-11-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나)「코스닥시장 상장규정」 제19조의2제1항제4호에 따른 종속회사등 상장에 대한 찬성 여부를 결의한 때. 이 경우 「코스닥시장 상장규정」같은 항 제2호의 주주 보호방안, 같은 항 제3호의 주주 소통 결과 또는 주주 동의 여부 확인에 관한 사항을 포함하여 신고하여야 한다. 다만, 같은 항 제3호의 주주 동의 여부를 확인하지 않은 경우에는 그 이유를 기재하여야 한다. <small>&lt;신설 2026. 7. 31.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-ga-11-na"
+   }
+  },
+  {
+   "id": "6-1-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 해당 코스닥시장상장법인의 존립에 관한 다음에 해당하는 사실 또는 결정이 있은 때</span>",
+   "option": {
+    "alias": "6-1-3-na"
+   }
+  },
+  {
+   "id": "6-1-3-na-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 발행한 어음 또는 수표가 부도로 되거나 은행과의 당좌거래가 정지 또는 금지된 때</span>",
+   "option": {
+    "alias": "6-1-3-na-1"
+   }
+  },
+  {
+   "id": "6-1-3-na-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">채무자회생및파산에관한법률</a>」에 의한 다음 어느 하나에 해당하는 때</span>",
+   "option": {
+    "alias": "6-1-3-na-2"
+   }
+  },
+  {
+   "id": "6-1-3-na-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 회생절차 개시신청․개시신청 기각</span>",
+   "option": {
+    "alias": "6-1-3-na-2-ga"
+   }
+  },
+  {
+   "id": "6-1-3-na-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(나) 회생절차 개시결정․개시결정 취소</span>",
+   "option": {
+    "alias": "6-1-3-na-2-na"
+   }
+  },
+  {
+   "id": "6-1-3-na-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(다) 회생계획 인가․불인가</span>",
+   "option": {
+    "alias": "6-1-3-na-2-da"
+   }
+  },
+  {
+   "id": "6-1-3-na-2-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(라) 회생절차 종결신청․종결결정․폐지신청․폐지결정</span>",
+   "option": {
+    "alias": "6-1-3-na-2-ra"
+   }
+  },
+  {
+   "id": "6-1-3-na-2-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:6em\">(마) 파산신청․ 파산신청기각․파산선고</span>",
+   "option": {
+    "alias": "6-1-3-na-2-ma"
+   }
+  },
+  {
+   "id": "6-1-3-na-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제517조\">제517조</a> 또는 그 밖의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 의한 해산사유가 발생한 때</span>",
+   "option": {
+    "alias": "6-1-3-na-3"
+   }
+  },
+  {
+   "id": "6-1-3-na-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(4) 코스닥시장상장법인이 거래은행 또는 금융채권자에 경영관리를 신청·신청취하하거나 거래은행 또는 금융채권자가 법인의 경영관리를 개시, 중단 또는 해제한 사실을 확인한 때</span>",
+   "option": {
+    "alias": "6-1-3-na-4"
+   }
+  },
+  {
+   "id": "6-1-3-na-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(5) 주채권은행 또는 금융채권자협의회와 경영정상화 계획의 이행을 위한 약정을 체결한 때</span>",
+   "option": {
+    "alias": "6-1-3-na-5"
+   }
+  },
+  {
+   "id": "6-1-3-na-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(6) 삭제 <small>&lt;2015. 7. 22.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-na-6"
+   }
+  },
+  {
+   "id": "6-1-3-na-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(7) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-na-7"
+   }
+  },
+  {
+   "id": "6-1-3-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 해당 코스닥시장상장법인에 대하여 다음의 소송 등의 절차가 제기·신청되거나 그 소송 등이 판결·결정된 사실을 확인한 때. 다만, (5)의 경우에는 소송의 제기(상소를 포함한다)·허가신청, 소송허가 결정, 소송불허가 결정, 소취하(상소취하를 포함한다)·화해·청구포기(상소권포기를 포함한다)의 허가신청·결정 및 판결의 사실 등을 확인한 때</span>",
+   "option": {
+    "alias": "6-1-3-da"
+   }
+  },
+  {
+   "id": "6-1-3-da-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 코스닥시장상장법인이 발행한 상장 또는 상장대상 증권의 발행에 대한 효력, 그 권리변경 및 그 증권의 위조 또는 변조</span>",
+   "option": {
+    "alias": "6-1-3-da-1"
+   }
+  },
+  {
+   "id": "6-1-3-da-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 청구금액이 자기자본의 100분의 5(대기업의 경우 100분의 3)이상인 소송(비송사건을 포함한다)</span>",
+   "option": {
+    "alias": "6-1-3-da-2"
+   }
+  },
+  {
+   "id": "6-1-3-da-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 삭제 <small>&lt;2005. 12. 23.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-da-3"
+   }
+  },
+  {
+   "id": "6-1-3-da-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(4) 임원의 선임·해임을 위한 소수주주의 법원에 대한 주주총회 소집허가 신청, 임원의 선임·해임 관련 주주총회결의의 무효·취소의 소, 임원의 직무집행정지가처분 신청 등 임원의 선임·해임 또는 직무집행과 관련한 경영권분쟁 소송</span>",
+   "option": {
+    "alias": "6-1-3-da-4"
+   }
+  },
+  {
+   "id": "6-1-3-da-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(5) 「증권관련집단소송법」의 규정에 의한 소송</span>",
+   "option": {
+    "alias": "6-1-3-da-5"
+   }
+  },
+  {
+   "id": "6-1-3-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 주주총회 소집을 위한 이사회 결의 및 주주총회에서의 결의가 있은 때. 이 경우 사업목적 변경, 사외이사의 선임·해임, 감사(감사위원회 위원을 포함한다)의 선임·해임, 집중투표제의 도입·폐지, 주주총회의 안건별 찬성 및 반대(기권 및 무효를 포함한다)의 비율 등 투자판단에 중대한 영향을 미칠 수 있는 사항에 대하여는 이를 구분하여 기재하여야 한다. <small>&lt;개정 2026. 1. 28.&gt;</small></span>",
+   "option": {
+    "alias": "6-1-3-ra"
+   }
+  },
+  {
+   "id": "6-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제1호부터 제3호까지 이외에 해당 코스닥시장상장법인의 영업·생산활동, 재무구조 또는 기업경영활동 등에 관한 사항으로서 주가 또는 투자자의 투자판단에 중대한 영향을 미치거나 미칠 수 있는 사실 또는 결정이 있은 때. 이 경우 제26조제1항에서 정하는 사항은 제외한다.</span>",
+   "option": {
+    "alias": "6-1-4"
+   }
+  },
+  {
+   "id": "6-2",
+   "type": "normal",
+   "content": "② 삭제 <small>&lt;2005. 12. 23.&gt;</small>",
+   "option": {
+    "alias": "6-2"
+   }
+  },
+  {
+   "id": "6-3",
+   "type": "normal",
+   "content": "③ 다음 각 호의 어느 하나에 해당하는 코스닥시장상장법인에 대하여는 제1항제2호다목 (3) 내지 (5)의 규정을 적용하지 아니한다. <small>&lt;개정 2006. 9. 8., 2009. 1. 28., 2015. 7. 22.&gt;</small>",
+   "option": {
+    "alias": "6-3"
+   }
+  },
+  {
+   "id": "6-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 「은행법」에 의한 은행</span>",
+   "option": {
+    "alias": "6-3-1"
+   }
+  },
+  {
+   "id": "6-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>에 의한 투자매매업자 또는 투자중개업자</span>",
+   "option": {
+    "alias": "6-3-2"
+   }
+  },
+  {
+   "id": "6-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 「상호저축은행법」에 의한 상호저축은행</span>",
+   "option": {
+    "alias": "6-3-3"
+   }
+  },
+  {
+   "id": "6-3-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 「여신전문금융업법」에 의해 설립된 시설대여업자</span>",
+   "option": {
+    "alias": "6-3-4"
+   }
+  },
+  {
+   "id": "6-3-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제152조\">제152조</a>제3항의 규정에 의한 공공적 법인</span>",
+   "option": {
+    "alias": "6-3-5"
+   }
+  },
+  {
+   "id": "6-3-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 삭제 <small>&lt;2006. 9. 8.&gt;</small></span>",
+   "option": {
+    "alias": "6-3-6"
+   }
+  },
+  {
+   "id": "6-3-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 「여신전문금융업법」에 의하여 등록된 신기술사업금융업자</span>",
+   "option": {
+    "alias": "6-3-7"
+   }
+  },
+  {
+   "id": "6-4",
+   "type": "normal",
+   "content": "④ 제1항제4호의 주가 또는 투자자의 투자판단에 중대한 영향을 미치는지에 대한 구체적인 기준은 세칙으로 정한다. <small>&lt;신설 2015. 12. 30.&gt;</small>",
+   "option": {
+    "alias": "6-4"
+   }
+  },
+  {
+   "id": "6-5",
+   "type": "normal",
+   "content": "⑤ 삭제 <small>&lt;2015. 4. 29.&gt;</small>",
+   "option": {
+    "alias": "6-5"
+   }
+  },
+  {
+   "id": "6_2",
+   "type": "heading2",
+   "content": "제6조의2(종속회사의 공시신고사항)",
+   "option": {
+    "alias": "6_2"
+   }
+  },
+  {
+   "id": "6_2-1",
+   "type": "normal",
+   "content": "① 지배회사인 코스닥시장상장법인은 종속회사가 다음 각 호의 어느 하나에 해당하는 경우에는 그 사실 또는 결정 내용을 그 사유발생일 다음날까지 거래소에 신고하여야 한다. 다만, 국내 소재 종속회사가 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제161조\">제161조</a>제1항제1호, 제3호 또는 제4호에 해당하는 경우에는 사유발생일 당일에 신고하여야 한다. <small>&lt;개정 2013. 9. 11., 2015. 7. 22.&gt;</small>",
+   "option": {
+    "alias": "6_2-1"
+   }
+  },
+  {
+   "id": "6_2-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 주요종속회사가 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제161조\">제161조</a>제1항제1호, 제3호, 제4호 또는 제6호에 해당하거나 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제171조\">제171조</a>제3항제1호 또는 제3호에 해당하는 경우</span>",
+   "option": {
+    "alias": "6_2-1-1"
+   }
+  },
+  {
+   "id": "6_2-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제161조\">제161조</a>제1항제2호에 해당하는 경우로서 종속회사의 정지된 영업부문의 매출액이 지배회사의 최근 사업연도 매출액의 100분의 10 이상에 해당하는 경우</span>",
+   "option": {
+    "alias": "6_2-1-2"
+   }
+  },
+  {
+   "id": "6_2-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제161조\">제161조</a>제1항제5호에 해당하는 경우로서 종속회사의 자본증가 또는 자본감소 금액이 지배회사의 최근 사업연도말 자기자본의 100분의 10 이상에 해당하는 경우</span>",
+   "option": {
+    "alias": "6_2-1-3"
+   }
+  },
+  {
+   "id": "6_2-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제161조\">제161조</a>제1항제7호에 해당하는 경우로서 다음 각 목의 어느 하나에 해당하는 경우. 다만, 중요한 양수·양도기준은 다음 각 목으로 한다.</span>",
+   "option": {
+    "alias": "6_2-1-4"
+   }
+  },
+  {
+   "id": "6_2-1-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 종속회사가 양수·양도하려는 영업부문의 자산액(장부가액과 거래금액 중 큰 금액을 말한다. 이하 같은 호 라목 및 제7호에서 같다)이 지배회사의 최근 사업연도말 자산총액의 100분의 10 이상에 해당하는 경우</span>",
+   "option": {
+    "alias": "6_2-1-4-ga"
+   }
+  },
+  {
+   "id": "6_2-1-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 종속회사가 양수·양도하려는 영업부문의 매출액이 지배회사의 최근 사업연도 매출액의 100분의 10 이상에 해당하는 경우</span>",
+   "option": {
+    "alias": "6_2-1-4-na"
+   }
+  },
+  {
+   "id": "6_2-1-4-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 종속회사가 영업의 양수로 인하여 인수할 부채액이 지배회사의 최근 사업연도말 부채총액의 100분의 10 이상에 해당하는 경우</span>",
+   "option": {
+    "alias": "6_2-1-4-da"
+   }
+  },
+  {
+   "id": "6_2-1-4-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 종속회사가 양수·양도하려는 자산액이 지배회사의 최근 사업연도말 자산총액의 100분의 10 이상에 해당하는 경우</span>",
+   "option": {
+    "alias": "6_2-1-4-ra"
+   }
+  },
+  {
+   "id": "6_2-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제161조\">제161조</a>제1항제9호에 해당하는 경우로서 종속회사가 지배회사 주식을 교환대상으로 하는 교환사채권의 발행에 관한 결정이 있은 때 <small>&lt;개정 2025. 10. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6_2-1-5"
+   }
+  },
+  {
+   "id": "6_2-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제171조\">제171조</a>제3항제2호에 해당하는 경우로서 종속회사에 대한 소송관련 청구금액이 지배회사의 최근 사업연도말 자산총액의 100분의 10 이상에 해당하는 경우 <small>&lt;개정 2025. 10. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6_2-1-6"
+   }
+  },
+  {
+   "id": "6_2-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제171조\">제171조</a>제3항제5호에 해당하는 경우로서 종속회사가 양도하려는 자산액이 지배회사의 최근 사업연도말 자산총액의 100분의 10 이상에 해당하는 경우</span>",
+   "option": {
+    "alias": "6_2-1-7"
+   }
+  },
+  {
+   "id": "6_2-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 국내 소재 종속회사가 제6조제1항제1호바목(1)부터 (3)까지의 어느 하나에 해당하는 경우 <small>&lt;신설 2025. 10. 1.&gt;</small></span>",
+   "option": {
+    "alias": "6_2-1-8"
+   }
+  },
+  {
+   "id": "6_2-2",
+   "type": "normal",
+   "content": "② 지배회사인 코스닥시장상장법인은 제1항 각 호(제8호를 제외한다)의 신고사항이 다음 각 호의 어느 하나와 중복되는 경우에는 제1항에 따라 신고하여야 한다. <small>&lt;개정 2013. 9. 11.,2025. 10. 1.&gt;</small>",
+   "option": {
+    "alias": "6_2-2"
+   }
+  },
+  {
+   "id": "6_2-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제7조의 신고사항. 다만, 중복사항이 제7조제3항에 따라 신고된 경우에는 제1항에 따라 신고한 것으로 본다.</span>",
+   "option": {
+    "alias": "6_2-2-1"
+   }
+  },
+  {
+   "id": "6_2-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제6조제1항제2호나목(7) 또는 같은 호 다목(4)의 신고사항</span>",
+   "option": {
+    "alias": "6_2-2-2"
+   }
+  },
+  {
+   "id": "6_2-3",
+   "type": "normal",
+   "content": "③ 지주회사이면서 지배회사인 코스닥시장상장법인이 제1항제8호의 신고사항을 제7조에 따라 신고한 경우에는 제1항에 따라 신고한 것으로 본다. <small>&lt;신설 2025. 10. 1.&gt;</small>",
+   "option": {
+    "alias": "6_2-3"
+   }
+  },
+  {
+   "id": "6_2-t17",
+   "type": "normal",
+   "content": "[본조신설 2013. 2. 22.]"
+  },
+  {
+   "id": "7",
+   "type": "heading2",
+   "content": "제7조(자회사의 공시신고사항)",
+   "option": {
+    "alias": "7"
+   }
+  },
+  {
+   "id": "7-1",
+   "type": "normal",
+   "content": "① 지주회사인 코스닥시장상장법인은 해당 법인이 소유하고 있는 자회사 주식의 가액(최근 사업연도말 재무상태표상 가액을 말하며, 사업연도중 편입하는 경우에는 그 취득가액을 말한다. 이하 이 조에서 같다)이 해당 법인의 최근 사업연도말 자산총액의 100분의 10 이상인 자회사가 제6조제1항 각 호(제2호가목 (4)·(5), 제3호가목 (1) 중 최대주주가 변경된 때 및 제3호라목은 제외한다)의 어느 하나에 해당하는 경우에는 그 사실 또는 결정 내용을 사유발생일 다음날까지 신고하여야 한다. 다만, 제6조제1항제1호바목(1)부터 (3)까지·제3호나목(1)부터 (3)까지의 어느 하나에 해당하는 경우에는 사유발생일 당일에 신고하여야 한다. <small>&lt;개정 2005. 12. 23., 2009. 1. 28., 2015. 7. 22.,2025. 10. 1.&gt;</small>",
+   "option": {
+    "alias": "7-1"
+   }
+  },
+  {
+   "id": "7-2",
+   "type": "normal",
+   "content": "② 지주회사인 코스닥시장상장법인이 소유하고 있는 자회사 주식의 가액이 해당 법인의 최근 사업연도말 자산총액의 100분의 10 미만인 자회사가 제6조제1항제3호나목(1)부터 (3)까지의 어느 하나에 해당하는 경우에는 그 사유발생일 다음날까지 신고하여야 하고, 같은 항 제1호바목(1)부터 (3)까지의 어느 하나에 해당하는 경우에는 그 사유발생일 당일에 신고하여야 한다. <small>&lt;개정 2005. 12. 23., 2009. 1. 28.,2025. 10. 1.&gt;</small>",
+   "option": {
+    "alias": "7-2"
+   }
+  },
+  {
+   "id": "7-3",
+   "type": "normal",
+   "content": "③ 지주회사의 자회사가 주권상장법인인 경우로서 지주회사가 세칙이 정하는 바에 따라 신청서를 제출한 경우에는 해당 자회사가 제6조제1항 각 호의 신고를 하는 때에 지주회사가 제1항 및 제2항에 따른 신고를 한 것으로 본다. <small>&lt;신설 2010. 4. 21.&gt;</small>",
+   "option": {
+    "alias": "7-3"
+   }
+  },
+  {
+   "id": "8",
+   "type": "heading2",
+   "content": "제8조",
+   "option": {
+    "alias": "8"
+   }
+  },
+  {
+   "id": "8-t0",
+   "type": "normal",
+   "content": "삭제 <small>&lt;2013. 2. 22.&gt;</small>"
+  },
+  {
+   "id": "9",
+   "type": "heading2",
+   "content": "제9조",
+   "option": {
+    "alias": "9"
+   }
+  },
+  {
+   "id": "9-t0",
+   "type": "normal",
+   "content": "삭제 <small>&lt;2013. 2. 22.&gt;</small>"
+  },
+  {
+   "id": "9_2",
+   "type": "heading2",
+   "content": "제9조의2(기업인수목적회사의 신고사항)",
+   "option": {
+    "alias": "9_2"
+   }
+  },
+  {
+   "id": "9_2-1",
+   "type": "normal",
+   "content": "① 기업인수목적회사인 코스닥시장상장법인은 제6조제1항 각 호의 어느 하나에 해당하는 경우 외에 다음 각 호의 어느 하나에 해당하는 때에는 그 사실 또는 결정내용을 그 사유발생일 당일에 거래소에 신고하여야 한다. 다만, 제3호 및 제5호는 그 사유발생일 다음 날까지 거래소에 신고하여야 한다.",
+   "option": {
+    "alias": "9_2-1"
+   }
+  },
+  {
+   "id": "9_2-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 정관 변경에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "9_2-1-1"
+   }
+  },
+  {
+   "id": "9_2-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 임원 선임·해임에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "9_2-1-2"
+   }
+  },
+  {
+   "id": "9_2-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 임원의 사임</span>",
+   "option": {
+    "alias": "9_2-1-3"
+   }
+  },
+  {
+   "id": "9_2-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 합병 결정 이후에 동 결정이 취소 또는 부인되는 사실이 발생한 때</span>",
+   "option": {
+    "alias": "9_2-1-4"
+   }
+  },
+  {
+   "id": "9_2-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 증권금융회사 또는 신탁업자와 체결한 자금의 예치·신탁계약 내용 및 예치·신탁비율의 변경이 있은 때</span>",
+   "option": {
+    "alias": "9_2-1-5"
+   }
+  },
+  {
+   "id": "9_2-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 예치 또는 신탁된 자금의 인출사실이 발생한 때</span>",
+   "option": {
+    "alias": "9_2-1-6"
+   }
+  },
+  {
+   "id": "9_2-2",
+   "type": "normal",
+   "content": "② 기업인수목적회사인 코스닥시장상장법인은 제1항의 신고사항이 제6조제1항에 따른 공시의무사항과 중복되는 경우에는 제6조제1항에 따라 신고하여야 하고, 제6조제1항에 따른 신고사항 중에서 다음 각 호에 해당하는 사실이 있는 경우에는 이를 함께 신고하여야 한다. <small>&lt;개정 2021. 8. 25.&gt;</small>",
+   "option": {
+    "alias": "9_2-2"
+   }
+  },
+  {
+   "id": "9_2-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제9조\">제9조</a>제15항제3호에 따른 주권상장법인(이하 \"주권상장법인\"이라 한다)과 합병을 결정하여 제6조제1항제3호가목(8)에 따라 신고하는 경우에 다음 각 목에 해당하는 사실</span>",
+   "option": {
+    "alias": "9_2-2-1"
+   }
+  },
+  {
+   "id": "9_2-2-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 합병가액 또는 최근 사업연도말 재무상태표상 자산총액이 증권금융회사 또는 신탁업자에 예치·신탁된 금액의 100분의 80 미만인 경우</span>",
+   "option": {
+    "alias": "9_2-2-1-ga"
+   }
+  },
+  {
+   "id": "9_2-2-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 주권상장법인이 「유가증권시장 상장규정」 제75조 및 「코스닥시장 상장규정」 제53조에 따른 관리종목으로 지정된 경우</span>",
+   "option": {
+    "alias": "9_2-2-1-na"
+   }
+  },
+  {
+   "id": "9_2-2-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 주권상장법인이 해당 기업인수목적회사인 코스닥시장상장법인과 특별한 이해관계가 있는 법인으로서 「코스닥시장 상장규정」 제73조제2항제9호가목4)에 따라 합병이 제한되는 경우</span>",
+   "option": {
+    "alias": "9_2-2-1-da"
+   }
+  },
+  {
+   "id": "9_2-2-1-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 합병으로 인하여 회사를 설립하는 경우</span>",
+   "option": {
+    "alias": "9_2-2-1-ra"
+   }
+  },
+  {
+   "id": "9_2-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제522조\">제522조</a>에 따른 합병을 승인하기 위한 주주총회의 결의가 있어 제6조제1항제3호라목에 따라 신고하는 경우에 다음 각 목에 해당하는 사실</span>",
+   "option": {
+    "alias": "9_2-2-2"
+   }
+  },
+  {
+   "id": "9_2-2-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 합병 후 일정기간 경영진 등의 매각제한을 한 경우</span>",
+   "option": {
+    "alias": "9_2-2-2-ga"
+   }
+  },
+  {
+   "id": "9_2-2-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 「코스닥시장 상장규정」 제69조제2항에 따른 상장예비심사청구일 현재 주주등(이하 \"상장예비심사청구일 현재 주주등\"이라 한다)이 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제522조\">제522조</a>에 따른 의결권을 행사하거나 이를 한국예탁결제원에 위임하여 해당 주주총회에 참석한 주식수(서면투표 주식수를 포함한다)에서 상장예비심사청구일 현재 주주등이 보유하는 주식수를 뺀 주식수의 의결내용에 영향을 미치지 아니하도록 찬성 및 반대(기권 및 무효를 포함한다)의 비율에 따라 의결권을 행사하지 않은 경우</span>",
+   "option": {
+    "alias": "9_2-2-2-na"
+   }
+  },
+  {
+   "id": "9_2-2-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 상장예비심사청구일 현재 주주등이 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제522조의3\">제522조의3</a>에 따른 주식매수청구권을 행사한 경우</span>",
+   "option": {
+    "alias": "9_2-2-2-da"
+   }
+  },
+  {
+   "id": "9_2-2-2-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 제1호가목부터 라목까지에 해당하는 경우</span>",
+   "option": {
+    "alias": "9_2-2-2-ra"
+   }
+  },
+  {
+   "id": "9_2-t18",
+   "type": "normal",
+   "content": "[본조신설 2009. 12. 18.]"
+  },
+  {
+   "id": "jeol-2",
+   "type": "heading1",
+   "content": "제2절 조회공시"
+  },
+  {
+   "id": "10",
+   "type": "heading2",
+   "content": "제10조(조회공시)",
+   "option": {
+    "alias": "10"
+   }
+  },
+  {
+   "id": "10-1",
+   "type": "normal",
+   "content": "① 거래소는 제6조부터 제9조의2까지, 제20조제1항, 제26조 및 제2장제3절의 규정에서 정하는 사항 또는 이에 준하는 사항으로서 세칙에서 정하는 풍문 또는 보도 등의 사실여부의 확인을 위하여 코스닥시장상장법인에게 조회공시를 요구하고 공시매체를 통하여 해당 조회공시 요구사실 및 그 내용을 공표한다. <small>&lt;개정 2005. 12. 23., 2009. 1. 28., 2009. 12. 18., 2013. 2. 22.&gt;</small>",
+   "option": {
+    "alias": "10-1"
+   }
+  },
+  {
+   "id": "10-2",
+   "type": "normal",
+   "content": "② 거래소는 제1항의 규정에 불구하고 풍문 또는 보도 등이 없더라도 코스닥상장종목의 주가 및 거래량이 거래소가 별도로 정하는 기준에 해당하는 경우 세칙에서 정하는 중요정보의 유무에 대한 조회공시를 요구할 수 있으며, 조회공시를 요구받은 코스닥시장상장법인은 요구받은 다음날까지 이에 응하여야 한다. 다만, 코스닥시장상장종목의 주가 및 거래량이 본문의 규정에 의한 최근 조회공시 요구일부터 15일 이내에 재차 본문의 규정에 의한 기준에 해당되는 경우에는 조회공시를 요구하지 아니할 수 있다. <small>&lt;개정 2005. 12. 23., 2009. 1. 28., 2010. 12. 29.&gt;</small>",
+   "option": {
+    "alias": "10-2"
+   }
+  },
+  {
+   "id": "10-3",
+   "type": "normal",
+   "content": "③ 제1항의 규정에 의한 사실여부확인 요구를 받은 해당 기업은 공시요구시점이 오전인 경우에는 당일 오후까지, 오후인 경우에는 다음날 오전까지(제37조제2항제1호 내지 제6호에 해당하는 사유로 조회공시를 요구받은 경우에는 다음날까지)에 제5조의 규정에 의한 방법에 의하여 공시내용을 거래소에 제출하여야 한다. <small>&lt;개정 2005. 12. 23., 2008. 9. 12., 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "10-3"
+   }
+  },
+  {
+   "id": "10-4",
+   "type": "normal",
+   "content": "④ 코스닥시장상장법인은 제1항의 규정에 의한 조회공시 요구사항이 제6조제1항제3호가목의 (1) 또는 (8), (9) 등에 관련되는 사항으로서 필요한 경우에는 최대주주등의 확인을 거쳐 조회공시를 하여야 한다. <small>&lt;개정 2009. 1. 28., 2011. 3. 2.&gt;</small>",
+   "option": {
+    "alias": "10-4"
+   }
+  },
+  {
+   "id": "10-5",
+   "type": "normal",
+   "content": "⑤ 거래소는 제1항의 규정에 불구하고 풍문 및 보도의 내용이 1월(제6조제1항제3호가목의 (1), (8), (9) 그 밖에 이에 준하는 사항의 경우에는 3월)이내에 해당 기업이 이미 공시한 사항인 경우에는 조회공시를 요구하지 아니할 수 있다. <small>&lt;개정 2009. 1. 28., 2011. 3. 2.&gt;</small>",
+   "option": {
+    "alias": "10-5"
+   }
+  },
+  {
+   "id": "10-6",
+   "type": "normal",
+   "content": "⑥ 코스닥시장상장법인은 제2항의 규정에 의한 조회공시 요구에 대해 세칙에서 정하는 중요정보가 없다고 답변하는 경우 제6조제1항 각 호에 해당하는 사항의 유무 또는 검토중 여부 및 이로 인한 주가 및 거래량에 대한 영향을 검토하였음을 명시하여야 하며, 이에 대한 대표이사의 확인서를 첨부하여 공시하여야 한다. <small>&lt;신설 2010. 12. 29.&gt;</small>",
+   "option": {
+    "alias": "10-6"
+   }
+  },
+  {
+   "id": "11",
+   "type": "heading2",
+   "content": "제11조(미확정공시)",
+   "option": {
+    "alias": "11"
+   }
+  },
+  {
+   "id": "11-1",
+   "type": "normal",
+   "content": "① 코스닥시장상장법인은 제10조의 규정에 의한 조회공시를 해당 법인의 의사결정 과정중에 있다는 내용으로 공시(이하 \"미확정공시\"라 한다)할 수 있다. <small>&lt;개정 2005. 12. 23., 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "11-1"
+   }
+  },
+  {
+   "id": "11-2",
+   "type": "normal",
+   "content": "② 제1항의 규정에 의하여 미확정공시를 한 코스닥시장상장법인은 해당 미확정공시일부터 확정공시시점까지 해당 의사결정과정에 대한 구체적인 진척상황을 그 공시일부터 1월 이내에 재공시하여야 한다. 다만, 미확정공시일부터 1월 이내에 확정내용 또는 진척상황의 재공시가 사실상 곤란하다고 인정되는 경우에는 해당 코스닥시장상장법인이 미확정공시 당시 명시한 기간내에 재공시할 수 있다. <small>&lt;개정 2005. 12. 23., 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "11-2"
+   }
+  },
+  {
+   "id": "11-3",
+   "type": "normal",
+   "content": "③ 제1항 및 제2항의 규정에 의하여 미확정공시를 하는 코스닥시장상장법인은 의사결정과정 중에 있다는 사실을 확인할 수 있는 입증자료를 첨부하여 공시하여야 한다. 다만, 경영상 비밀 등의 사유로 입증자료 제출이 곤란하다고 거래소가 인정하는 경우에는 대표이사의 확인서를 첨부하여 공시할 수 있다. <small>&lt;신설 2010. 12. 29.&gt;</small>",
+   "option": {
+    "alias": "11-3"
+   }
+  },
+  {
+   "id": "jeol-3",
+   "type": "heading1",
+   "content": "제3절 공정공시&lt;개정 2009. 1. 28.&gt;"
+  },
+  {
+   "id": "12",
+   "type": "heading2",
+   "content": "제12조(공정공시 대상정보등)",
+   "option": {
+    "alias": "12"
+   }
+  },
+  {
+   "id": "12-1",
+   "type": "normal",
+   "content": "① 코스닥시장상장법인은 공정공시 정보제공자가 다음 각호의 어느 하나에 해당하는 사항(이하 \"공정공시 대상정보\"라 한다)을 공정공시 정보제공대상자에게 선별적으로 제공하는 경우에는 그 사실 및 내용을 거래소에 신고하여야 한다. <small>&lt;개정 2007. 5. 11., 2009. 1. 28., 2009. 12. 18., 2013. 2. 22.&gt;</small>",
+   "option": {
+    "alias": "12-1"
+   }
+  },
+  {
+   "id": "12-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 장래 사업계획 또는 경영계획</span>",
+   "option": {
+    "alias": "12-1-1"
+   }
+  },
+  {
+   "id": "12-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 매출액, 영업손익, 법인세비용차감전계속사업손익 또는 당기순손익 등에 대한 전망 또는 예측</span>",
+   "option": {
+    "alias": "12-1-2"
+   }
+  },
+  {
+   "id": "12-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제19조의 규정에 의한 사업보고서등을 제출하기 이전의 해당 사업보고서등과 관련된 매출액, 영업손익, 법인세비용차감전계속사업손익 또는 당기순손익 등 영업실적</span>",
+   "option": {
+    "alias": "12-1-3"
+   }
+  },
+  {
+   "id": "12-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제6조부터 제9조의2까지에서 정하는 사항과 관련된 것으로서 신고시한이 경과되지 아니한 사항</span>",
+   "option": {
+    "alias": "12-1-4"
+   }
+  },
+  {
+   "id": "12-2",
+   "type": "normal",
+   "content": "② 이 규정에서 \"공정공시 정보제공자\"라 함은 다음 각호의 어느 하나에 해당하는 자를 말한다.",
+   "option": {
+    "alias": "12-2"
+   }
+  },
+  {
+   "id": "12-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 해당 코스닥시장상장법인 및 그 대리인</span>",
+   "option": {
+    "alias": "12-2-1"
+   }
+  },
+  {
+   "id": "12-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 해당 코스닥시장상장법인의 임원(이사·감사 또는 사실상 이와 동등한 지위에 있는 자를 포함한다)</span>",
+   "option": {
+    "alias": "12-2-2"
+   }
+  },
+  {
+   "id": "12-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 공정공시 대상정보에 대한 접근이 가능한 해당 코스닥시장상장법인의 직원(공정공시 대상정보와 관련이 있는 업무수행부서 및 공시업무 관련 부서의 직원을 말한다)</span>",
+   "option": {
+    "alias": "12-2-3"
+   }
+  },
+  {
+   "id": "12-3",
+   "type": "normal",
+   "content": "③ 이 규정에서 \"공정공시 정보제공대상자\"라 함은 다음 각호의 어느 하나에 해당하는 자를 말한다. <small>&lt;개정 2007. 5. 11., 2009. 1. 28., 2015. 4. 29.&gt;</small>",
+   "option": {
+    "alias": "12-3"
+   }
+  },
+  {
+   "id": "12-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>에 의한 투자매매업자·투자중개업자, 투자회사, 집합투자업자, 투자자문업자·투자일임업자, 그 임원·직원 및 이들과 위임 또는 제휴관계가 있는 자</span>",
+   "option": {
+    "alias": "12-3-1"
+   }
+  },
+  {
+   "id": "12-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 전문투자자(제1호에서 정하는 자를 제외한다) 및 그 임원·직원</span>",
+   "option": {
+    "alias": "12-3-2"
+   }
+  },
+  {
+   "id": "12-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제1호 및 제2호의 규정에 의한 자의 업무와 동일하거나 유사한 업무를 수행하는 외국의 기관투자자 및 그 임원·직원</span>",
+   "option": {
+    "alias": "12-3-3"
+   }
+  },
+  {
+   "id": "12-3-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 방송법에 의한 방송사업자 및 「<a class=\"link\" href=\"https://www.law.go.kr/법령/신문등의진흥에관한법률\">신문 등의 진흥에 관한 법률</a>」에 의한 신문·통신 등 언론사(이와 동일하거나 유사한 업무를 수행하는 국내외 법인을 포함한다) 및 그 임원·직원</span>",
+   "option": {
+    "alias": "12-3-4"
+   }
+  },
+  {
+   "id": "12-3-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률\">정보통신망이용촉진및정보보호등에관한법률</a>」에 의한 정보통신망을 이용하는 증권정보사이트 등의 운영자 및 그 임원·직원</span>",
+   "option": {
+    "alias": "12-3-5"
+   }
+  },
+  {
+   "id": "12-3-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 공정공시 대상정보를 이용하여 코스닥시장상장법인의 증권을 매수하거나 매도할 것으로 예상되는 해당 증권의 소유자</span>",
+   "option": {
+    "alias": "12-3-6"
+   }
+  },
+  {
+   "id": "12-3-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 그 밖에 제1호 내지 제6호에 준하는 자로서 거래소가 정하는 자</span>",
+   "option": {
+    "alias": "12-3-7"
+   }
+  },
+  {
+   "id": "12-4",
+   "type": "normal",
+   "content": "④ 제1항의 규정에 의한 신고는 해당 정보가 공정공시 정보제공대상자에게 제공되기 이전까지 하여야 한다. 다만, 공정공시 정보제공자가 경미한 과실 또는 착오로 제공한 경우에는 제공한 당일에 이를 신고하여야 하며, 해당 코스닥시장상장법인의 임원이 그 제공사실을 알 수 없었음을 거래소에 소명하는 경우에는 이를 알게 된 날에 신고할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "12-4"
+   }
+  },
+  {
+   "id": "13",
+   "type": "heading2",
+   "content": "제13조(자회사의 공정공시 대상 정보)",
+   "option": {
+    "alias": "13"
+   }
+  },
+  {
+   "id": "13-t0",
+   "type": "normal",
+   "content": "지주회사인 코스닥시장상장법인은 해당 코스닥시장상장법인의 공정공시정보제공자가 자회사의 공정공시대상정보를 공정공시정보제공대상자에게 제공하는 경우 제12조 및 제14조의 규정에 따라 거래소에 신고하여야 한다. 이 경우 자회사의 범위는 지주회사가 소유하고 있는 자회사 주식의 최근 사업연도말 재무상태표상 가액(사업연도중 편입하는 경우에는 그 취득가액)이 지주회사의 최근 사업연도말 자산총액의 100분의 10 이상인 자회사로 한다. <small>&lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "14",
+   "type": "heading2",
+   "content": "제14조(신고방법)",
+   "option": {
+    "alias": "14"
+   }
+  },
+  {
+   "id": "14-1",
+   "type": "normal",
+   "content": "① 제12조제4항의 규정에 의한 신고는 제5조의 규정에서 정하는 방법에 의하여 신고하여야 한다. 다만, 신고내용의 분량이 방대한 경우에는 이를 요약하여 신고하고 해당 법인의 홈페이지 등에 원문 및 요약자료를 게시하게 할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "14-1"
+   }
+  },
+  {
+   "id": "14-2",
+   "type": "normal",
+   "content": "② 코스닥시장상장법인은 제12조제1항제4호에서 규정하는 신고사항이 제6조부터 제9조의2까지의 규정에 의한 공시의무사항과 중복되는 경우에는 제6조부터 제9조의2까지의 규정에 의하여 신고하여야 한다. 다만, 이 경우 신고시한은 제12조제4항의 규정에서 정하는 바에 따른다. <small>&lt;개정 2009. 1. 28., 2009. 12. 18., 2013. 2. 22.&gt;</small>",
+   "option": {
+    "alias": "14-2"
+   }
+  },
+  {
+   "id": "15",
+   "type": "heading2",
+   "content": "제15조(공정공시의무의 적용예외)",
+   "option": {
+    "alias": "15"
+   }
+  },
+  {
+   "id": "15-t0",
+   "type": "normal",
+   "content": "제12조 내지 제14조의 규정에도 불구하고 다음 각호의 어느 하나에 해당하는 경우에는 이 절의 규정을 적용하지 아니한다. <small>&lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "15-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 공정공시 정보제공자가 보도목적의 취재에 응하여 제12조제3항제4호에서 규정하는 자에게 공정공시 대상정보를 제공하는 경우</span>",
+   "option": {
+    "alias": "15-0-1"
+   }
+  },
+  {
+   "id": "15-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 공정공시 정보제공자가 다음 각목의 어느 하나에 해당하는 자에게 공정공시 대상정보를 제공하는 경우</span>",
+   "option": {
+    "alias": "15-0-2"
+   }
+  },
+  {
+   "id": "15-0-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 변호사, 공인회계사 등 코스닥시장상장법인과의 위임계약에 따른 수임업무의 이행과 관련하여 비밀유지의무가 있는 자</span>",
+   "option": {
+    "alias": "15-0-2-ga"
+   }
+  },
+  {
+   "id": "15-0-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 합법적이고 일상적인 업무의 일환으로 제공된 정보에 대하여 비밀을 유지하기로 명시적으로 동의한 자</span>",
+   "option": {
+    "alias": "15-0-2-na"
+   }
+  },
+  {
+   "id": "15-0-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제335조의3\">제335조의3</a>에 의하여 금융위원회로부터 신용평가업의 인가를 받은 자</span>",
+   "option": {
+    "alias": "15-0-2-da"
+   }
+  },
+  {
+   "id": "15-0-2-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 그 밖에 가목 내지 다목에 준하는 자로 거래소가 정하는 자</span>",
+   "option": {
+    "alias": "15-0-2-ra"
+   }
+  },
+  {
+   "id": "16",
+   "type": "heading2",
+   "content": "제16조(예측정보에 대한 면책)",
+   "option": {
+    "alias": "16"
+   }
+  },
+  {
+   "id": "16-t0",
+   "type": "normal",
+   "content": "거래소는 코스닥시장상장법인이 향후의 예측 또는 전망과 관련한 공정공시 의무사항에 대하여 다음 각호의 방법으로 공정공시하는 경우 그 결과가 해당 예측 또는 전망과 일치하지 않더라도 제32조의 규정에 의한 제재조치를 하지 아니할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "16-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 해당 기재 또는 표시가 예측정보라는 사실이 명시되어 있을 것</span>",
+   "option": {
+    "alias": "16-0-1"
+   }
+  },
+  {
+   "id": "16-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 예측 또는 전망과 관련된 가정 또는 판단의 근거가 명시되어 있을 것</span>",
+   "option": {
+    "alias": "16-0-2"
+   }
+  },
+  {
+   "id": "16-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 해당 기재 또는 표시가 합리적 근거 또는 가정에 기초하여 성실하게 행하여졌을 것</span>",
+   "option": {
+    "alias": "16-0-3"
+   }
+  },
+  {
+   "id": "16-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 해당 기재 또는 표시에 대하여 예측치와 실제 결과치가 다를 수 있다는 주의문구가 명시되어 있을 것</span>",
+   "option": {
+    "alias": "16-0-4"
+   }
+  },
+  {
+   "id": "17",
+   "type": "heading2",
+   "content": "제17조(다른 공시의무 등과의 관계)",
+   "option": {
+    "alias": "17"
+   }
+  },
+  {
+   "id": "17-t0",
+   "type": "normal",
+   "content": "이 절에서 정하고 있는 공정공시 의무는 이 편의 규정에 의한 다른 공시의무에 영향을 미치지 아니한다. <small>&lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "18",
+   "type": "heading2",
+   "content": "제18조(운영기준)",
+   "option": {
+    "alias": "18"
+   }
+  },
+  {
+   "id": "18-t0",
+   "type": "normal",
+   "content": "이 절에서 정하고 있는 사항의 시행과 관련하여 필요한 사항은 거래소가 별도로 정한다."
+  },
+  {
+   "id": "jeol-4",
+   "type": "heading1",
+   "content": "제4절 정기보고서 등의 제출&lt;개정 2009. 1. 28.&gt;"
+  },
+  {
+   "id": "19",
+   "type": "heading2",
+   "content": "제19조(사업보고서등 신고서 제출&lt;개정 2008. 9. 12.&gt;)",
+   "option": {
+    "alias": "19"
+   }
+  },
+  {
+   "id": "19-1",
+   "type": "normal",
+   "content": "① 코스닥시장상장법인은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제159조\">제159조</a>, <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제160조\">제160조</a> 및 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제165조\">제165조</a>의 규정에 의한 사업보고서, 반기보고서 및 분기보고서(이하 \"사업보고서등\"이라 한다)를 법정제출기한내에 거래소에 제출하여야 한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "19-1"
+   }
+  },
+  {
+   "id": "19-2",
+   "type": "normal",
+   "content": "② 삭제 <small>&lt;2013. 2. 22.&gt;</small>",
+   "option": {
+    "alias": "19-2"
+   }
+  },
+  {
+   "id": "19-3",
+   "type": "normal",
+   "content": "③ 삭제 <small>&lt;2008. 9. 12.&gt;</small>",
+   "option": {
+    "alias": "19-3"
+   }
+  },
+  {
+   "id": "jeol-5",
+   "type": "heading1",
+   "content": "제5절 상장외국법인의 공시&lt;신설 2005. 12. 23., 2009. 1. 28.&gt;"
+  },
+  {
+   "id": "20",
+   "type": "heading2",
+   "content": "제20조(상장외국법인의 공시사항 등&lt;개정 2009. 1. 28.&gt;)",
+   "option": {
+    "alias": "20"
+   }
+  },
+  {
+   "id": "20-1",
+   "type": "normal",
+   "content": "① 상장외국법인이 다음 각호의 어느 하나에 해당하는 사실이 발생한 경우에는 그 사실을 그 사유 발생일 당일[본국 거래소(제3국 거래소에 상장된 경우에는 제3국 거래소를 포함한다. 이하 같다)에 신고하는 경우에는 본국 거래소와 동시에 신고하여야 한다. 이하 이항에서 같다]에 거래소에 신고하여야 하며, 부득이한 사유로 세칙에서 정하는 바에 따라 신고한 경우에는 당일에 신고한 것으로 본다. 이 경우 제1호의 신고시한은 해당 공시신고 사항의 시한을 적용하되, 제1호의 신고시한 이전에 본국 거래소에 신고하는 경우에는 그러하지 아니하다. <small>&lt;개정 2011. 11. 4., 2013. 2. 22., 2019. 6. 26., 2021. 8. 25.&gt;</small>",
+   "option": {
+    "alias": "20-1"
+   }
+  },
+  {
+   "id": "20-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제6조부터 제7조까지 및 제26조의 규정에서 정하는 사항. 이 경우 제7조제1항의 규정을 적용함에 있어 외국지주회사가 신고하여야 하는 자회사의 범위는 자회사의 최근 사업연도말 자산총액이 외국지주회사의 최근 사업연도말 자산총액의 100분의 10이상인 것으로 하고, 동조제2항의 경우에는 자회사의 최근 사업연도말 자산총액이 외국지주회사의 최근 사업연도말 자산총액의 100분의 10미만인 것으로 한다.</span>",
+   "option": {
+    "alias": "20-1-1"
+   }
+  },
+  {
+   "id": "20-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 본국 거래소에 투자자에 대한 투자판단 자료 제공을 위하여 신고 또는 보고하는 경우</span>",
+   "option": {
+    "alias": "20-1-2"
+   }
+  },
+  {
+   "id": "20-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 주식의 양도제한, 상장외국법인의 국유화 등 주주 또는 해당 상장외국법인에 중대한 영향을 미치는 본국의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>령 등이 변경된 때</span>",
+   "option": {
+    "alias": "20-1-3"
+   }
+  },
+  {
+   "id": "20-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 해당 상장외국법인의 주식에 대하여 본국거래소 또는 증권관계기관에 공개매수 또는 안정조작 등이 행해지는 때</span>",
+   "option": {
+    "alias": "20-1-4"
+   }
+  },
+  {
+   "id": "20-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 증권관계기관·본국 거래소로부터 관계 법규 위반으로 조치를 받은 때 또는 매매거래정지·해제, 상장폐지 등의 조치(해당 법인이 이를 요청한 때를 포함한다)를 받은 때</span>",
+   "option": {
+    "alias": "20-1-5"
+   }
+  },
+  {
+   "id": "20-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 본국 거래소로부터 조회공시를 요구 받은 때</span>",
+   "option": {
+    "alias": "20-1-6"
+   }
+  },
+  {
+   "id": "20-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 해당 상장외국법인의 주식을 원주식으로 하는 외국주식예탁증권의 취득 또는 처분에 관한 결정이 있은 때</span>",
+   "option": {
+    "alias": "20-1-7"
+   }
+  },
+  {
+   "id": "20-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 상장외국법인인 외국지주회사와 그 자회사(외국지주회사가 출자한 법인에 한한다. 이하 이 호에서 같다)의 설립근거지가 다른 경우로서 자회사가 본국 정부로부터 상장외국법인인 외국지주회사에 대한 외화송금제한 또는 이에 준하는 조치를 받은 때(조치의 내용이 변경된 경우를 포함한다)</span>",
+   "option": {
+    "alias": "20-1-8"
+   }
+  },
+  {
+   "id": "20-1-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 「코스닥시장 상장규정」 제15조제2항부터 같은 조 제7항까지에 따라 감사인을 선임(기존 감사인과 다른 감사인을 선임하는 경우로 한정한다), 해임 또는 변경한 경우</span>",
+   "option": {
+    "alias": "20-1-9"
+   }
+  },
+  {
+   "id": "20-1-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">10. 제1호 내지 제9호 외에 국내 증권시장 및 투자자에게 중대한 영향을 미치는 사실이 발생한 때</span>",
+   "option": {
+    "alias": "20-1-10"
+   }
+  },
+  {
+   "id": "20-2",
+   "type": "normal",
+   "content": "② 상장외국법인은 제10조제3항의 규정에 불구하고 조회공시를 요구받은 다음날까지 이에 응하여야 한다. 다만, 조회공시 요구대상 중 보도의 범위는 세칙으로 정할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "20-2"
+   }
+  },
+  {
+   "id": "20-t12",
+   "type": "normal",
+   "content": "[전문개정 2005. 12. 23.]"
+  },
+  {
+   "id": "21",
+   "type": "heading2",
+   "content": "제21조(상장외국법인의 신고사항&lt;개정 2009. 1. 28.&gt;)",
+   "option": {
+    "alias": "21"
+   }
+  },
+  {
+   "id": "21-t0",
+   "type": "normal",
+   "content": "상장외국법인은 거래소가 주권 등의 발행 및 관리에 필요하다고 인정하여 세칙에서 정하는 사항에 관한 사실 또는 결정 이 있는 때에는 지체없이 거래소에 신고하여야 한다. <small>&lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "21-t1",
+   "type": "normal",
+   "content": "[본조신설 2005. 12. 23.]"
+  },
+  {
+   "id": "22",
+   "type": "heading2",
+   "content": "제22조(상장외국법인 공시책임자 및 공시대리인의 지정 등&lt;개정 2019. 5. 2.&gt;)",
+   "option": {
+    "alias": "22"
+   }
+  },
+  {
+   "id": "22-1",
+   "type": "normal",
+   "content": "① 상장외국법인(국내소재외국지주회사를 포함한다. 이하 이 조에서 같다)은 제20조 또는 제21조에 따른 신고를 위하여 공시책임자 및 제44조의2제1항에 따른 공시대리인 각 1인과 1인 이상의 공시담당자를 지정하여야 한다. 다만, 2인 이상의 공시담당자를 지정하고, 그 중 1인이 세칙으로 정하는 요건을 갖춘 경우 공시대리인을 지정하지 않을 수 있다. <small>&lt;개정 2019. 5. 2.&gt;</small>",
+   "option": {
+    "alias": "22-1"
+   }
+  },
+  {
+   "id": "22-2",
+   "type": "normal",
+   "content": "② 상장외국법인 공시대리인에 관하여 제44조의2제2항부터 제5항까지의 규정을 적용한다. <small>&lt;개정 2019. 5. 2.&gt;</small>",
+   "option": {
+    "alias": "22-2"
+   }
+  },
+  {
+   "id": "22-3",
+   "type": "normal",
+   "content": "③ 삭제 <small>&lt;2019. 5. 2.&gt;</small>",
+   "option": {
+    "alias": "22-3"
+   }
+  },
+  {
+   "id": "22-4",
+   "type": "normal",
+   "content": "④ 삭제 <small>&lt;2019. 5. 2.&gt;</small>",
+   "option": {
+    "alias": "22-4"
+   }
+  },
+  {
+   "id": "22-5",
+   "type": "normal",
+   "content": "⑤ 삭제 <small>&lt;2019. 5. 2.&gt;</small>",
+   "option": {
+    "alias": "22-5"
+   }
+  },
+  {
+   "id": "22-t5",
+   "type": "normal",
+   "content": "[본조신설 2005. 12. 23.]"
+  },
+  {
+   "id": "23",
+   "type": "heading2",
+   "content": "제23조(상장외국법인의 공시언어 등&lt;개정 2009. 1. 28.&gt;)",
+   "option": {
+    "alias": "23"
+   }
+  },
+  {
+   "id": "23-1",
+   "type": "normal",
+   "content": "① 제20조 및 제21조의 규정에 의한 신고는 한글로 하여야 한다. 다만, 해당 상장외국법인이 불가피한 사유로 인하여 한글로 신고할 수 없다고 거래소가 인정하는 경우에는 해당 상장외국법인에게 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>어로 신고하게 한 후, 해당 상장외국법인이 동 사유가 해소된 때 지체없이 한글로 신고하도록 요구할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "23-1"
+   }
+  },
+  {
+   "id": "23-2",
+   "type": "normal",
+   "content": "② 상장외국법인이 제20조 및 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제21조\">제21조</a>의 규정에 의한 신고를 함에 있어 화폐단위는 본국통화 및 세칙으로 정하는 기준환율로 환산한 원화를 병기함을 원칙으로 한다. 다만, 해당 상장외국법인이 불가피한 사유로 인하여 원화로 표기할 수 없다고 거래소가 인정하는 경우에는 본국통화로 신고하게 할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "23-2"
+   }
+  },
+  {
+   "id": "23-t2",
+   "type": "normal",
+   "content": "[본조신설 2005. 12. 23.]"
+  },
+  {
+   "id": "24",
+   "type": "heading2",
+   "content": "제24조(상장외국법인에 대한 공시시한의 산정방법 등&lt;개정 2009. 1. 28.&gt;)",
+   "option": {
+    "alias": "24"
+   }
+  },
+  {
+   "id": "24-t0",
+   "type": "normal",
+   "content": "상장외국법인의 공시시한은 공시의무 발생시점의 국내시간을 기준으로 산정하며, 거래소가 불가피하다고 인정하는 경우에는 해당 상장외국법인의 시차를 고려하여 공시시한을 달리 운영할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "24-t1",
+   "type": "normal",
+   "content": "[본조신설 2005. 12. 23.]"
+  },
+  {
+   "id": "25",
+   "type": "heading2",
+   "content": "제25조(상장외국법인에 대한 불성실공시의 적용예외&lt;개정 2009. 1. 28.&gt;)",
+   "option": {
+    "alias": "25"
+   }
+  },
+  {
+   "id": "25-t0",
+   "type": "normal",
+   "content": "거래소는 상장외국법인의 불성실공시에 대한 조치를 국내기업에 준하여 처리하되, 해당 상장외국법인의 지리적 여건, 본국의 관습 등을 고려하여 이를 적용하지 아니할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "25-t1",
+   "type": "normal",
+   "content": "[본조신설 2005. 12. 23.]"
   }
  ]
 }
