@@ -1,0 +1,963 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-sub-ch3",
+   "type": "normal",
+   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정 시행세칙(2026년 10월 2일 시행, 규정 제2514호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-listing-sub-ch3"
+   }
+  },
+  {
+   "id": "listing-sub-ch3-jeol-1",
+   "type": "heading1",
+   "content": "제1절 외국주식등"
+  },
+  {
+   "id": "listing-sub-64",
+   "type": "heading2",
+   "content": "제64조(외국주식등의 상장예비심사신청 등)",
+   "option": {
+    "alias": "listing-sub-64"
+   }
+  },
+  {
+   "id": "listing-sub-64-1",
+   "type": "normal",
+   "content": "① 규정 제60조제2항에 따른 외국주식등의 상장예비심사신청서와 첨부서류는 별표 1에서 정한다.",
+   "option": {
+    "alias": "listing-sub-64-1"
+   }
+  },
+  {
+   "id": "listing-sub-64-2",
+   "type": "normal",
+   "content": "② 규정 제60조제2항에 따른 외국주식등의 신규상장신청서와 첨부서류는 별표 2에서 정한다.",
+   "option": {
+    "alias": "listing-sub-64-2"
+   }
+  },
+  {
+   "id": "listing-sub-65",
+   "type": "heading2",
+   "content": "제65조(외국주식등의 신규상장 의무보유의 예외)",
+   "option": {
+    "alias": "listing-sub-65"
+   }
+  },
+  {
+   "id": "listing-sub-65-1",
+   "type": "normal",
+   "content": "① 규정 제61조제1항제1호 단서에서 \"세칙으로 정하는 경우\"란 제23조제1항 각 호의 어느 하나에 해당하는 경우를 말한다. 이 경우 제23조제2항을 준용한다.",
+   "option": {
+    "alias": "listing-sub-65-1"
+   }
+  },
+  {
+   "id": "listing-sub-65-2",
+   "type": "normal",
+   "content": "② 규정 제61조제1항제2호 단서에서 \"세칙으로 정하는 경우\"란 제23조제3항 각 호의 어느 하나에 해당하는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-65-2"
+   }
+  },
+  {
+   "id": "listing-sub-65-3",
+   "type": "normal",
+   "content": "③ 규정 제61조제1항제3호 단서에서 \"세칙으로 정하는 경우\"란 제23조제4항(제2호는 제외한다) 각 호의 어느 하나에 해당하는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-65-3"
+   }
+  },
+  {
+   "id": "listing-sub-65-4",
+   "type": "normal",
+   "content": "④ 규정 제61조제1항제4호 단서에서 \"세칙으로 정하는 경우\"란 제23조제5항(제2호는 제외한다) 각 호의 어느 하나에 해당하는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-65-4"
+   }
+  },
+  {
+   "id": "listing-sub-65-5",
+   "type": "normal",
+   "content": "⑤ 규정 제61조제1항제5호 단서에 따른 취득가격과 공모가격의 괴리율은 제23조제6항 각 호에서 정하는 방법으로 산정한다.",
+   "option": {
+    "alias": "listing-sub-65-5"
+   }
+  },
+  {
+   "id": "listing-sub-66",
+   "type": "heading2",
+   "content": "제66조(외국주식등의 신규상장 심사요건 적용방법)",
+   "option": {
+    "alias": "listing-sub-66"
+   }
+  },
+  {
+   "id": "listing-sub-66-t0",
+   "type": "normal",
+   "content": "규정 제62조제1항제1호가목1) 본문에서 \"세칙으로 정하는 경우\"란 제26조제1항에 해당하는 경우를 말한다."
+  },
+  {
+   "id": "listing-sub-67",
+   "type": "heading2",
+   "content": "제67조(외국기술성장기업에 대한 특례)",
+   "option": {
+    "alias": "listing-sub-67"
+   }
+  },
+  {
+   "id": "listing-sub-67-1",
+   "type": "normal",
+   "content": "① 규정 제63조제1항 각 호 외의 부분 전단에서 \"세칙으로 정하는 바에 따라 기술력과 성장성이 인정되는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-67-1"
+   }
+  },
+  {
+   "id": "listing-sub-67-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 상장예비심사 신청일 전 6개월 이내에 2개 전문평가기관의 기술 등에 대한 평가를 받고 그 평가결과가 모두 A등급 이상인 경우</span>",
+   "option": {
+    "alias": "listing-sub-67-1-1"
+   }
+  },
+  {
+   "id": "listing-sub-67-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 기준시가총액이 1조원 이상으로서 규정 제62조제1항제6호에 따른 질적 심사를 통하여 기술력이나 성장성이 인정되는 경우</span>",
+   "option": {
+    "alias": "listing-sub-67-1-2"
+   }
+  },
+  {
+   "id": "listing-sub-67-2",
+   "type": "normal",
+   "content": "② 규정 제63조제1항제2호에서 \"세칙으로 정하는 요건\"이란 다음 각 호의 요건 모두를 말한다. 다만, 「증권 인수업무 등에 관한 규정」에 따른 대표주관회사가 아닌 상장주선인에 대하여는 다음 각 호의 요건을 적용하지 않는다. <small>&lt;개정 2022. 2. 14., 2023. 3. 9., 2023. 12. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-67-2"
+   }
+  },
+  {
+   "id": "listing-sub-67-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 상장예비심사 신청일을 기준으로 최근 3년 이내에 혁신기술기업의 상장을 주선한 실적이 있을 것. 다만, 시장상황이나 경제사정의 급격한 변동 등으로 인하여 거래소가 불가피하다고 인정하는 경우는 예외로 한다.</span>",
+   "option": {
+    "alias": "listing-sub-67-2-1"
+   }
+  },
+  {
+   "id": "listing-sub-67-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 최근 3년 이내(상장예비심사 신청일을 기준으로 한다)에 상장을 주선한 코스닥시장 상장외국기업 또는 국내소재외국지주회사가 상장일부터 2년 이내에 이 규정에 따른 투자주의 환기종목 또는 관리종목으로 지정되거나, 형식적 상장폐지 사유 또는 상장적격성 실질심사에 따른 상장폐지 사유가 발생하지 않았을 것</span>",
+   "option": {
+    "alias": "listing-sub-67-2-2"
+   }
+  },
+  {
+   "id": "listing-sub-68",
+   "type": "heading2",
+   "content": "제68조(외국주식등의 변경상장 및 추가상장 신청서류)",
+   "option": {
+    "alias": "listing-sub-68"
+   }
+  },
+  {
+   "id": "listing-sub-68-t0",
+   "type": "normal",
+   "content": "규정 제65조제1항에 따른 외국주식등의 변경·추가상장신청서와 첨부서류는 별표 5에서 정한다."
+  },
+  {
+   "id": "listing-sub-69",
+   "type": "heading2",
+   "content": "제69조(외국주식등의 투자주의 환기종목, 관리종목 및 상장폐지)",
+   "option": {
+    "alias": "listing-sub-69"
+   }
+  },
+  {
+   "id": "listing-sub-69-1",
+   "type": "normal",
+   "content": "① 규정 제66조에 따른 투자주의 환기종목 지정 및 해제 시기는 별표 9에서 정한다.",
+   "option": {
+    "alias": "listing-sub-69-1"
+   }
+  },
+  {
+   "id": "listing-sub-69-2",
+   "type": "normal",
+   "content": "② 규정 제67조에 따른 외국주식등의 관리종목 지정 및 해제 시기는 별표 10에서 정한다.",
+   "option": {
+    "alias": "listing-sub-69-2"
+   }
+  },
+  {
+   "id": "listing-sub-69-3",
+   "type": "normal",
+   "content": "③ 제83조제2항에도 불구하고 코스닥시장 상장외국기업에 관리종목 지정 사유 또는 형식적 상장폐지 사유를 적용하는 경우에는 최근 사업연도 종료일 현재 외국환거래규정에 따라 지정·고시되는 기준환율에 따라 대한민국 통화로 환산하여 적용한다. 다만, 규정 제66조제1항에 따라 규정 제52조제1항제2호아목·자목을 준용하는 경우 반기 말의 자기자본은 반기 종료일 현재 외국환거래규정에 따라 지정·고시되는 기준환율을 기준으로 산정한다. <small>&lt;개정 2022. 12. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-69-3"
+   }
+  },
+  {
+   "id": "listing-sub-69-4",
+   "type": "normal",
+   "content": "④ 규정 제68조제1항에 따라 보통주식에 대한 상장적격성 실질심사 사유를 준용하는 경우 제61조제1항제4호마목 및 바목의 \"국내소재외국지주회사\"는 \"외국지주회사\"로 본다.",
+   "option": {
+    "alias": "listing-sub-69-4"
+   }
+  },
+  {
+   "id": "listing-sub-ch3-jeol-2",
+   "type": "heading1",
+   "content": "제2절 기업인수목적회사주식"
+  },
+  {
+   "id": "listing-sub-70",
+   "type": "heading2",
+   "content": "제70조(기업인수목적회사주식의 상장예비심사신청 등)",
+   "option": {
+    "alias": "listing-sub-70"
+   }
+  },
+  {
+   "id": "listing-sub-70-1",
+   "type": "normal",
+   "content": "① 규정 제69조제1항에 따른 기업인수목적회사주식의 상장예비심사신청서와 첨부서류는 별표 1에서 정한다.",
+   "option": {
+    "alias": "listing-sub-70-1"
+   }
+  },
+  {
+   "id": "listing-sub-70-2",
+   "type": "normal",
+   "content": "② 규정 제69조제1항에 따른 기업인수목적회사주식의 신규상장신청서와 첨부서류는 별표 2에서 정한다.",
+   "option": {
+    "alias": "listing-sub-70-2"
+   }
+  },
+  {
+   "id": "listing-sub-70-3",
+   "type": "normal",
+   "content": "③ 규정 제70조제1항제9호 각 목 외의 부분에 따라 기업인수목적회사는 별표 13에 따른 정관 필수 기재사항을 정관으로 정하여야 한다.",
+   "option": {
+    "alias": "listing-sub-70-3"
+   }
+  },
+  {
+   "id": "listing-sub-70-4",
+   "type": "normal",
+   "content": "④ 규정 제70조제1항제10호에 따라 기업인수목적회사의 상장예비심사 신청일 현재 주주등은 다음 각 호의 사항을 약정하여야 한다.",
+   "option": {
+    "alias": "listing-sub-70-4"
+   }
+  },
+  {
+   "id": "listing-sub-70-4-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 상장예비심사 신청일 현재 주주등은 기업인수목적회사 주식의 최초 모집 이전에 취득한 주식등(해당 주식등에 부여된 전환권 등의 권리행사로 취득한 주식을 포함한다)에 대하여 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제522조\">제522조</a>에 따른 의결권을 행사하지 아니하거나 이를 예탁결제원에 위임하여 해당 주주총회에 참석한 주식 수(서면투표 주식 수를 포함한다)에서 이를 뺀 주식수의 의결내용에 영향을 미치지 않도록 찬성 및 반대(기권 및 무효를 포함한다)의 비율에 따라 의결권을 행사하겠다는 내용</span>",
+   "option": {
+    "alias": "listing-sub-70-4-1"
+   }
+  },
+  {
+   "id": "listing-sub-70-4-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 상장예비심사 신청일 현재 주주등은 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제522조의3\">제522조의3</a>에 따른 주식매수청구권을 행사하지 않겠다는 내용</span>",
+   "option": {
+    "alias": "listing-sub-70-4-2"
+   }
+  },
+  {
+   "id": "listing-sub-70-4-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 상장예비심사 신청일 현재 주주등은 기업인수목적회사가 금융위원회의 「금융투자업규정」 제1-4조의2제5항제2호 각 목의 어느 하나에 해당되어 해산되는 경우 예치기관등에 예치 또는 신탁된 금전의 반환과 관련하여 정관에서 정하는 방법 및 절차를 준수하겠다는 내용</span>",
+   "option": {
+    "alias": "listing-sub-70-4-3"
+   }
+  },
+  {
+   "id": "listing-sub-70-4-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 상장예비심사 신청일 현재 주주등이 제1호부터 제3호까지의 규정에 따른 약정을 위반하여 손해가 발생할 경우 그 손해에 대한 배상책임의무를 부담하겠다는 내용</span>",
+   "option": {
+    "alias": "listing-sub-70-4-4"
+   }
+  },
+  {
+   "id": "listing-sub-71",
+   "type": "heading2",
+   "content": "제71조(기업인수목적회사주식의 변경상장 및 추가상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-71"
+   }
+  },
+  {
+   "id": "listing-sub-71-t0",
+   "type": "normal",
+   "content": "규정 제71조제1항에 따른 기업인수목적회사주식의 변경·추가상장신청서와 첨부서류는 별표 5에서 정한다."
+  },
+  {
+   "id": "listing-sub-72",
+   "type": "heading2",
+   "content": "제72조(기업인수목적회사주식의 관리종목 지정)",
+   "option": {
+    "alias": "listing-sub-72"
+   }
+  },
+  {
+   "id": "listing-sub-72-1",
+   "type": "normal",
+   "content": "① 규정 제72조제2항제1호의 임원의 자격 요건 미달 사유에 따른 관리종목 지정 및 해제와 관련하여 기업인수목적회사는 임원을 선임하거나 임원의 자격이 상실된 경우 임원의 자격 충족 여부에 관한 확인서를 제출하여야 한다.",
+   "option": {
+    "alias": "listing-sub-72-1"
+   }
+  },
+  {
+   "id": "listing-sub-72-2",
+   "type": "normal",
+   "content": "② 규정 제72조제2항제2호의 주식분산 미달 사유에 따른 관리종목 지정과 관련하여 기업인수목적회사는 별지 제30호 서식의 주주명부요약표와 거래소가 필요하다고 인정하는 서류를 사업보고서 법정 제출기한으로부터 5일 이내에 제출하여야 한다. 이 경우 기업인수목적회사는 공시규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#54\">제54조</a>제1항에 따른 전자공시 시스템을 통하여 제출할 수 있다.",
+   "option": {
+    "alias": "listing-sub-72-2"
+   }
+  },
+  {
+   "id": "listing-sub-72-3",
+   "type": "normal",
+   "content": "③ 규정 제72조제4항에 따른 관리종목 지정 및 해제 시기는 별표 10에서 정한다.",
+   "option": {
+    "alias": "listing-sub-72-3"
+   }
+  },
+  {
+   "id": "listing-sub-73",
+   "type": "heading2",
+   "content": "제73조(기업인수목적회사주식의 상장폐지)",
+   "option": {
+    "alias": "listing-sub-73"
+   }
+  },
+  {
+   "id": "listing-sub-73-1",
+   "type": "normal",
+   "content": "① 규정 제73조제1항 단서에서 \"세칙으로 정하는 사유\"란 제61조제1항제3호다목의 사유를 말한다.",
+   "option": {
+    "alias": "listing-sub-73-1"
+   }
+  },
+  {
+   "id": "listing-sub-73-2",
+   "type": "normal",
+   "content": "② 규정 제73조제2항제9호가목4)에서 \"세칙으로 정하는 특별한 이해관계가 있는 법인\"이란 다음 각 호의 어느 하나에 해당하는 법인을 말한다.",
+   "option": {
+    "alias": "listing-sub-73-2"
+   }
+  },
+  {
+   "id": "listing-sub-73-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제6조\">제6조</a>제4항제14호다목에 따른 금융투자업자</span>",
+   "option": {
+    "alias": "listing-sub-73-2-1"
+   }
+  },
+  {
+   "id": "listing-sub-73-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 상장예비심사 신청일 현재 기업인수목적회사의 주주등(제1호의 금융투자업자는 제외한다. 이하 이 항에서 같다)</span>",
+   "option": {
+    "alias": "listing-sub-73-2-2"
+   }
+  },
+  {
+   "id": "listing-sub-73-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 다음 각 목의 어느 하나에 해당하는 자가 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제9조\">제9조</a>제1항에 따른 대주주인 회사</span>",
+   "option": {
+    "alias": "listing-sub-73-2-3"
+   }
+  },
+  {
+   "id": "listing-sub-73-2-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 제1호의 금융투자업자(해당 금융투자업자의 임직원으로서 해당 기업인수목적회사의 설립·운영과 관련된 업무를 수행하였거나 수행 중인 자, 그 배우자 및 직계존비속을 포함한다)</span>",
+   "option": {
+    "alias": "listing-sub-73-2-3-ga"
+   }
+  },
+  {
+   "id": "listing-sub-73-2-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 제2호의 상장예비심사 신청일 현재 주주등(해당 주주등이 법인인 경우 그 법인의 임원, 그 배우자 및 직계존비속을 포함하며, 개인인 경우 그 배우자 및 직계존비속을 포함한다)</span>",
+   "option": {
+    "alias": "listing-sub-73-2-3-na"
+   }
+  },
+  {
+   "id": "listing-sub-73-2-3-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 해당 기업인수목적회사의 임직원(임직원의 배우자 및 직계존비속을 포함한다)</span>",
+   "option": {
+    "alias": "listing-sub-73-2-3-da"
+   }
+  },
+  {
+   "id": "listing-sub-73-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제3호 각 목의 어느 하나에 해당하는 자가 발행주식 총수의 100분의 5 이상을 소유하는 회사</span>",
+   "option": {
+    "alias": "listing-sub-73-2-4"
+   }
+  },
+  {
+   "id": "listing-sub-73-2-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 제1호의 금융투자업자 또는 제2호의 상장예비심사 신청일 현재 주주등(해당 주주등이 법인인 경우로 한정한다. 이하 이 조에서 같다)의 대주주 및 「<a class=\"link\" href=\"https://www.law.go.kr/법령/독점규제및공정거래에관한법률\">독점규제 및 공정거래에 관한 법률</a>」에 따른 계열회사(이하 이 조에서 \"계열회사\"라 한다)</span>",
+   "option": {
+    "alias": "listing-sub-73-2-5"
+   }
+  },
+  {
+   "id": "listing-sub-73-2-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 해당 기업인수목적회사, 제1호의 금융투자업자 또는 제2호의 상장예비심사 신청일 현재 주주등과 임직원을 겸직하거나 최근 2년 이내에 임직원을 겸직하였던 법인</span>",
+   "option": {
+    "alias": "listing-sub-73-2-6"
+   }
+  },
+  {
+   "id": "listing-sub-73-3",
+   "type": "normal",
+   "content": "③ 제2항제4호의 소유주식 수에는 다음 각 호의 주식 수를 포함한다.",
+   "option": {
+    "alias": "listing-sub-73-3"
+   }
+  },
+  {
+   "id": "listing-sub-73-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 주식등의 권리행사 등으로 발행될 수 있는 주식 수</span>",
+   "option": {
+    "alias": "listing-sub-73-3-1"
+   }
+  },
+  {
+   "id": "listing-sub-73-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제2항제1호의 금융투자업자의 계열회사가 소유하는 주식 수</span>",
+   "option": {
+    "alias": "listing-sub-73-3-2"
+   }
+  },
+  {
+   "id": "listing-sub-73-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제2항제2호의 상장예비심사 신청일 현재 주주등의 계열회사가 소유하는 주식 수</span>",
+   "option": {
+    "alias": "listing-sub-73-3-3"
+   }
+  },
+  {
+   "id": "listing-sub-74",
+   "type": "heading2",
+   "content": "제74조(합병상장예비심사)",
+   "option": {
+    "alias": "listing-sub-74"
+   }
+  },
+  {
+   "id": "listing-sub-74-t0",
+   "type": "normal",
+   "content": "규정 제74조에 따른 상장예비심사신청서와 첨부서류는 별표 1에서 정한다."
+  },
+  {
+   "id": "listing-sub-75",
+   "type": "heading2",
+   "content": "제75조(합병상장 심사요건 등)",
+   "option": {
+    "alias": "listing-sub-75"
+   }
+  },
+  {
+   "id": "listing-sub-75-1",
+   "type": "normal",
+   "content": "① 규정 제75조제1항제1호가목에서 \"세칙으로 필요하다고 인정하는 경우\"란 제26조제2항 전단의 요건을 충족하는 경우를 말하며, 이 경우 제26조제2항 후단을 준용한다. <small>&lt;신설 2025. 7. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-75-1"
+   }
+  },
+  {
+   "id": "listing-sub-75-2",
+   "type": "normal",
+   "content": "② 규정 제75조제4항제1호라목에서 \"세칙으로 정하는 요건\"이란 다음 각 호를 말한다.",
+   "option": {
+    "alias": "listing-sub-75-2"
+   }
+  },
+  {
+   "id": "listing-sub-75-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 최근 1년 동안 금융 관련 법령이나 거래소 규정을 위반하여 금융위원회 또는 거래소의 제재를 받은 사실이 없을 것</span>",
+   "option": {
+    "alias": "listing-sub-75-2-1"
+   }
+  },
+  {
+   "id": "listing-sub-75-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 그 밖에 공익 실현과 투자자 보호를 해치지 않는다고 인정될 것</span>",
+   "option": {
+    "alias": "listing-sub-75-2-2"
+   }
+  },
+  {
+   "id": "listing-sub-75-3",
+   "type": "normal",
+   "content": "③ 규정 제75조제4항제2호다목에서 \"세칙으로 정하는 요건\"이란 다음 각 호를 말한다.",
+   "option": {
+    "alias": "listing-sub-75-3"
+   }
+  },
+  {
+   "id": "listing-sub-75-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 합병 대상 법인이 다음 각 목을 모두 충족할 것</span>",
+   "option": {
+    "alias": "listing-sub-75-3-1"
+   }
+  },
+  {
+   "id": "listing-sub-75-3-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 최근 사업연도의 매출액이 100억원 이상이고 영업이익이 있을 것</span>",
+   "option": {
+    "alias": "listing-sub-75-3-1-ga"
+   }
+  },
+  {
+   "id": "listing-sub-75-3-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 합병 대상 법인을 인수합병중개망에 등록한 인수합병 전문기관의 추천이 있을 것</span>",
+   "option": {
+    "alias": "listing-sub-75-3-1-na"
+   }
+  },
+  {
+   "id": "listing-sub-75-3-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 합병 대상 법인의 업종이 국민경제의 균형 있는 발전과 자본시장의 효율적인 자금조달 기능을 해치거나 선량한 풍속 그 밖의 사회질서에 반하지 않을 것</span>",
+   "option": {
+    "alias": "listing-sub-75-3-1-da"
+   }
+  },
+  {
+   "id": "listing-sub-75-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 기업인수목적회사가 최근 2년 이내에 상장적격성 실질심사 대상으로 결정된 사실이 없을 것</span>",
+   "option": {
+    "alias": "listing-sub-75-3-2"
+   }
+  },
+  {
+   "id": "listing-sub-75-4",
+   "type": "normal",
+   "content": "④ 기업인수목적회사의 합병상장 심사요건은 합병상장예비심사 신청일을 기준으로 판단한다.",
+   "option": {
+    "alias": "listing-sub-75-4"
+   }
+  },
+  {
+   "id": "listing-sub-75-5",
+   "type": "normal",
+   "content": "⑤ 규정 제75조제6항에 따른 상장명세서는 별지 제41호 서식을 말한다.",
+   "option": {
+    "alias": "listing-sub-75-5"
+   }
+  },
+  {
+   "id": "listing-sub-75-6",
+   "type": "normal",
+   "content": "⑥ 규정 제76조제1항제2호 전단에서 \"세칙으로 정하는 바에 따라 합병상장신청서와 첨부서류를 거래소에 제출할 것\"이란 합병등기 후 1개월 이내에 상장주선인을 통하여 별지 제3호 서식의 상장신청서 및 별표 2의2에 따른 첨부서류를 거래소에 제출하는 것을 말한다. <small>&lt;신설 2022. 2. 14.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-75-6"
+   }
+  },
+  {
+   "id": "listing-sub-75-7",
+   "type": "normal",
+   "content": "⑦ 규정 제76조제1항제2호 후단에서 \"세칙으로 정하는 요건\"이란 제26조제3항의 요건을 말한다. <small>&lt;신설 2022. 2. 14., 2022. 4. 29.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-75-7"
+   }
+  },
+  {
+   "id": "listing-sub-75-8",
+   "type": "normal",
+   "content": "⑧ 거래소는 규정 제76조제2항 후단에 따라 합병상장신청인이 제7항의 요건을 충족하지 못하는 경우 그 사유가 해소될 때까지 상장을 유예할 수 있다. <small>&lt;신설 2022. 2. 14.,개정 2025. 7. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-75-8"
+   }
+  },
+  {
+   "id": "listing-sub-76",
+   "type": "heading2",
+   "content": "제76조(합병상장 시 의무보유)",
+   "option": {
+    "alias": "listing-sub-76"
+   }
+  },
+  {
+   "id": "listing-sub-76-1",
+   "type": "normal",
+   "content": "① 규정 제77조제2호 단서에서 \"세칙으로 정하는 경우\"란 제23조제3항 각 호의 어느 하나에 해당하는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-76-1"
+   }
+  },
+  {
+   "id": "listing-sub-76-2",
+   "type": "normal",
+   "content": "② 규정 제77조제3호 단서에서 \"세칙으로 정하는 경우\"란 제23조제4항 각 호의 어느 하나에 해당하는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-76-2"
+   }
+  },
+  {
+   "id": "listing-sub-76-3",
+   "type": "normal",
+   "content": "③ 규정 제77조제4호 단서에서 \"세칙으로 정하는 경우\"란 제23조제5항 각 호의 어느 하나에 해당하는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-76-3"
+   }
+  },
+  {
+   "id": "listing-sub-ch3-jeol-3",
+   "type": "heading1",
+   "content": "제3절 종류주식"
+  },
+  {
+   "id": "listing-sub-77",
+   "type": "heading2",
+   "content": "제77조(종류주식의 상장예비심사신청 등)",
+   "option": {
+    "alias": "listing-sub-77"
+   }
+  },
+  {
+   "id": "listing-sub-77-1",
+   "type": "normal",
+   "content": "① 규정 제78조에 따른 종류주식(외국종류주식을 포함한다. 이하 이 절에서 같다)의 상장예비심사신청서와 첨부서류는 별표 1에서 정한다.",
+   "option": {
+    "alias": "listing-sub-77-1"
+   }
+  },
+  {
+   "id": "listing-sub-77-2",
+   "type": "normal",
+   "content": "② 규정 제78조에 따른 종류주식의 신규상장신청서와 첨부서류는 별표 2에서 정한다.",
+   "option": {
+    "alias": "listing-sub-77-2"
+   }
+  },
+  {
+   "id": "listing-sub-78",
+   "type": "heading2",
+   "content": "제78조(종류주식의 신규상장 심사요건)",
+   "option": {
+    "alias": "listing-sub-78"
+   }
+  },
+  {
+   "id": "listing-sub-78-t0",
+   "type": "normal",
+   "content": "규정 제79조제7호에서 \"세칙으로 정하는 사유\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다."
+  },
+  {
+   "id": "listing-sub-78-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 해당 종류주식이 기존 지배주주의 경영권 방어 수단으로 남용될 수 있는 경우</span>",
+   "option": {
+    "alias": "listing-sub-78-0-1"
+   }
+  },
+  {
+   "id": "listing-sub-78-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 출자지분과 회사지배에 관한 비례적 이익 간 불균형이 발생하여 주주의 이익을 침해하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-78-0-2"
+   }
+  },
+  {
+   "id": "listing-sub-78-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 이익배당이나 상환을 위한 재원이 충분히 유보되어 있지 않은 경우</span>",
+   "option": {
+    "alias": "listing-sub-78-0-3"
+   }
+  },
+  {
+   "id": "listing-sub-78-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 그 밖에 공익 실현과 투자자 보호에 위배되는 것으로 인정되는 경우</span>",
+   "option": {
+    "alias": "listing-sub-78-0-4"
+   }
+  },
+  {
+   "id": "listing-sub-79",
+   "type": "heading2",
+   "content": "제79조(종류주식의 변경상장 및 추가상장 신청서류)",
+   "option": {
+    "alias": "listing-sub-79"
+   }
+  },
+  {
+   "id": "listing-sub-79-t0",
+   "type": "normal",
+   "content": "규정 제80조에 따른 종류주식의 변경·추가상장 신청 서류와 첨부서류는 별표 5에서 정한다."
+  },
+  {
+   "id": "listing-sub-80",
+   "type": "heading2",
+   "content": "제80조(종류주식의 관리종목 지정 및 상장폐지)",
+   "option": {
+    "alias": "listing-sub-80"
+   }
+  },
+  {
+   "id": "listing-sub-80-1",
+   "type": "normal",
+   "content": "① 규정 제81조제1항제2호의 주주 수 미달 사유에 관하여는 제55조제1항의 보통주식에 대한 주식분산 미달 사유의 적용방법을 준용한다.",
+   "option": {
+    "alias": "listing-sub-80-1"
+   }
+  },
+  {
+   "id": "listing-sub-80-2",
+   "type": "normal",
+   "content": "② 규정 제81조제1항제4호 및 규정 제82조제1항제4호의 시가총액 미달 사유에 관하여는 제51조의 보통주식에 관한 시가총액 미달 사유 적용방법을 준용한다.",
+   "option": {
+    "alias": "listing-sub-80-2"
+   }
+  },
+  {
+   "id": "listing-sub-80-3",
+   "type": "normal",
+   "content": "③ 규정 제81조제1항제5호의 거래량 미달 사유에 관하여는 보통주식의 거래량 미달 사유 적용방법에 관한 제54조제1항 및 제3항을 준용한다.",
+   "option": {
+    "alias": "listing-sub-80-3"
+   }
+  },
+  {
+   "id": "listing-sub-80-4",
+   "type": "normal",
+   "content": "④ 규정 제81조제1항에 따른 종류주식의 관리종목 지정 및 해제 시기는 별표 10에서 정한다.",
+   "option": {
+    "alias": "listing-sub-80-4"
+   }
+  },
+  {
+   "id": "listing-sub-ch3-jeol-4",
+   "type": "heading1",
+   "content": "제4절 신주인수권증권 및 신주인수권증서"
+  },
+  {
+   "id": "listing-sub-81",
+   "type": "heading2",
+   "content": "제81조(신주인수권증권 및 신주인수권증서의 신규상장 신청서류)",
+   "option": {
+    "alias": "listing-sub-81"
+   }
+  },
+  {
+   "id": "listing-sub-81-t0",
+   "type": "normal",
+   "content": "규정 제83조제1항에 따른 신주인수권증권 또는 신주인수권증서의 신규상장신청서와 첨부서류는 별표 2에서 정한다."
+  },
+  {
+   "id": "listing-sub-82",
+   "type": "heading2",
+   "content": "제82조(신주인수권증권 및 신주인수권증서의 변경상장 신청서류)",
+   "option": {
+    "alias": "listing-sub-82"
+   }
+  },
+  {
+   "id": "listing-sub-82-t0",
+   "type": "normal",
+   "content": "규정 제84조제1항에 따른 신주인수권증권 또는 신주인수권증서의 변경상장신청서와 첨부서류는 별표 5에서 정한다."
+  },
+  {
+   "id": "listing-sub-ch3-jeol-5",
+   "type": "heading1",
+   "content": "제5절 기업성장집합투자증권[신설 2026. 3. 16.]"
+  },
+  {
+   "id": "listing-sub-82_2",
+   "type": "heading2",
+   "content": "제82조의2(기업성장투자회사주식의 상장예비심사신청)",
+   "option": {
+    "alias": "listing-sub-82_2"
+   }
+  },
+  {
+   "id": "listing-sub-82_2-1",
+   "type": "normal",
+   "content": "① 규정 제85조의5제1항에 따른 기업성장투자회사주식의 상장예비심사신청서와 첨부서류는 별표 1에서 정한다.",
+   "option": {
+    "alias": "listing-sub-82_2-1"
+   }
+  },
+  {
+   "id": "listing-sub-82_2-2",
+   "type": "normal",
+   "content": "② 규정 제85조의5제1항에 따른 기업성장투자회사주식의 신규상장신청서와 첨부서류는 별표 2에서 정한다.",
+   "option": {
+    "alias": "listing-sub-82_2-2"
+   }
+  },
+  {
+   "id": "listing-sub-82_2-t2",
+   "type": "normal",
+   "content": "[신설 2026. 3. 16.]"
+  },
+  {
+   "id": "listing-sub-82_3",
+   "type": "heading2",
+   "content": "제82조의3(기업성장투자회사주식의 추가상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-82_3"
+   }
+  },
+  {
+   "id": "listing-sub-82_3-t0",
+   "type": "normal",
+   "content": "규정 제85조의7제1항에 따른 기업성장투자회사주식의 추가상장신청서와 첨부서류는 별표 5에서 정한다."
+  },
+  {
+   "id": "listing-sub-82_3-t1",
+   "type": "normal",
+   "content": "[신설 2026. 3. 16.]"
+  },
+  {
+   "id": "listing-sub-82_4",
+   "type": "heading2",
+   "content": "제82조의4(기업성장투자회사주식의 변경상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-82_4"
+   }
+  },
+  {
+   "id": "listing-sub-82_4-t0",
+   "type": "normal",
+   "content": "규정 제85조의8제1항에 따른 기업성장투자회사주식의 변경상장신청서와 첨부서류는 별표 5에서 정한다."
+  },
+  {
+   "id": "listing-sub-82_4-t1",
+   "type": "normal",
+   "content": "[신설 2026. 3. 16.]"
+  },
+  {
+   "id": "listing-sub-82_5",
+   "type": "heading2",
+   "content": "제82조의5(기업성장투자회사주식의 관리종목 지정)",
+   "option": {
+    "alias": "listing-sub-82_5"
+   }
+  },
+  {
+   "id": "listing-sub-82_5-t0",
+   "type": "normal",
+   "content": "규정 제85조의9제5항에 따른 관리종목 지정 및 해제 시기는 별표 10에서 정한다."
+  },
+  {
+   "id": "listing-sub-82_5-t1",
+   "type": "normal",
+   "content": "[신설 2026. 3. 16.]"
+  },
+  {
+   "id": "listing-sub-82_6",
+   "type": "heading2",
+   "content": "제82조의6(기업성장투자신탁수익증권의 상장예비심사신청)",
+   "option": {
+    "alias": "listing-sub-82_6"
+   }
+  },
+  {
+   "id": "listing-sub-82_6-1",
+   "type": "normal",
+   "content": "① 규정 제85조의12제1항에 따른 기업성장투자신탁수익증권의 상장예비심사신청서와 첨부서류는 별표 1에서 정한다.",
+   "option": {
+    "alias": "listing-sub-82_6-1"
+   }
+  },
+  {
+   "id": "listing-sub-82_6-2",
+   "type": "normal",
+   "content": "② 규정 제85조의12제1항에 따른 기업성장투자신탁수익증권의 신규상장신청서와 첨부서류는 별표 2에서 정한다.",
+   "option": {
+    "alias": "listing-sub-82_6-2"
+   }
+  },
+  {
+   "id": "listing-sub-82_6-t2",
+   "type": "normal",
+   "content": "[신설 2026. 3. 16.]"
+  },
+  {
+   "id": "listing-sub-82_7",
+   "type": "heading2",
+   "content": "제82조의7(기업성장투자신탁수익증권의 추가상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-82_7"
+   }
+  },
+  {
+   "id": "listing-sub-82_7-t0",
+   "type": "normal",
+   "content": "규정 제85조의14제1항에 따른 기업성장투자신탁수익증권의 추가상장신청서와 첨부서류는 별표 5에서 정한다."
+  },
+  {
+   "id": "listing-sub-82_7-t1",
+   "type": "normal",
+   "content": "[신설 2026. 3. 16.]"
+  },
+  {
+   "id": "listing-sub-82_8",
+   "type": "heading2",
+   "content": "제82조의8(기업성장투자신탁수익증권의 변경상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-82_8"
+   }
+  },
+  {
+   "id": "listing-sub-82_8-t0",
+   "type": "normal",
+   "content": "규정 제85조의15제1항에 따른 기업성장투자신탁수익증권의 변경상장신청서와 첨부서류는 별표 5에서 정한다."
+  },
+  {
+   "id": "listing-sub-82_8-t1",
+   "type": "normal",
+   "content": "[신설 2026. 3. 16.]"
+  },
+  {
+   "id": "listing-sub-82_9",
+   "type": "heading2",
+   "content": "제82조의9(기업성장투자신탁수익증권의 관리종목 지정)",
+   "option": {
+    "alias": "listing-sub-82_9"
+   }
+  },
+  {
+   "id": "listing-sub-82_9-t0",
+   "type": "normal",
+   "content": "규정 제85조의16제5항에 따른 관리종목 지정 및 해제 시기는 별표 10에서 정한다."
+  },
+  {
+   "id": "listing-sub-82_9-t1",
+   "type": "normal",
+   "content": "[신설 2026. 3. 16.]"
+  }
+ ]
+}

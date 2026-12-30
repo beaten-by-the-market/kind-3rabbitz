@@ -2,59 +2,59 @@
  "items": [
   {
    "id": "kosdaq-disclosure-ch1",
-   "name": "ch1 제1장 총칙"
+   "name": "ch1 제1편 제1장 총칙"
   },
   {
    "id": "kosdaq-disclosure-ch2",
-   "name": "ch2 제2장 공시의무"
+   "name": "ch2 제1편 제2장 공시의무"
   },
   {
    "id": "kosdaq-disclosure-ch3",
-   "name": "ch3 제3장 자율공시 사항"
+   "name": "ch3 제1편 제3장 자율공시 사항"
   },
   {
    "id": "kosdaq-disclosure-ch4",
-   "name": "ch4 제4장 불성실공시"
+   "name": "ch4 제1편 제4장 불성실공시"
   },
   {
    "id": "kosdaq-disclosure-ch5",
-   "name": "ch5 제5장 상장법인 관리"
+   "name": "ch5 제1편 제5장 상장법인 관리"
   },
   {
    "id": "kosdaq-disclosure-ch6",
-   "name": "ch6 제1장 통칙"
+   "name": "ch6 제2편 제1장 통칙"
   },
   {
    "id": "kosdaq-disclosure-ch7",
-   "name": "ch7 제2장 기업성장집합투자증권 상장법인의 공시의무"
+   "name": "ch7 제2편 제2장 기업성장집합투자증권 상장법인의 공시의무"
   },
   {
    "id": "kosdaq-disclosure-ch8",
-   "name": "ch8 제3장 불성실공시"
+   "name": "ch8 제2편 제3장 불성실공시"
   },
   {
    "id": "kosdaq-disclosure-ch9",
-   "name": "ch9 제4장 기업성장집합투자증권 상장법인 관리"
+   "name": "ch9 제2편 제4장 기업성장집합투자증권 상장법인 관리"
   },
   {
    "id": "kosdaq-disclosure-ch10",
-   "name": "ch10 제1장 총칙"
+   "name": "ch10 제3편 제1장 총칙"
   },
   {
    "id": "kosdaq-disclosure-ch11",
-   "name": "ch11 제2장 전자문서의 작성 및 제출"
+   "name": "ch11 제3편 제2장 전자문서의 작성 및 제출"
   },
   {
    "id": "kosdaq-disclosure-ch12",
-   "name": "ch12 제1장 총칙"
+   "name": "ch12 제4편 제1장 총칙"
   },
   {
    "id": "kosdaq-disclosure-ch13",
-   "name": "ch13 제2장 집합투자업자등의 의결권행사 내용의 공시"
+   "name": "ch13 제4편 제2장 집합투자업자등의 의결권행사 내용의 공시"
   },
   {
    "id": "kosdaq-disclosure-ch14",
-   "name": "ch14 제3장 불성실공시"
+   "name": "ch14 제4편 제3장 불성실공시"
   },
   {
    "id": "kosdaq-disclosure-ch15",
@@ -63,6 +63,58 @@
   {
    "id": "kosdaq-disclosure-addenda",
    "name": "addenda 부칙"
+  },
+  {
+   "id": "kosdaq-disc-sub-ch1",
+   "name": "disc-sub-ch1 제1장 총칙"
+  },
+  {
+   "id": "kosdaq-disc-sub-ch2",
+   "name": "disc-sub-ch2 제2장 공시의무"
+  },
+  {
+   "id": "kosdaq-disc-sub-ch3",
+   "name": "disc-sub-ch3 제3장 자율공시"
+  },
+  {
+   "id": "kosdaq-disc-sub-ch4",
+   "name": "disc-sub-ch4 제4장 불성실공시"
+  },
+  {
+   "id": "kosdaq-disc-sub-ch5",
+   "name": "disc-sub-ch5 제5장 보칙"
+  },
+  {
+   "id": "kosdaq-disc-sub-addenda",
+   "name": "disc-sub-addenda 부칙"
+  },
+  {
+   "id": "kosdaq-disc-sub-forms",
+   "name": "disc-sub-forms 별표 및 서식"
+  },
+  {
+   "id": "kosdaq-listing-sub-ch1",
+   "name": "listing-sub-ch1 제1장 총 칙"
+  },
+  {
+   "id": "kosdaq-listing-sub-ch2",
+   "name": "listing-sub-ch2 제2장 보통주식의 상장 및 상장관리"
+  },
+  {
+   "id": "kosdaq-listing-sub-ch3",
+   "name": "listing-sub-ch3 제3장 그 밖의 증권의 상장 및 상장관리"
+  },
+  {
+   "id": "kosdaq-listing-sub-ch4",
+   "name": "listing-sub-ch4 제4장 보칙"
+  },
+  {
+   "id": "kosdaq-listing-sub-addenda",
+   "name": "listing-sub-addenda 부칙"
+  },
+  {
+   "id": "kosdaq-listing-sub-forms",
+   "name": "listing-sub-forms 별표 및 서식"
   }
  ]
 }

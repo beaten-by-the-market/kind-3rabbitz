@@ -1,0 +1,1368 @@
+{
+ "elements": [
+  {
+   "id": "note-disc-sub-addenda",
+   "type": "normal",
+   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 공시규정 시행세칙(2026년 9월 14일 시행, 규정 제2503호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-disc-sub-addenda"
+   }
+  },
+  {
+   "id": "disc-sub-b22",
+   "type": "heading1",
+   "content": "부칙 &lt;제22호, 2005. 1. 24.&gt;",
+   "option": {
+    "alias": "disc-sub-b22"
+   }
+  },
+  {
+   "id": "disc-sub-b22-0-1",
+   "type": "normal",
+   "content": "① (시행일) 이 세칙은 거래소의 설립일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b22-0-1"
+   }
+  },
+  {
+   "id": "disc-sub-b22-0-2",
+   "type": "normal",
+   "content": "② (종전 세칙의 폐지) 이 세칙 시행일부터 종전 협회중개시장공시규정시행세칙은 이를 폐지한다.",
+   "option": {
+    "alias": "disc-sub-b22-0-2"
+   }
+  },
+  {
+   "id": "disc-sub-b22-0-3",
+   "type": "normal",
+   "content": "③ (종전 세칙의 폐지에 따른 경과조치) 이 세칙의 시행전에 종전 협회중개시장공시규정시행세칙에 의한 행위 등은 이 세칙에 의하여 한 것으로 본다.",
+   "option": {
+    "alias": "disc-sub-b22-0-3"
+   }
+  },
+  {
+   "id": "disc-sub-b135",
+   "type": "heading1",
+   "content": "부칙 &lt;제135호, 2005. 12. 26.&gt;",
+   "option": {
+    "alias": "disc-sub-b135"
+   }
+  },
+  {
+   "id": "disc-sub-b135-1",
+   "type": "normal",
+   "content": "제1조(시행일)① 이 세칙은 2006년 4월 1일부터 시행한다. 다만, 제11조제1항제3호의2·제3호의3의 개정규정은 2005년 12월 26일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b135-1"
+   }
+  },
+  {
+   "id": "disc-sub-b135-1-2",
+   "type": "normal",
+   "content": "② 제6조제3항, 제9조제3항의 개정규정 및 제14조제4항·제5항의 개정규정은 2006년 1월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b135-1-2"
+   }
+  },
+  {
+   "id": "disc-sub-b199",
+   "type": "heading1",
+   "content": "부칙 &lt;제199호, 2006. 10. 30.&gt;",
+   "option": {
+    "alias": "disc-sub-b199"
+   }
+  },
+  {
+   "id": "disc-sub-b199-t0",
+   "type": "normal",
+   "content": "이 세칙은 2006년 11월 1일부터 시행한다. 다만, 제11조제1항제2호 및 제3호의2의 개정규정은 2006년 12월 1일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b257",
+   "type": "heading1",
+   "content": "부칙 &lt;제257호, 2007. 5. 14.&gt;",
+   "option": {
+    "alias": "disc-sub-b257"
+   }
+  },
+  {
+   "id": "disc-sub-b257-0-1",
+   "type": "normal",
+   "content": "① (시행일) 이 세칙은 2007년 5월 17일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b257-0-1"
+   }
+  },
+  {
+   "id": "disc-sub-b257-0-2",
+   "type": "normal",
+   "content": "② (적용례) 제11조제1항제2호의 개정규정은 2006년 12월 31일 이후 개시하는 사업연도부터 이를 적용한다.",
+   "option": {
+    "alias": "disc-sub-b257-0-2"
+   }
+  },
+  {
+   "id": "disc-sub-b276",
+   "type": "heading1",
+   "content": "부칙 &lt;제276호, 2007. 8. 2.&gt;",
+   "option": {
+    "alias": "disc-sub-b276"
+   }
+  },
+  {
+   "id": "disc-sub-b276-t0",
+   "type": "normal",
+   "content": "이 세칙은 2007년 8월 6일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b372",
+   "type": "heading1",
+   "content": "부칙 &lt;제372호, 2008. 9. 22.&gt;",
+   "option": {
+    "alias": "disc-sub-b372"
+   }
+  },
+  {
+   "id": "disc-sub-b372-t0",
+   "type": "normal",
+   "content": "이 세칙은 2008년 10월 1일부터 시행한다. 다만, 다만 제9조, 제9조의2, 별표1 및 공시서식5의 개정세칙은 2009년 2월 4일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b463",
+   "type": "heading1",
+   "content": "부칙 &lt;제463호, 2009. 2. 3.&gt;",
+   "option": {
+    "alias": "disc-sub-b463"
+   }
+  },
+  {
+   "id": "disc-sub-b463-t0",
+   "type": "normal",
+   "content": "이 세칙은 2009년 2월 4일부터 시행한다. 다만, 제18조의 개정세칙은 2009년 3월 2일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b530",
+   "type": "heading1",
+   "content": "부칙 &lt;제530호, 2009. 7. 3.&gt;",
+   "option": {
+    "alias": "disc-sub-b530"
+   }
+  },
+  {
+   "id": "disc-sub-b530-t0",
+   "type": "normal",
+   "content": "이 세칙은 2009년 7월 6일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b544",
+   "type": "heading1",
+   "content": "부칙 &lt;제544호, 2009. 9. 25.&gt;",
+   "option": {
+    "alias": "disc-sub-b544"
+   }
+  },
+  {
+   "id": "disc-sub-b544-t0",
+   "type": "normal",
+   "content": "이 세칙은 2009년 9월 28일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b555",
+   "type": "heading1",
+   "content": "부칙(코스닥시장 상장규정 시행세칙) &lt;제555호, 2009. 12. 4.&gt;",
+   "option": {
+    "alias": "disc-sub-b555"
+   }
+  },
+  {
+   "id": "disc-sub-b555-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2009년 12월 7일부터 시행한다. &lt;단서 생략&gt;",
+   "option": {
+    "alias": "disc-sub-b555-1"
+   }
+  },
+  {
+   "id": "disc-sub-b555-2",
+   "type": "normal",
+   "content": "제2조및 제3조 생략",
+   "option": {
+    "alias": "disc-sub-b555-2"
+   }
+  },
+  {
+   "id": "disc-sub-b555-4",
+   "type": "normal",
+   "content": "제4조(다른 규정의 개정)코스닥시장 공시규정 시행세칙 일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "disc-sub-b555-4"
+   }
+  },
+  {
+   "id": "disc-sub-b555-4-l1",
+   "type": "normal",
+   "content": "제18조의2를 다음과 같이 신설한다."
+  },
+  {
+   "id": "disc-sub-b555-4-l2",
+   "type": "normal",
+   "content": "제18조의2(시장신고사항) 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#38\">제38조</a>제13호에 따라 신고하는 경우 코스닥시장 상장규정 시행세칙에서 정하는 [상장서식 12-2]의 명목회사 확인서를 제출하여야 한다."
+  },
+  {
+   "id": "disc-sub-b563",
+   "type": "heading1",
+   "content": "부칙 &lt;제563호, 2009. 12. 18.&gt;",
+   "option": {
+    "alias": "disc-sub-b563"
+   }
+  },
+  {
+   "id": "disc-sub-b563-t0",
+   "type": "normal",
+   "content": "이 세칙은 2009년 12월 21일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b635",
+   "type": "heading1",
+   "content": "부칙 &lt;제635호, 2010. 9. 1.&gt;",
+   "option": {
+    "alias": "disc-sub-b635"
+   }
+  },
+  {
+   "id": "disc-sub-b635-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2010년 9월 6일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b635-1"
+   }
+  },
+  {
+   "id": "disc-sub-b635-2",
+   "type": "normal",
+   "content": "제2조(코스닥시장 공시규정의 시행일)규정 제594호 코스닥시장 공시규정(2010년 4월 21일 개정) 부칙에서 \"세칙이 정하는 날\"이라 함은 2010년 9월 6일을 말한다.",
+   "option": {
+    "alias": "disc-sub-b635-2"
+   }
+  },
+  {
+   "id": "disc-sub-b640",
+   "type": "heading1",
+   "content": "부칙 &lt;제640호, 2010. 9. 20.&gt;",
+   "option": {
+    "alias": "disc-sub-b640"
+   }
+  },
+  {
+   "id": "disc-sub-b640-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2010년 9월 27일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b640-1"
+   }
+  },
+  {
+   "id": "disc-sub-b640-2",
+   "type": "normal",
+   "content": "제2조(적용례)제18조제3항의 개정규정은 이 세칙 시행이후 불성실공시법인으로 지정예고 되는 법인부터 이를 적용한다.",
+   "option": {
+    "alias": "disc-sub-b640-2"
+   }
+  },
+  {
+   "id": "disc-sub-b690",
+   "type": "heading1",
+   "content": "부칙 &lt;제690호, 2011. 2. 9.&gt;",
+   "option": {
+    "alias": "disc-sub-b690"
+   }
+  },
+  {
+   "id": "disc-sub-b690-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2011년 3월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b690-1"
+   }
+  },
+  {
+   "id": "disc-sub-b690-2",
+   "type": "normal",
+   "content": "제2조(조회공시에 관한 적용례)제9조, 제14조 및 제23조의 개정규정은 이 규정 시행일 이후 조회공시를 요구받은 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b690-2"
+   }
+  },
+  {
+   "id": "disc-sub-b706",
+   "type": "heading1",
+   "content": "부칙 &lt;제706호, 2011. 3. 4.&gt;",
+   "option": {
+    "alias": "disc-sub-b706"
+   }
+  },
+  {
+   "id": "disc-sub-b706-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2011년 3월 7일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b706-1"
+   }
+  },
+  {
+   "id": "disc-sub-b706-2",
+   "type": "normal",
+   "content": "제2조(코스닥시장 공시규정의 시행일)규정 제702호 코스닥시장 공시규정(2011년 3월 2일 개정) 부칙에서 \"세칙이 정하는 날\"이라 함은 2011년 5월 2일을 말한다.",
+   "option": {
+    "alias": "disc-sub-b706-2"
+   }
+  },
+  {
+   "id": "disc-sub-b737",
+   "type": "heading1",
+   "content": "부칙 &lt;제737호, 2011. 6. 15.&gt;",
+   "option": {
+    "alias": "disc-sub-b737"
+   }
+  },
+  {
+   "id": "disc-sub-b737-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2011년 6월 20일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b737-1"
+   }
+  },
+  {
+   "id": "disc-sub-b737-2",
+   "type": "normal",
+   "content": "제2조(적용례)별표 1의 개정세칙은 이 세칙 시행일 이후 불성실공시 법인으로 지정예고되는 법인부터 이를 적용한다.",
+   "option": {
+    "alias": "disc-sub-b737-2"
+   }
+  },
+  {
+   "id": "disc-sub-b763",
+   "type": "heading1",
+   "content": "부칙 &lt;제763호, 2011. 9. 26.&gt;",
+   "option": {
+    "alias": "disc-sub-b763"
+   }
+  },
+  {
+   "id": "disc-sub-b763-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2011년 10월 4일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b763-1"
+   }
+  },
+  {
+   "id": "disc-sub-b763-2",
+   "type": "normal",
+   "content": "제2조(적용례)별표 1의 개정세칙은 이 세칙 시행일 이후 불성실공시 법인으로 지정예고되는 법인부터 이를 적용한다.",
+   "option": {
+    "alias": "disc-sub-b763-2"
+   }
+  },
+  {
+   "id": "disc-sub-b779",
+   "type": "heading1",
+   "content": "부칙 &lt;제779호, 2011. 11. 14.&gt;",
+   "option": {
+    "alias": "disc-sub-b779"
+   }
+  },
+  {
+   "id": "disc-sub-b779-t0",
+   "type": "normal",
+   "content": "이 세칙은 2011년 11월 21일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b834",
+   "type": "heading1",
+   "content": "부칙 &lt;제834호, 2012. 4. 18.&gt;",
+   "option": {
+    "alias": "disc-sub-b834"
+   }
+  },
+  {
+   "id": "disc-sub-b834-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2012년 4월 23일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b834-1"
+   }
+  },
+  {
+   "id": "disc-sub-b834-2",
+   "type": "normal",
+   "content": "제2조(공시책임자에 대한 적용례)제21조제1항제1호나목의 개정세칙은 이 세칙 시행일 이후 공시책임자를 신고하는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b834-2"
+   }
+  },
+  {
+   "id": "disc-sub-b834-3",
+   "type": "normal",
+   "content": "제3조(불성실공시 제재 심의기준 적용례)별표 1의 개정세칙은 이 세칙 시행일 이후 불성실공시 법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b834-3"
+   }
+  },
+  {
+   "id": "disc-sub-b846",
+   "type": "heading1",
+   "content": "부칙 &lt;제846호, 2012. 6. 22.&gt;",
+   "option": {
+    "alias": "disc-sub-b846"
+   }
+  },
+  {
+   "id": "disc-sub-b846-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2012년 7월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b846-1"
+   }
+  },
+  {
+   "id": "disc-sub-b846-2",
+   "type": "normal",
+   "content": "제2조(불성실공시법인의 조치에 대한 적용례)제16조제2항, 제18조제3항 및 별표1의 개정규정은 이 세칙 시행이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b846-2"
+   }
+  },
+  {
+   "id": "disc-sub-b898",
+   "type": "heading1",
+   "content": "부칙 &lt;제898호, 2013. 2. 27.&gt;",
+   "option": {
+    "alias": "disc-sub-b898"
+   }
+  },
+  {
+   "id": "disc-sub-b898-t0",
+   "type": "normal",
+   "content": "이 세칙은 2013년 3월 4일부터 시행한다. 다만, 제7조의2 및 제8조의 개정규정은 2013년 4월 1일부터 시행하고, 제4조의2의 개정규정은 2013년 5월 2일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b908",
+   "type": "heading1",
+   "content": "부칙 &lt;제908호, 2013. 3. 26.&gt;",
+   "option": {
+    "alias": "disc-sub-b908"
+   }
+  },
+  {
+   "id": "disc-sub-b908-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2013년 4월 2일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b908-1"
+   }
+  },
+  {
+   "id": "disc-sub-b908-2",
+   "type": "normal",
+   "content": "제2조(코스닥시장 공시규정의 시행일)규정 제894호 코스닥시장 공시규정(2013년 2월 22일 개정) 부칙에서 \"세칙이 정하는 날\"이란 2013년 4월 2일을 말한다.",
+   "option": {
+    "alias": "disc-sub-b908-2"
+   }
+  },
+  {
+   "id": "disc-sub-b924",
+   "type": "heading1",
+   "content": "부칙 &lt;제924호, 2013. 6. 12.&gt;",
+   "option": {
+    "alias": "disc-sub-b924"
+   }
+  },
+  {
+   "id": "disc-sub-b924-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2013년 7월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b924-1"
+   }
+  },
+  {
+   "id": "disc-sub-b924-2",
+   "type": "normal",
+   "content": "제2조(코스닥시장 공시규정 시행일)규정 제894호 「코스닥시장 공시규정」 중 제2조제29항·제30항 및 제1편제6장의 개정규정과 관련하여 부칙 제1조단서에서 \"세칙이 정하는 날\"이란 2013년 7월 1일을 말한다.",
+   "option": {
+    "alias": "disc-sub-b924-2"
+   }
+  },
+  {
+   "id": "disc-sub-b935",
+   "type": "heading1",
+   "content": "부칙 &lt;제935호, 2013. 7. 16.&gt;",
+   "option": {
+    "alias": "disc-sub-b935"
+   }
+  },
+  {
+   "id": "disc-sub-b935-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2013년 7월 29일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b935-1"
+   }
+  },
+  {
+   "id": "disc-sub-b935-2",
+   "type": "normal",
+   "content": "제2조(거래소에 의한 공시유보 사유 등 적용례)제19조의2제1호의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b935-2"
+   }
+  },
+  {
+   "id": "disc-sub-b956",
+   "type": "heading1",
+   "content": "부칙(코넥스시장 공시규정 시행세칙) &lt;제956호, 2013. 9. 13.&gt;",
+   "option": {
+    "alias": "disc-sub-b956"
+   }
+  },
+  {
+   "id": "disc-sub-b956-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2013년 9월 17일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b956-1"
+   }
+  },
+  {
+   "id": "disc-sub-b956-2",
+   "type": "normal",
+   "content": "제2조(다른 규정의 개정)코스닥시장 공시규정 시행세칙 일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "disc-sub-b956-2"
+   }
+  },
+  {
+   "id": "disc-sub-b956-2-l1",
+   "type": "normal",
+   "content": "제21조의2부터 제21조의13까지를 각각 삭제한다."
+  },
+  {
+   "id": "disc-sub-b956-2-l2",
+   "type": "normal",
+   "content": "[별표 2], [공시서식 9] 및 [공시서식 10]을 각각 삭제한다."
+  },
+  {
+   "id": "disc-sub-b1176",
+   "type": "heading1",
+   "content": "부칙 &lt;제1176호, 2015. 4. 30.&gt;",
+   "option": {
+    "alias": "disc-sub-b1176"
+   }
+  },
+  {
+   "id": "disc-sub-b1176-t0",
+   "type": "normal",
+   "content": "이 세칙은 2015년 5월 4일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b1228",
+   "type": "heading1",
+   "content": "부칙 &lt;제1228호, 2015. 8. 31.&gt;",
+   "option": {
+    "alias": "disc-sub-b1228"
+   }
+  },
+  {
+   "id": "disc-sub-b1228-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2015년 9월 7일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1228-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1228-2",
+   "type": "normal",
+   "content": "제2조(불성실공시법인 지정 절차 등 및 불성실공시 제재 심의기준에 관한 적용례)제15조제3항 및 별표 1의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1228-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1228-3",
+   "type": "normal",
+   "content": "제3조(공시우수법인의 공시책임자 등 교육 면제에 관한 적용례)제21조제3항제2호의 개정규정 중 공시우수법인으로 선정된 코스닥시장상장법인의 공시책임자 및 공시담당자에 대한 교육 면제에 대하여는 이 세칙 시행일 이후 선정되는 공시우수법인의 공시책임자 및 공시담당자부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1228-3"
+   }
+  },
+  {
+   "id": "disc-sub-b1228-4",
+   "type": "normal",
+   "content": "제4조(확인절차 면제법인에 관한 적용례)제4조의2제1항의 개정규정은 이 세칙 시행일 이후 도래하는 5월 최초 매매거래일부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1228-4"
+   }
+  },
+  {
+   "id": "disc-sub-b1228-5",
+   "type": "normal",
+   "content": "제5조(교육 미이수 공시책임자 등의 교체요구에 관한 특례)제21조의2제2항의 개정규정에도 불구하고 이 세칙 시행일 이후 최초로 종료하는 연도에 한하여 교육 미이수가 불가피하다고 인정되고 2016년 6월 30일까지 거래소가 정하는 별도의 교육을 이수하는 코스닥시장상장법인에 대하여는 해당 규정에 따른 교체요구를 하지 아니한다.",
+   "option": {
+    "alias": "disc-sub-b1228-5"
+   }
+  },
+  {
+   "id": "disc-sub-b1316",
+   "type": "heading1",
+   "content": "부칙 &lt;제1316호, 2016. 4. 27.&gt;",
+   "option": {
+    "alias": "disc-sub-b1316"
+   }
+  },
+  {
+   "id": "disc-sub-b1316-t0",
+   "type": "normal",
+   "content": "이 세칙은 2016년 5월 2일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b1351",
+   "type": "heading1",
+   "content": "부칙 &lt;제1351호, 2016. 7. 25.&gt;",
+   "option": {
+    "alias": "disc-sub-b1351"
+   }
+  },
+  {
+   "id": "disc-sub-b1351-t0",
+   "type": "normal",
+   "content": "이 세칙은 2016년 8월 1일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b1400",
+   "type": "heading1",
+   "content": "부칙 &lt;제1400호, 2016. 12. 29.&gt;",
+   "option": {
+    "alias": "disc-sub-b1400"
+   }
+  },
+  {
+   "id": "disc-sub-b1400-t0",
+   "type": "normal",
+   "content": "이 세칙은 2017년 1월 2일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b1419",
+   "type": "heading1",
+   "content": "부칙 &lt;제1419호, 2017. 2. 27.&gt;",
+   "option": {
+    "alias": "disc-sub-b1419"
+   }
+  },
+  {
+   "id": "disc-sub-b1419-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2017년 4월 3일부터 시행한다. 다만, 별표 1 제2호나목의 개정규정은 2017년 3월 2일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1419-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1419-2",
+   "type": "normal",
+   "content": "제2조(적용례)별표 1의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1419-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1503",
+   "type": "heading1",
+   "content": "부칙 &lt;제1503호, 2017. 12. 20.&gt;",
+   "option": {
+    "alias": "disc-sub-b1503"
+   }
+  },
+  {
+   "id": "disc-sub-b1503-t0",
+   "type": "normal",
+   "content": "이 세칙은 2018년 5월 2일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b1520",
+   "type": "heading1",
+   "content": "부칙 &lt;제1520호, 2018. 1. 31.&gt;",
+   "option": {
+    "alias": "disc-sub-b1520"
+   }
+  },
+  {
+   "id": "disc-sub-b1520-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2018년 2월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1520-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1520-2",
+   "type": "normal",
+   "content": "제2조(적용례)별표 1의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1520-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1537",
+   "type": "heading1",
+   "content": "부칙 &lt;제1537호, 2018. 3. 6.&gt;",
+   "option": {
+    "alias": "disc-sub-b1537"
+   }
+  },
+  {
+   "id": "disc-sub-b1537-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2018년 3월 12일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1537-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1537-2",
+   "type": "normal",
+   "content": "제2조(불성실공시 제재 심의기준에 관한 적용례)별표 1의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1537-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1554",
+   "type": "heading1",
+   "content": "부칙 &lt;제1554호, 2018. 5. 2.&gt;",
+   "option": {
+    "alias": "disc-sub-b1554"
+   }
+  },
+  {
+   "id": "disc-sub-b1554-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2018년 5월 8일부터 시행한다. 다만, 별표 1 제3호가목(3)의 개정규정은 2018년 8월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1554-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1554-2",
+   "type": "normal",
+   "content": "제2조(기업설명회 관련 불성실공시 제재 심의기준에 관한 적용례)별표 1 제3호가목(3)의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1554-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1589",
+   "type": "heading1",
+   "content": "부칙 &lt;제1589호, 2018. 9. 20.&gt;",
+   "option": {
+    "alias": "disc-sub-b1589"
+   }
+  },
+  {
+   "id": "disc-sub-b1589-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2018년 10월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1589-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1683",
+   "type": "heading1",
+   "content": "부칙 &lt;제1683호, 2019. 5. 3.&gt;",
+   "option": {
+    "alias": "disc-sub-b1683"
+   }
+  },
+  {
+   "id": "disc-sub-b1683-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2019년 5월 7일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1683-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1683-2",
+   "type": "normal",
+   "content": "제2조(상장외국법인의 공시대리인에 관한 특례)이 세칙 시행일 현재 다음 각 호의 어느 하나에 해당하는 자는 제21조의3의 개정규정에 따른 자격요건을 충족한 공시대리인으로 본다.",
+   "option": {
+    "alias": "disc-sub-b1683-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1683-2-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 이 세칙 시행일 현재 종전 규정 제11조의2제2항에 따라 거래소에 공시대리인으로 신고되어 있는 자</span>",
+   "option": {
+    "alias": "disc-sub-b1683-2-0-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1683-2-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 종전규정 제11조의2제2항에 따라 기존에 거래소에 공시대리인으로 신고되어 있던 기간이 총 2년 이상인 자</span>",
+   "option": {
+    "alias": "disc-sub-b1683-2-0-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1683-3",
+   "type": "normal",
+   "content": "제3조(불성실공시 제재 심의에 관한 적용례)제15조제9항의 개정규정은 이 세칙 시행 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1683-3"
+   }
+  },
+  {
+   "id": "disc-sub-b1736",
+   "type": "heading1",
+   "content": "부칙 &lt;제1736호, 2019. 9. 26.&gt;",
+   "option": {
+    "alias": "disc-sub-b1736"
+   }
+  },
+  {
+   "id": "disc-sub-b1736-t0",
+   "type": "normal",
+   "content": "이 세칙은 2019년 9월 30일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b1778",
+   "type": "heading1",
+   "content": "부칙 &lt;제1778호, 2020. 2. 25.&gt;",
+   "option": {
+    "alias": "disc-sub-b1778"
+   }
+  },
+  {
+   "id": "disc-sub-b1778-t0",
+   "type": "normal",
+   "content": "이 세칙은 2020년 2월 26일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b1820",
+   "type": "heading1",
+   "content": "부칙(코스닥시장 업무규정 시행세칙) &lt;제1820호, 2020. 5. 6.&gt;",
+   "option": {
+    "alias": "disc-sub-b1820"
+   }
+  },
+  {
+   "id": "disc-sub-b1820-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2020년 5월 8일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1820-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1820-2",
+   "type": "normal",
+   "content": "제2조(다른 규정의 개정)① 생략",
+   "option": {
+    "alias": "disc-sub-b1820-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1820-2-2",
+   "type": "normal",
+   "content": "② 「코스닥시장 공시규정 시행세칙」 일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "disc-sub-b1820-2-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1820-2-2-l1",
+   "type": "normal",
+   "content": "제24조를 다음과 같이 신설한다."
+  },
+  {
+   "id": "disc-sub-b1820-2-2-l2",
+   "type": "normal",
+   "content": "제24조(의견수렴) 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#74_2\">제74조의2</a>에 따른 의견수렴은 「내규관리규정」 제5조 및 「규제관리규정」 제6조에서 정하는 바에 따른다."
+  },
+  {
+   "id": "disc-sub-b1859",
+   "type": "heading1",
+   "content": "부칙 &lt;제1859호, 2020. 7. 28.&gt;",
+   "option": {
+    "alias": "disc-sub-b1859"
+   }
+  },
+  {
+   "id": "disc-sub-b1859-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2020년 8월 5일부터 시행한다. 다만, 제4조의2 및 제18조제1항제10호의 개정규정은 2020년 9월 7일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1859-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1859-2",
+   "type": "normal",
+   "content": "제2조(불성실공시법인 지정 관련 적용례)① 제15조제9항의 개정규정은 이 세칙 시행일 이후 불성실공시법인 지정을 예고하는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1859-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1859-2-2",
+   "type": "normal",
+   "content": "② 제18조제3항의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b1859-2-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1859-3",
+   "type": "normal",
+   "content": "제3조(확인절차 면제법인 관련 특례)제4조의2제2항의 개정규정에도 불구하고 부칙 제1조 단서의 시행일에 제4조의2제1항의 개정규정에 해당하는 코스닥시장상장법인을 확인절차 면제법인으로 지정한다.",
+   "option": {
+    "alias": "disc-sub-b1859-3"
+   }
+  },
+  {
+   "id": "disc-sub-b1990",
+   "type": "heading1",
+   "content": "부칙(코스닥시장 상장규정 시행세칙) &lt;제1990호, 2021. 10. 27.&gt;",
+   "option": {
+    "alias": "disc-sub-b1990"
+   }
+  },
+  {
+   "id": "disc-sub-b1990-1",
+   "type": "normal",
+   "content": "제1조(코스닥시장 상장규정 시행에 관한 규정)규정 제1977호 「코스닥시장 상장규정 전부개정규정」은 2021년 11월 1일부터 시행한다. 다만, 제2조제1항제1호바목2), 제69조제2항 후단, 제70조제1항제9호라목3) 단서, 제73조제2항제9호다목 단서, 제76조제1항제2호의 개정 규정은 「법인세법 시행령」 일부개정령의 공포일을 고려하여 거래소가 별도로 정하는 날부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b1990-1"
+   }
+  },
+  {
+   "id": "disc-sub-b1990-2",
+   "type": "normal",
+   "content": "제2조부터 제9조까지 생략",
+   "option": {
+    "alias": "disc-sub-b1990-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1990-10",
+   "type": "normal",
+   "content": "제10조(다른 규정의 개정)① 생략",
+   "option": {
+    "alias": "disc-sub-b1990-10"
+   }
+  },
+  {
+   "id": "disc-sub-b1990-10-2",
+   "type": "normal",
+   "content": "② 「코스닥시장 공시규정 시행세칙」 일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "disc-sub-b1990-10-2"
+   }
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l1",
+   "type": "normal",
+   "content": "제4조의2제5항제1호 중 \"「코스닥시장 상장규정」 제29조\"를 \"「코스닥시장 상장규정」 제18조\"로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l2",
+   "type": "normal",
+   "content": "제4조의2제5항제2호 중 \"「코스닥시장 상장규정」 제28조의2\"를 \"「코스닥시장 상장규정」 제52조\"로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l3",
+   "type": "normal",
+   "content": "제7조제1항제1호마목 중 \"「코스닥시장 상장규정」 제23조제2항\"을 \"「코스닥시장 상장규정」 제51조제1항\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l4",
+   "type": "normal",
+   "content": "제15조제6항 중 \"「코스닥시장 상장규정」 제47조\"를 \"「코스닥시장 상장규정」 제23조\"로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l5",
+   "type": "normal",
+   "content": "제15조제9항제2호 중 \"「코스닥시장 상장규정」 제38조제2항 제5호타목\"을 \"「코스닥시장 상장규정」 제56조제1항제3호카목\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l6",
+   "type": "normal",
+   "content": "제16조제3항 중 \"「코스닥시장 상장규정」 제38조제2항제5호타목\"을 \"「코스닥시장 상장규정」 제56조제1항제3호카목\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l7",
+   "type": "normal",
+   "content": "제16조제4항 중 \"「코스닥시장 상장규정」 제38조의2제1항\"을 \"「코스닥시장 상장규정」 제57조제1항\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l8",
+   "type": "normal",
+   "content": "제17조의2제2항 중 \"「코스닥시장 상장규정」 제38조제2항제5호타목\"을 \"「코스닥시장 상장규정」 제56조제1항제3호카목\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l9",
+   "type": "normal",
+   "content": "제17조의3제1항 중 \"「코스닥시장 상장규정」 제38조제2항제5호타목\"을 \"「코스닥시장 상장규정」 제56조제1항제3호카목\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l10",
+   "type": "normal",
+   "content": "제18조제1항제6호 중 \"「코스닥시장 상장규정 시행세칙」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-sub-29\">제29조</a>제1항제5호라목\"을 \"「코스닥시장 상장규정 시행세칙」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-sub-19\">제19조</a>제1항제3호나목\"으로 하고, 같은 항 제7호의 \"「코스닥시장 상장규정 시행세칙」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-sub-29\">제29조</a>제1항제5호라목·마목\"을 \"「코스닥시장 상장규정 시행세칙」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-sub-19\">제19조</a>제1항제3호나목·다목·마목\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l11",
+   "type": "normal",
+   "content": "제18조제6항 중 \"「코스닥시장 상장규정」 제47조\"를 \"「코스닥시장 상장규정」 제23조\"로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l12",
+   "type": "normal",
+   "content": "제18조의2 중 \"「코스닥시장 상장규정」 제38조제2항제5호타목\"을 \"「코스닥시장 상장규정」 제56조제1항제3호카목\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l13",
+   "type": "normal",
+   "content": "제21조의2제3항 중 \"「코스닥시장 상장규정」 제38조제2항제5호타목\"을 \"「코스닥시장 상장규정」 제56조제1항제3호카목\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-2-l14",
+   "type": "normal",
+   "content": "별표1의 제3호나목(7) 중 \"코스닥시장 상장규정 제30조제2항\"을 \"코스닥시장 상장규정 제19조제2항\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b1990-10-3",
+   "type": "normal",
+   "content": "③ 부터 ⑥까지 생략",
+   "option": {
+    "alias": "disc-sub-b1990-10-3"
+   }
+  },
+  {
+   "id": "disc-sub-b2003",
+   "type": "heading1",
+   "content": "부칙 &lt;제2003호, 2021. 11. 25.&gt;",
+   "option": {
+    "alias": "disc-sub-b2003"
+   }
+  },
+  {
+   "id": "disc-sub-b2003-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2022년 4월 1일부터 시행한다. 다만, 제5조의2의 개정규정은 2021년 12월 13일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b2003-1"
+   }
+  },
+  {
+   "id": "disc-sub-b2003-2",
+   "type": "normal",
+   "content": "제2조(적용례)제15조, 제15조의2 및 별표 1의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b2003-2"
+   }
+  },
+  {
+   "id": "disc-sub-b2091",
+   "type": "heading1",
+   "content": "부칙(코스닥시장 상장규정 시행세칙) &lt;제2091호, 2022. 12. 9.&gt;",
+   "option": {
+    "alias": "disc-sub-b2091"
+   }
+  },
+  {
+   "id": "disc-sub-b2091-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2022년 12월 12일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b2091-1"
+   }
+  },
+  {
+   "id": "disc-sub-b2091-2",
+   "type": "normal",
+   "content": "제2조부터 제6조까지 생략",
+   "option": {
+    "alias": "disc-sub-b2091-2"
+   }
+  },
+  {
+   "id": "disc-sub-b2091-7",
+   "type": "normal",
+   "content": "제7조(다른 규정의 개정) 「코스닥시장 공시규정 시행세칙」 일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "disc-sub-b2091-7"
+   }
+  },
+  {
+   "id": "disc-sub-b2091-7-l1",
+   "type": "normal",
+   "content": "제15조제9항제2호, 제15조의2제4항 단서, 제16조제3항 단서, 제17조의2제2항 각 호 외의 부분 단서, 제17조의3제1항 단서, 제18조의2 단서, 제21조의2제3항 각 호 외의 부분 단서 중 \"「코스닥시장 상장규정」 제56조제1항제3호카목\"을 각각 \"「코스닥시장 상장규정」 제56조제1항제3호차목\"으로 한다."
+  },
+  {
+   "id": "disc-sub-b2111",
+   "type": "heading1",
+   "content": "부칙 &lt;제2111호, 2023. 3. 29.&gt;",
+   "option": {
+    "alias": "disc-sub-b2111"
+   }
+  },
+  {
+   "id": "disc-sub-b2111-t0",
+   "type": "normal",
+   "content": "이 세칙은 2023년 4월 1일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b2232",
+   "type": "heading1",
+   "content": "부칙 &lt;제2232호, 2024. 5. 23.&gt;",
+   "option": {
+    "alias": "disc-sub-b2232"
+   }
+  },
+  {
+   "id": "disc-sub-b2232-t0",
+   "type": "normal",
+   "content": "이 세칙은 2024년 5월 27일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b2269",
+   "type": "heading1",
+   "content": "부칙 &lt;제2269호, 2024. 11. 14.&gt;",
+   "option": {
+    "alias": "disc-sub-b2269"
+   }
+  },
+  {
+   "id": "disc-sub-b2269-t0",
+   "type": "normal",
+   "content": "이 세칙은 2024년 12 월 1일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b2302",
+   "type": "heading1",
+   "content": "부칙 &lt;제2302호, 2025. 2. 27.&gt;",
+   "option": {
+    "alias": "disc-sub-b2302"
+   }
+  },
+  {
+   "id": "disc-sub-b2302-t0",
+   "type": "normal",
+   "content": "이 세칙은 2025년 3월 4일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b2321",
+   "type": "heading1",
+   "content": "부칙 &lt;제2321호, 2025. 04. 01&gt;",
+   "option": {
+    "alias": "disc-sub-b2321"
+   }
+  },
+  {
+   "id": "disc-sub-b2321-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2025년 4월 1일부터 시행한다. 다만, 제13조제22호의 개정규정은 2025년 7월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b2321-1"
+   }
+  },
+  {
+   "id": "disc-sub-b2321-t1",
+   "type": "normal",
+   "content": "<small>[신설 2025. 3. 28.]</small>"
+  },
+  {
+   "id": "disc-sub-b2321-2",
+   "type": "normal",
+   "content": "제2조(개선계획 자율공시에 대한 적용례)제13조제22호의 개정규정은 이 세칙 시행일 이후 개선기간을 부여받은 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b2321-2"
+   }
+  },
+  {
+   "id": "disc-sub-b2321-t3",
+   "type": "normal",
+   "content": "<small>[신설 2025. 3. 28.]</small>"
+  },
+  {
+   "id": "disc-sub-b2321-3",
+   "type": "normal",
+   "content": "제3조(불성실공시법인 지정유예에 대한 적용례)제15조의2제1항의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b2321-3"
+   }
+  },
+  {
+   "id": "disc-sub-b2321-t5",
+   "type": "normal",
+   "content": "<small>[신설 2025. 3. 28.]</small>"
+  },
+  {
+   "id": "disc-sub-b2345",
+   "type": "heading1",
+   "content": "부칙 &lt;제2345호, 2025. 7. 9.&gt;",
+   "option": {
+    "alias": "disc-sub-b2345"
+   }
+  },
+  {
+   "id": "disc-sub-b2345-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2025년 7월 10일부터 시행한다. 다만, 별지 제15호 서식의 개정규정은 2025년 9월 3일부터 시행하고, 제49조, 제61조제1항제4호라목, 별표 10 제1호1), 별지 제29호, 별지 제31호의2 서식의 개정규정은 2027년 1월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b2345-1"
+   }
+  },
+  {
+   "id": "disc-sub-b2345-t1",
+   "type": "normal",
+   "content": "<small>[신설 2025. 7. 10.]</small>"
+  },
+  {
+   "id": "disc-sub-b2345-4",
+   "type": "normal",
+   "content": "제4조(다른 규정의 개정) 「코스닥시장 공시규정 시행세칙」 일부를 다음과 같이 개정한다. 제15조제9항제2호 중 \"제56조제1항제3호차목\"을 \"제56조제1항제12호\"로 한다.제15조의2제4항 중 \"제56조제1항제3호차목\"을 \"제56조제1항제12호\"로 한다.제16조제3항 중 \"제56조제1항제3호차목\"을 \"제56조제1항제12호\"로 한다.제17조의2제2항 중 \"제56조제1항제3호차목\"을 \"제56조제1항제12호\"로 한다.제17조의3제1항 중 \"제56조제1항제3호차목\"을 \"제56조제1항제12호\"로 한다.제18조의2 중 \"제56조제1항제3호차목\"을 \"제56조제1항제12호\"로 한다.제21조의2제3항 중 \"제56조제1항제3호차목\"을 \"제56조제1항제12호\"로 한다.",
+   "option": {
+    "alias": "disc-sub-b2345-4"
+   }
+  },
+  {
+   "id": "disc-sub-b2345-t3",
+   "type": "normal",
+   "content": "<small>[신설 2025. 7. 10.]</small>"
+  },
+  {
+   "id": "disc-sub-b2366",
+   "type": "heading1",
+   "content": "부칙 &lt;제2366호, 2025. 10. 20.&gt;",
+   "option": {
+    "alias": "disc-sub-b2366"
+   }
+  },
+  {
+   "id": "disc-sub-b2366-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2025년 10월 22일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b2366-1"
+   }
+  },
+  {
+   "id": "disc-sub-b2366-t1",
+   "type": "normal",
+   "content": "<small>[신설 2025. 10. 20.]</small>"
+  },
+  {
+   "id": "disc-sub-b2366-2",
+   "type": "normal",
+   "content": "제2조(적용례)별표1의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b2366-2"
+   }
+  },
+  {
+   "id": "disc-sub-b2366-t3",
+   "type": "normal",
+   "content": "<small>[신설 2025. 10. 20.]</small>"
+  },
+  {
+   "id": "disc-sub-b2413",
+   "type": "heading1",
+   "content": "부칙 &lt;제2413호, 2026. 2. 27.&gt;",
+   "option": {
+    "alias": "disc-sub-b2413"
+   }
+  },
+  {
+   "id": "disc-sub-b2413-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2026년 3월 1일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b2413-1"
+   }
+  },
+  {
+   "id": "disc-sub-b2413-t1",
+   "type": "normal",
+   "content": "<small>[신설 2026. 2. 27.]</small>"
+  },
+  {
+   "id": "disc-sub-b2413-2",
+   "type": "normal",
+   "content": "제2조(불성실공시법인 지정에 대한 적용례)별표 1의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정예고되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b2413-2"
+   }
+  },
+  {
+   "id": "disc-sub-b2413-t3",
+   "type": "normal",
+   "content": "<small>[신설 2026. 2. 27.]</small>"
+  },
+  {
+   "id": "disc-sub-b2434",
+   "type": "heading1",
+   "content": "부칙 &lt;제2434호, 2026. 4. 24.&gt;",
+   "option": {
+    "alias": "disc-sub-b2434"
+   }
+  },
+  {
+   "id": "disc-sub-b2434-t0",
+   "type": "normal",
+   "content": "이 규정은 2026년 4월 27일부터 시행한다."
+  },
+  {
+   "id": "disc-sub-b2473",
+   "type": "heading1",
+   "content": "부칙 &lt;제2473호, 2026. 7. 2.&gt;",
+   "option": {
+    "alias": "disc-sub-b2473"
+   }
+  },
+  {
+   "id": "disc-sub-b2473-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2026년 7월 3일부터 시행한다.",
+   "option": {
+    "alias": "disc-sub-b2473-1"
+   }
+  },
+  {
+   "id": "disc-sub-b2473-2",
+   "type": "normal",
+   "content": "제2조(불성실공시법인 지정 관련 적용례)제15조제9항의 개정규정은 이 세칙 시행일 이후 불성실공시법인으로 지정되는 법인부터 적용한다.",
+   "option": {
+    "alias": "disc-sub-b2473-2"
+   }
+  },
+  {
+   "id": "disc-sub-b2503",
+   "type": "heading1",
+   "content": "부칙 &lt;제2503호, 2026. 9. 11.&gt;",
+   "option": {
+    "alias": "disc-sub-b2503"
+   }
+  },
+  {
+   "id": "disc-sub-b2503-t0",
+   "type": "normal",
+   "content": "이 세칙은 2026년 9월 14일부터 시행한다."
+  }
+ ]
+}

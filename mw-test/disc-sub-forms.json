@@ -1,0 +1,145 @@
+{
+ "elements": [
+  {
+   "id": "note-disc-sub-forms",
+   "type": "normal",
+   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 공시규정 시행세칙(2026년 9월 14일 시행, 규정 제2503호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-disc-sub-forms"
+   }
+  },
+  {
+   "id": "disc-sub-forms-guide",
+   "type": "normal",
+   "content": "별표와 서식은 법무포털에 첨부파일로 있어 제목만 옮겼습니다. 내용은 법무포털에서 이 규정의 본문 맨 아래에 있는 목록을 눌러 확인하세요."
+  },
+  {
+   "id": "disc-sub-table-1",
+   "type": "normal",
+   "content": "[별표1] 불성실공시 제재 심의기준 <small>&lt;개정 2005.12.26, 2006.10.30, 2008.9.22, 2009.2.3, 2009.9.25, 2011.6.15, 2011.9.26, 2011.11.4, 2012.4.18, 2012.6.22, 2015.8.31, 2016.4.27, 2016.7.25, 2017.2.27, 2018.1.31, 2018.3.6, 2018.5.2., 2019.5.3., 2021.10.27., 2021.11.25., 2025. 10. 20.,2026. 2. 27.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-table-1"
+   }
+  },
+  {
+   "id": "disc-sub-table-2",
+   "type": "normal",
+   "content": "[별표 2] 삭제 <small>&lt;2013.9.13&gt;</small>",
+   "option": {
+    "alias": "disc-sub-table-2"
+   }
+  },
+  {
+   "id": "disc-sub-form-1",
+   "type": "normal",
+   "content": "[공시서식 1] 이의신청서 <small>&lt;개정 2009.9.25, 2012.4.18&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-1"
+   }
+  },
+  {
+   "id": "disc-sub-form-2",
+   "type": "normal",
+   "content": "[공시서식 2] 불성실공시 예방을 위한 개선계획서 <small>&lt;신설 2008.9.22&gt;&lt;개정 2009.2.3., 2012.4.18&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-2"
+   }
+  },
+  {
+   "id": "disc-sub-form-3",
+   "type": "normal",
+   "content": "[공시서식 3] 공시위반제재금 부과 통지서 <small>&lt;신설 2009.2.3&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-3"
+   }
+  },
+  {
+   "id": "disc-sub-form-4",
+   "type": "normal",
+   "content": "[공시서식 4] 공시유보신청서 <small>&lt;신설 2009.2.3&gt;&lt;개정 2012.4.18&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-4"
+   }
+  },
+  {
+   "id": "disc-sub-form-4-1",
+   "type": "normal",
+   "content": "[공시서식 4-1] 계속적 공시유보 신청서 <small>&lt;신설 2018.5.2&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-4-1"
+   }
+  },
+  {
+   "id": "disc-sub-form-5",
+   "type": "normal",
+   "content": "[공시서식 5] 코스닥상장법인 공시책임자 등 (신규·변경) 신고서 <small>&lt;개정 2008.9.22, 2009.2.3, 2011.11.4, 2012.4.18, 2019.5.3&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-5"
+   }
+  },
+  {
+   "id": "disc-sub-form-6",
+   "type": "normal",
+   "content": "[공시서식 6] 코스닥상장법인 공시책임자 직무수행 승낙 확인서 <small>&lt;개정 2008.9.22, 2009.2.3, 2012.4.18., 2015.8.31., 2021.11.25.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-6"
+   }
+  },
+  {
+   "id": "disc-sub-form-7",
+   "type": "normal",
+   "content": "[공시서식 7] 공시대리인 선임 신고서 <small>&lt;신설 2005.12.26, 2009.2.3, 2011.11.4, 2012.4.18, 2019.5.3&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-7"
+   }
+  },
+  {
+   "id": "disc-sub-form-7-1",
+   "type": "normal",
+   "content": "[공시서식7-1] 기업성장집합투자증권 상장법인 공시책임자 등(신규,변경) 신고서 <small>&lt;신설 2026-04-24&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-7-1"
+   }
+  },
+  {
+   "id": "disc-sub-form-7-2",
+   "type": "normal",
+   "content": "[공시서식7-2] 기업성장집합투자증권 상장법인 공시책임자 직무수행 승낙 확인서 <small>&lt;신설 2026-04-24&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-7-2"
+   }
+  },
+  {
+   "id": "disc-sub-form-8",
+   "type": "normal",
+   "content": "[공시서식 8] 지주회사의 상장자회사 주요경영사항 연계공시 신청서 <small>&lt;신설 2010.9.1&gt;&lt;개정 2012.4.18, 2013.2.27&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-8"
+   }
+  },
+  {
+   "id": "disc-sub-form-9",
+   "type": "normal",
+   "content": "[공시서식 9] 불성실공시 예방을 위한 개선계획에 대한 이행보고서 <small>&lt;신설 2015.8.31&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-9"
+   }
+  },
+  {
+   "id": "disc-sub-form-10",
+   "type": "normal",
+   "content": "[공시서식 10] 공시권한 위임장 <small>&lt;신설 2015.8.31&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-10"
+   }
+  },
+  {
+   "id": "disc-sub-form-10-1",
+   "type": "normal",
+   "content": "[공시서식10-1] 기업성장투자신탁수익증권 상장법인의 공시권한 위임장 <small>&lt;신설 2026-04-24&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-10-1"
+   }
+  }
+ ]
+}

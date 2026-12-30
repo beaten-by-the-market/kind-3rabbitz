@@ -1,0 +1,529 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-sub-forms",
+   "type": "normal",
+   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정 시행세칙(2026년 10월 2일 시행, 규정 제2514호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-listing-sub-forms"
+   }
+  },
+  {
+   "id": "listing-sub-forms-guide",
+   "type": "normal",
+   "content": "별표와 서식은 법무포털에 첨부파일로 있어 제목만 옮겼습니다. 내용은 법무포털에서 이 규정의 본문 맨 아래에 있는 목록을 눌러 확인하세요."
+  },
+  {
+   "id": "listing-sub-table-1",
+   "type": "normal",
+   "content": "[별표 1] 상장예비심사 신청 서류 <small>&lt;개정 2022.2.14, 2022.4.29, 2023.3.9, 2023.12.28,2026. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-1"
+   }
+  },
+  {
+   "id": "listing-sub-table-2",
+   "type": "normal",
+   "content": "[별표 2] 신규상장 신청 서류 <small>&lt;개정 2026. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-2"
+   }
+  },
+  {
+   "id": "listing-sub-table-2_2",
+   "type": "normal",
+   "content": "[별표 2의2] 합병상장 신청 서류 <small>&lt;신설 2022.2.14, 2022.12.9&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-2_2"
+   }
+  },
+  {
+   "id": "listing-sub-table-3",
+   "type": "normal",
+   "content": "[별표 3] 우회상장 심사서류 <small>&lt;개정 2023.3.9&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-3"
+   }
+  },
+  {
+   "id": "listing-sub-table-4",
+   "type": "normal",
+   "content": "[별표 4] 재상장 신청 서류 <small>&lt;개정 2022.2.14&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-4"
+   }
+  },
+  {
+   "id": "listing-sub-table-5",
+   "type": "normal",
+   "content": "[별표 5] 변경·추가상장 신청 서류 <small>&lt;개정 2022.3.17, 2022.9.27,2026. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-5"
+   }
+  },
+  {
+   "id": "listing-sub-table-6",
+   "type": "normal",
+   "content": "[별표6] 질적심사기준 <small>&lt;개정 2022.9.27, 2023.12.28, 2024.07.12,2025. 7. 3.,2025. 11. 24.,2026. 7. 1.,2026. 7. 31.,2026. 9. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-6"
+   }
+  },
+  {
+   "id": "listing-sub-table-7",
+   "type": "normal",
+   "content": "[별표 7] 업종별 질적심사기준 (기업의 계속성) <small>&lt;개정 2023.12.28,2025. 12. 30.,2026. 7. 1.,2026. 7. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-7"
+   }
+  },
+  {
+   "id": "listing-sub-table-8",
+   "type": "normal",
+   "content": "[별표 8] 기업부실위험 선정기준",
+   "option": {
+    "alias": "listing-sub-table-8"
+   }
+  },
+  {
+   "id": "listing-sub-table-9",
+   "type": "normal",
+   "content": "[별표 9] 투자주의 환기종목 지정·해제 시기 <small>&lt;개정 2022.12.9&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-9"
+   }
+  },
+  {
+   "id": "listing-sub-table-10",
+   "type": "normal",
+   "content": "[별표 10] 관리종목 지정·해제 시기 <small>&lt;개정 2022.12.9, 2025. 7. 9, 2025. 11. 24.,2026. 3. 16.,2026. 7. 1.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-10"
+   }
+  },
+  {
+   "id": "listing-sub-table-11",
+   "type": "normal",
+   "content": "[별표 11] 업종 및 코드 분류표 <small>&lt;개정 2024.6.14&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-11"
+   }
+  },
+  {
+   "id": "listing-sub-table-12",
+   "type": "normal",
+   "content": "[별표 12] 외국기업 정관필수기재사항 <small>&lt;개정 2026. 7. 1.,2026. 9. 9.,2026. 10. 2.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-12"
+   }
+  },
+  {
+   "id": "listing-sub-table-13",
+   "type": "normal",
+   "content": "[별표 13] 기업인수목적회사 정관필수기재사항 <small>&lt;개정 2022.2.14,2026. 7. 1.,2026. 9. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-13"
+   }
+  },
+  {
+   "id": "listing-sub-table-14",
+   "type": "normal",
+   "content": "[별표 14] 상장수수료 및 연부과금 <small>&lt;개정 2022.2.14, 2022.4.29, 2022.9.27, 2022.12.9,2025. 7. 9.,2026. 3. 16.,2026. 7. 1.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-14"
+   }
+  },
+  {
+   "id": "listing-sub-table-15",
+   "type": "normal",
+   "content": "[별표15] 상장계약위약금 부과기준 <small>&lt;신설 2026. 7. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-table-15"
+   }
+  },
+  {
+   "id": "listing-sub-form-1",
+   "type": "normal",
+   "content": "[별지 제1호 서식] 상장폐지 신청서",
+   "option": {
+    "alias": "listing-sub-form-1"
+   }
+  },
+  {
+   "id": "listing-sub-form-2",
+   "type": "normal",
+   "content": "[별지 제2호 서식] 유통주식 현황표",
+   "option": {
+    "alias": "listing-sub-form-2"
+   }
+  },
+  {
+   "id": "listing-sub-form-3",
+   "type": "normal",
+   "content": "[별지 제3호 서식] 상장신청서 <small>&lt;개정 2022.2.14&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-3"
+   }
+  },
+  {
+   "id": "listing-sub-form-4",
+   "type": "normal",
+   "content": "[별지 제4호 서식] 상장계약서 <small>&lt;개정 2026. 3. 16.,2026. 9. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-4"
+   }
+  },
+  {
+   "id": "listing-sub-form-5",
+   "type": "normal",
+   "content": "[별지 제5호 서식] 이해관계자의 투자현황 확인서",
+   "option": {
+    "alias": "listing-sub-form-5"
+   }
+  },
+  {
+   "id": "listing-sub-form-6",
+   "type": "normal",
+   "content": "[별지 제6호 서식] 주식등의 보유 부존재 확인서",
+   "option": {
+    "alias": "listing-sub-form-6"
+   }
+  },
+  {
+   "id": "listing-sub-form-7",
+   "type": "normal",
+   "content": "[별지 제7호 서식] 주채권은행 의견서",
+   "option": {
+    "alias": "listing-sub-form-7"
+   }
+  },
+  {
+   "id": "listing-sub-form-8",
+   "type": "normal",
+   "content": "[별지 제8호 서식] 명의개서 대행기관의 주권발행 증명서",
+   "option": {
+    "alias": "listing-sub-form-8"
+   }
+  },
+  {
+   "id": "listing-sub-form-9",
+   "type": "normal",
+   "content": "[별지 제9호 서식] 혁신기술기업 시장성 의견서 <small>&lt;개정 2023.12.28&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-9"
+   }
+  },
+  {
+   "id": "listing-sub-form-10",
+   "type": "normal",
+   "content": "[별지 제10호 서식] 상장주선인 추천에 의한 사업모델기업 평가보고서 <small>&lt;개정 2023.12.28&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-10"
+   }
+  },
+  {
+   "id": "listing-sub-form-10_2",
+   "type": "normal",
+   "content": "[별지 제10호의2 서식] 신속이전기업에 대한 기업 계속성 보고서 <small>&lt;신설 2022.4.29&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-10_2"
+   }
+  },
+  {
+   "id": "listing-sub-form-11",
+   "type": "normal",
+   "content": "[별지 제11호 서식] 지정자문인 추천서 <small>&lt;개정 2022.4.29, 2023.12.28&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-11"
+   }
+  },
+  {
+   "id": "listing-sub-form-12",
+   "type": "normal",
+   "content": "[별지 제12호 서식] 의무이행 확약서 <small>&lt;개정 2026. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-12"
+   }
+  },
+  {
+   "id": "listing-sub-form-13",
+   "type": "normal",
+   "content": "[별지 제13호 서식] 명목회사 확인서 <small>&lt;개정 2026. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-13"
+   }
+  },
+  {
+   "id": "listing-sub-form-14",
+   "type": "normal",
+   "content": "[별지 제14호 서식] 의무보유 확약서 <small>&lt;개정 2022.2.14, 2022.2.17, 2022.4.29, 2023.12.28,2026. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-14"
+   }
+  },
+  {
+   "id": "listing-sub-form-15",
+   "type": "normal",
+   "content": "[별지 제15호 서식] 합병 관련 확인서 <small>&lt;개정 2025. 7. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-15"
+   }
+  },
+  {
+   "id": "listing-sub-form-16",
+   "type": "normal",
+   "content": "[별지 제16호 서식] 주식의 포괄적 교환 관련 확인서",
+   "option": {
+    "alias": "listing-sub-form-16"
+   }
+  },
+  {
+   "id": "listing-sub-form-17",
+   "type": "normal",
+   "content": "[별지 제17호 서식] 영업양수 및 제3자 배정 증자 등 관련 확인서",
+   "option": {
+    "alias": "listing-sub-form-17"
+   }
+  },
+  {
+   "id": "listing-sub-form-18",
+   "type": "normal",
+   "content": "[별지 제18호 서식] 영업양수 및 주식이전 관련 확인서",
+   "option": {
+    "alias": "listing-sub-form-18"
+   }
+  },
+  {
+   "id": "listing-sub-form-19",
+   "type": "normal",
+   "content": "[별지 제19호 서식] 자산양수 및 제3자 배정 증자 등 관련 확인서",
+   "option": {
+    "alias": "listing-sub-form-19"
+   }
+  },
+  {
+   "id": "listing-sub-form-20",
+   "type": "normal",
+   "content": "[별지 제20호 서식] 자산양수 및 주식이전 관련 확인서",
+   "option": {
+    "alias": "listing-sub-form-20"
+   }
+  },
+  {
+   "id": "listing-sub-form-21",
+   "type": "normal",
+   "content": "[별지 제21호 서식] 현물출자 및 제3자 배정 증자 관련 확인서",
+   "option": {
+    "alias": "listing-sub-form-21"
+   }
+  },
+  {
+   "id": "listing-sub-form-22",
+   "type": "normal",
+   "content": "[별지 제22호 서식] 일괄상장신청서",
+   "option": {
+    "alias": "listing-sub-form-22"
+   }
+  },
+  {
+   "id": "listing-sub-form-23",
+   "type": "normal",
+   "content": "[별지 제23호 서식] 신주발행통지서",
+   "option": {
+    "alias": "listing-sub-form-23"
+   }
+  },
+  {
+   "id": "listing-sub-form-24",
+   "type": "normal",
+   "content": "[별지 제24호 서식] 상장유예 이의신청서",
+   "option": {
+    "alias": "listing-sub-form-24"
+   }
+  },
+  {
+   "id": "listing-sub-form-25",
+   "type": "normal",
+   "content": "[별지 제25호 서식] 변경·추가상장신청서 <small>&lt;개정 2022.9.27,2026. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-25"
+   }
+  },
+  {
+   "id": "listing-sub-form-26",
+   "type": "normal",
+   "content": "[별지 제26호 서식] 상장법인 인수 관련 확인서",
+   "option": {
+    "alias": "listing-sub-form-26"
+   }
+  },
+  {
+   "id": "listing-sub-form-27",
+   "type": "normal",
+   "content": "[별지 제27호 서식] 최대주주(법인)의 매출액 확인서",
+   "option": {
+    "alias": "listing-sub-form-27"
+   }
+  },
+  {
+   "id": "listing-sub-form-28",
+   "type": "normal",
+   "content": "[별지 제28호 서식] 상장폐지 이의신청서",
+   "option": {
+    "alias": "listing-sub-form-28"
+   }
+  },
+  {
+   "id": "listing-sub-form-29_2",
+   "type": "normal",
+   "content": "[별지 제29호의2 서식] 상장계약위약금 부과사유 발생 통지에 대한 이의신청서 <small>&lt;신설 2026. 7. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-29_2"
+   }
+  },
+  {
+   "id": "listing-sub-form-29",
+   "type": "normal",
+   "content": "[별지 제29호 서식] 연구개발 우수기업 확인서 <small>&lt;개정 2025. 7. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-29"
+   }
+  },
+  {
+   "id": "listing-sub-form-30",
+   "type": "normal",
+   "content": "[별지 제30호 서식] 주주명부요약표",
+   "option": {
+    "alias": "listing-sub-form-30"
+   }
+  },
+  {
+   "id": "listing-sub-form-31",
+   "type": "normal",
+   "content": "[별지 제31호 서식] 계속기업 불확실성 사유해소 확인서",
+   "option": {
+    "alias": "listing-sub-form-31"
+   }
+  },
+  {
+   "id": "listing-sub-form-31_2",
+   "type": "normal",
+   "content": "[별지 제31호의2 서식] 계속기업 불확실성 사유 해소 관련 확인서 <small>&lt;신설 2025. 7. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-31_2"
+   }
+  },
+  {
+   "id": "listing-sub-form-32",
+   "type": "normal",
+   "content": "[별지 제32호 서식] 자금 사용내역 확인서",
+   "option": {
+    "alias": "listing-sub-form-32"
+   }
+  },
+  {
+   "id": "listing-sub-form-33",
+   "type": "normal",
+   "content": "[별지 제33호 서식] 관리종목 지정 예외사유 해당 여부 확인서",
+   "option": {
+    "alias": "listing-sub-form-33"
+   }
+  },
+  {
+   "id": "listing-sub-form-34",
+   "type": "normal",
+   "content": "[별지 제34호 서식] 내부회계관리제도 운영보고서",
+   "option": {
+    "alias": "listing-sub-form-34"
+   }
+  },
+  {
+   "id": "listing-sub-form-35",
+   "type": "normal",
+   "content": "[별지 제35호 서식] 외부감사인 확인서한",
+   "option": {
+    "alias": "listing-sub-form-35"
+   }
+  },
+  {
+   "id": "listing-sub-form-36",
+   "type": "normal",
+   "content": "[별지 제36호 서식] 외국기업 대표이사 의무이행 확약서",
+   "option": {
+    "alias": "listing-sub-form-36"
+   }
+  },
+  {
+   "id": "listing-sub-form-37",
+   "type": "normal",
+   "content": "[별지 제37호 서식] 합병 대상 법인과의 합병 관련 확인서",
+   "option": {
+    "alias": "listing-sub-form-37"
+   }
+  },
+  {
+   "id": "listing-sub-form-38",
+   "type": "normal",
+   "content": "[별지 제38호 서식] 신주인수권증권 상장신청서",
+   "option": {
+    "alias": "listing-sub-form-38"
+   }
+  },
+  {
+   "id": "listing-sub-form-39",
+   "type": "normal",
+   "content": "[별지 제39호 서식] 신주인수권증서 상장신청서",
+   "option": {
+    "alias": "listing-sub-form-39"
+   }
+  },
+  {
+   "id": "listing-sub-form-40",
+   "type": "normal",
+   "content": "[별지 제40호 서식] 코스닥시장 상장법인 확인서",
+   "option": {
+    "alias": "listing-sub-form-40"
+   }
+  },
+  {
+   "id": "listing-sub-form-41",
+   "type": "normal",
+   "content": "[별지 제41호 서식] 상장명세서",
+   "option": {
+    "alias": "listing-sub-form-41"
+   }
+  },
+  {
+   "id": "listing-sub-form-42",
+   "type": "normal",
+   "content": "[별지 제42호 서식] 리픽싱조건부 금융상품 관련 평가손실 확인서 <small>&lt;신설 2022.12.9&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-42"
+   }
+  },
+  {
+   "id": "listing-sub-form-43",
+   "type": "normal",
+   "content": "[별지 제43호 서식] 금융상품 관련 평가손실 확인서 <small>&lt;신설 2025. 7. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-43"
+   }
+  },
+  {
+   "id": "listing-sub-form-44",
+   "type": "normal",
+   "content": "[별지 제44호 서식] 기술성장기업의 기업가치 제고 계획(첨부 서식) <small>&lt;신설 2026. 7. 1.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-44"
+   }
+  },
+  {
+   "id": "listing-sub-form-45",
+   "type": "normal",
+   "content": "[별지 제45호 서식] 상장계약위약금 부과 통지서 <small>&lt;신설 2026. 7. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-45"
+   }
+  }
+ ]
+}

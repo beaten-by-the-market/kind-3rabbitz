@@ -1,0 +1,496 @@
+{
+ "elements": [
+  {
+   "id": "note-disc-sub-ch3",
+   "type": "normal",
+   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 공시규정 시행세칙(2026년 9월 14일 시행, 규정 제2503호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-disc-sub-ch3"
+   }
+  },
+  {
+   "id": "disc-sub-ch3-amend",
+   "type": "normal",
+   "content": "<small>제3장 &lt;신설 2009. 2. 3.&gt;</small>"
+  },
+  {
+   "id": "disc-sub-13",
+   "type": "heading2",
+   "content": "제13조(자율공시)",
+   "option": {
+    "alias": "disc-sub-13"
+   }
+  },
+  {
+   "id": "disc-sub-13-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#26\">제26조</a>에서 \"세칙에서 정하는 사항\"이란 다음 각 호의 어느 하나에 해당하는 사실 또는 결정을 말한다. <small>&lt;개정 2009. 2. 3., 2012. 4. 18., 2012. 6. 22., 2013. 2. 27., 2013. 3. 26., 2013. 7. 16., 2015. 8. 31., 2016. 4. 27., 2016. 7. 25., 2016. 12. 29., 2019. 9. 26., 2020. 7. 28., 2024. 5. 23., 2024. 11. 14.&gt;</small>"
+  },
+  {
+   "id": "disc-sub-13-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 삭제 <small>&lt;2016. 12. 29.&gt;</small></span>",
+   "option": {
+    "alias": "disc-sub-13-0-1"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 코스닥시장상장법인의 경영·재산 등에 영향을 미칠 자원개발에 투자하기로 결정한 때. 이 경우 반기보고서 및 사업보고서 제출이후 7일이내 해당 자원개발에 관한 진행사항을 신고하여야 하며, 해당 자원개발이 중단된 경우에는 지체없이 그 사실을 신고하여야 한다.</span>",
+   "option": {
+    "alias": "disc-sub-13-0-2"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 코스닥시장상장법인의 자원개발과 관련하여 매장량·생산량 등에 대한 경제성이 판명된 때. 이 경우 다음 각 목의 기관이 발행한 평가보고서와 평가기관에 관한 사항을 제출하여야 한다.</span>",
+   "option": {
+    "alias": "disc-sub-13-0-3"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 한국광해광업공단</span>",
+   "option": {
+    "alias": "disc-sub-13-0-3-ga"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 한국지질자원연구원</span>",
+   "option": {
+    "alias": "disc-sub-13-0-3-na"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-3-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 5년이상 자원개발 평가업무 경력을 가진 자로서 코스닥시장상장법인(유가증권시장 주권상장법인 및 해외거래소 상장법인을 포함한다)의 자원개발관련 경제성 평가실적이 있는 자</span>",
+   "option": {
+    "alias": "disc-sub-13-0-3-da"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 코스닥시장상장법인의 재무상태에 영향을 미칠 단기차입금 감소, 채무면제·수증 및 파생상품 거래 등으로 인한 이익이 발생하거나 증여를 하기로 결정한 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-4"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 코스닥시장상장법인 또는 해당 법인의 최대주주에 대하여 다음 각 목의 어느 하나에 해당하는 사실이 발생한 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-5"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-5-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 상호저축은행의 「국세기본법」 제39조제2호에서 규정하는 과점주주가 되거나 그 지위가 변경된 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-5-ga"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-5-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 상기의 자가 과점주주로 있는 상호저축은행의 국제결제은행이 정한 자기자본 비율이 100분의 8 미만으로 낮아진 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-5-na"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-5-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 매 분기별로 나목에서 규정하는 상호저축은행의 재무제표가 확정된 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-5-da"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-5-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 「상호저축은행법」 제37조의3제2항과 관련하여 소송이 제기된 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-5-ra"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 코스닥시장상장법인이 금융기관인 경우 관계 법규에 따라 해당 금융기관 또는 그 임원이 다음 각 목의 어느 하나에 해당하는 조치를 받은 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-6"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-6-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 금융기관이 경영개선권고, 요구 또는 명령을 받거나 경영개선협약 체결 등 조치를 받은 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-6-ga"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-6-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 금융기관의 임원이 「금융기관검사및제재에관한규정」 제18조제1항 각 호의 어느 하나에 해당하는 제재를 받은 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-6-na"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 합병, 영업의 양수·도, 분할·분할합병, 주식의 포괄적 교환·포괄적 이전 또는 그 승인 주주총회 결의의 무효 또는 취소 소송 등의 절차가 제기·신청되거나 그 소송 등이 판결·결정된 사실을 확인한 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-7"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 주요주주 또는 계열회사가 변경된 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-8"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 삭제 <small>&lt;2016. 4. 27.&gt;</small></span>",
+   "option": {
+    "alias": "disc-sub-13-0-9"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">10. 삭제 <small>&lt;2016. 4. 27.&gt;</small></span>",
+   "option": {
+    "alias": "disc-sub-13-0-10"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-11",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">11. 유상증자 또는 주권 관련 사채권 등의 청약 또는 발행결과를 확정한 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-11"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-12",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">12. 녹색경영정보와 관련한 다음 각 목의 어느 하나에 해당하는 사항</span>",
+   "option": {
+    "alias": "disc-sub-13-0-12"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-12-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법\">기후위기 대응을 위한 탄소중립·녹색성장 기본법</a>」(이하 \"<a class=\"link\" href=\"https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법\">탄소중립기본법</a>\"이라 한다) <a class=\"link\" href=\"https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법/제60조\">제60조</a>에 따른 녹색기술, 녹색사업에 대한 적합성 인증 또는 녹색전문기업의 확인 및 그에 대한 인증취소 또는 확인취소</span>",
+   "option": {
+    "alias": "disc-sub-13-0-12-ga"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-12-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. <a class=\"link\" href=\"https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법\">탄소중립기본법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법/제27조\">제27조</a>에 따른 관리업체 지정 또는 취소</span>",
+   "option": {
+    "alias": "disc-sub-13-0-12-na"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-12-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. <a class=\"link\" href=\"https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법\">탄소중립기본법</a>에 따른 개선명령, 수정이나 보완요청, 과태료 부과 등의 조치</span>",
+   "option": {
+    "alias": "disc-sub-13-0-12-da"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-12-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 「환경기술 및 환경산업 지원법」 제16조의2 및 제16조의3에 따른 녹색기업 지정 또는 취소</span>",
+   "option": {
+    "alias": "disc-sub-13-0-12-ra"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-12-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 온실가스 배출권의 취득 또는 처분 등 녹색경영정보와 관련한 사항으로서 투자자에게 알릴 필요가 있다고 판단되는 사항</span>",
+   "option": {
+    "alias": "disc-sub-13-0-12-ma"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-13",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">13. 유형자산 분류별로 자산재평가 실시에 관한 최초 결정이 있은 때 및 자산재평가 결과 코스닥시장상장법인의 경영·재산 등에 영향을 미칠 자산재평가 증가금액 또는 감소금액이 발생한 사실이 확인된 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-13"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-14",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">14. 가족친화 경영정보와 관련한 다음 각 목의 어느 하나에 해당하는 사항</span>",
+   "option": {
+    "alias": "disc-sub-13-0-14"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-14-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 「가족친화 사회환경의 조성 촉진에 관한 법률」(이하 \"가족친화법\"이라 한다) 제15조에 따른 가족친화인증, 같은 법 제17조에 따른 인증의 유효기간 연장 및 같은 법 제18조에 따른 인증의 취소</span>",
+   "option": {
+    "alias": "disc-sub-13-0-14-ga"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-14-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 가족친화법 제25조에 따른 과태료 부과 조치</span>",
+   "option": {
+    "alias": "disc-sub-13-0-14-na"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-15",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">15. 코스닥시장상장법인의 경영·재산 등에 영향을 미칠 생산활동이 중단되거나 폐업된 후 해당 중단 또는 폐업사유가 해소되어 생산활동이 정상적으로 재개된 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-15"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-16",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">16. 「정보보호산업의 진흥에 관한 법률」 제13조제1항에 따라 정보보호 현황을 공개하기로 결정한 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-16"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-17",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">17. 기업인수목적회사인 코스닥시장상장법인이 주권비상장법인과의 합병을 결정한 이후에 해당 주권비상장법인에 관한 규정 제6조의 공시신고사항으로서 투자자에게 알릴 필요가 있다고 판단되는 사실 또는 결정을 확인한 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-17"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-18",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">18. 지속가능경영보고서(「산업발전법」 제19조제1항에 따른 지속가능경영에 관한 보고서를 말한다)를 공시하기로 결정한 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-18"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-19",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">19. 「고용보험법 시행령」 제35조제7호에 따라 고용노동부에서 시행하는 근무혁신 인센티브제와 관련하여 근무혁신 우수기업으로 선정받은 사실</span>",
+   "option": {
+    "alias": "disc-sub-13-0-19"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-20",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">20. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">자본시장과 금융투자업에 관한 법률</a>」(이하 \"<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>\"이라 한다) <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제165조의20\">제165조의20</a>에 따른 이사회의 성별 구성 의무 준수 여부</span>",
+   "option": {
+    "alias": "disc-sub-13-0-20"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-21",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">21. 기업가치 제고 계획을 수립한 때</span>",
+   "option": {
+    "alias": "disc-sub-13-0-21"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-22",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">22. 상장적격성 실질심사와 관련하여 코스닥시장 기업심사위원회 또는 코스닥시장위원회 심의·의결 결과에 따라 개선기간을 부여받은 경우 해당 위원회에서 심의하여 확정된 개선계획의 주요 내용 <small>&lt;개정 2025. 3. 28.&gt;</small></span>",
+   "option": {
+    "alias": "disc-sub-13-0-22"
+   }
+  },
+  {
+   "id": "disc-sub-13-0-23",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">23. 제1호부터 제22호까지에 준하는 사항 또는 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#6\">제6조</a>부터 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#7\">제7조</a>까지의 공시신고사항에서 정하는 비율기준에 미달하는 사항 등으로서 회사의 경영·재산 및 투자자의 투자판단에 영향을 미칠 수 있다고 판단되는 사항 <small>&lt;신설 2025. 3. 28.&gt;</small></span>",
+   "option": {
+    "alias": "disc-sub-13-0-23"
+   }
+  },
+  {
+   "id": "disc-sub-13-t40",
+   "type": "normal",
+   "content": "[본조신설 2005. 12. 26.]"
+  },
+  {
+   "id": "disc-sub-13_2",
+   "type": "heading2",
+   "content": "제13조의2(해명공시 대상법인 및 신고시한 등)",
+   "option": {
+    "alias": "disc-sub-13_2"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#26_2\">제26조의2</a>제3항에 따른 해명공시 대상법인은 투자자 보호 등을 위하여 거래소가 필요하다고 인정하는 경우를 제외한 코스닥시장상장법인을 말한다. <small>&lt;개정 2020. 7. 28.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-13_2-1"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-2",
+   "type": "normal",
+   "content": "② 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#26_2\">제26조의2</a>제3항에 따른 해명 대상 풍문 또는 보도 등은 다음 각 호의 어느 하나에 해당하는 것을 말한다. 다만, 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#37\">제37조</a>제2항 각 호의 어느 하나에 해당하는 풍문 또는 보도 등은 해명 대상에서 제외할 수 있다. <small>&lt;개정 2018. 9. 20.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-13_2-2"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제9조제2항에 따른 신문에 게재된 기사</span>",
+   "option": {
+    "alias": "disc-sub-13_2-2-1"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/신문등의진흥에관한법률\">신문 등의 진흥에 관한 법률</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/신문등의진흥에관한법률/제2조\">제2조</a>제2호의 인터넷신문에 게재된 기사</span>",
+   "option": {
+    "alias": "disc-sub-13_2-2-2"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 「뉴스통신 진흥에 관한 법률」 제8조에 따라 등록된 뉴스통신사가 제공하는 뉴스정보</span>",
+   "option": {
+    "alias": "disc-sub-13_2-2-3"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 거래소가 인정하는 국제적인 뉴스 정보전문제공기관 또는 통신사가 제공하는 뉴스정보</span>",
+   "option": {
+    "alias": "disc-sub-13_2-2-4"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3",
+   "type": "normal",
+   "content": "③ 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#26_2\">제26조의2</a>제1항제2호에서 코스닥시장상장법인의 주가 및 거래량에 영향을 미칠 수 있다고 인정되는 사항은 다음 각 호의 어느 하나에 해당하는 사항을 말한다.",
+   "option": {
+    "alias": "disc-sub-13_2-3"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 특정한 사람 또는 정부 정책과의 관련성, 자원개발사업 등 증권시장에서 발생하는 특정한 주제와 코스닥시장상장법인과의 관련성에 관한 사항</span>",
+   "option": {
+    "alias": "disc-sub-13_2-3-1"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 회계처리기준 위반과 관련된 증권선물위원회의 감리·조사 등에 관한 사항</span>",
+   "option": {
+    "alias": "disc-sub-13_2-3-2"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#6\">제6조</a>제1항제3호다목에 따른 소송 등 이외에 해당 코스닥시장상장법인에 대한 소송 등의 제기·신청·판결·결정 등에 관한 사항</span>",
+   "option": {
+    "alias": "disc-sub-13_2-3-3"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 중요한 임상시험의 결과에 관한 사항</span>",
+   "option": {
+    "alias": "disc-sub-13_2-3-4"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 코스닥시장상장법인의 영업실적 개선 또는 악화에 관한 사항</span>",
+   "option": {
+    "alias": "disc-sub-13_2-3-5"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 코스닥시장상장법인의 경영·영업활동 등에 영향을 미치는 국내외 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>령 등의 제정·개폐 또는 조약 등의 체결·개정·종료 등에 관한 사항</span>",
+   "option": {
+    "alias": "disc-sub-13_2-3-6"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 코스닥시장상장법인의 경영·재산 등에 영향을 미칠 우선협상대상자 선정에 관한 사항</span>",
+   "option": {
+    "alias": "disc-sub-13_2-3-7"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 대표이사(대표집행임원을 포함한다) 또는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제401조의2\">제401조의2</a>제1항제1호에 해당하는 자의 장기간 입원, 형사사건으로 인한 구속 등 직무 수행에 지장을 줄 수 있는 신상 변동에 관한 사항</span>",
+   "option": {
+    "alias": "disc-sub-13_2-3-8"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-3-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 그 밖에 투자자의 투자판단에 중대한 영향을 미칠 수 있다고 판단되는 사항으로서 거래소가 해명의 필요성이 있다고 인정하는 사항</span>",
+   "option": {
+    "alias": "disc-sub-13_2-3-9"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-4",
+   "type": "normal",
+   "content": "④ 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#26_2\">제26조의2</a>제3항에 따른 해명공시 신고시한은 풍문 또는 보도 등이 발생한 당일을 말한다. 다만, 해당 풍문 또는 보도 등이 18시 이후에 발생하는 등 불가피한 사유가 있는 경우에는 다음날의 장개시전 시간외시장 개시 10분전(장개시전 시간외시장이 열리지 않을 경우에는 정규시장 매매거래 개시 30분전)까지 신고할 수 있다.",
+   "option": {
+    "alias": "disc-sub-13_2-4"
+   }
+  },
+  {
+   "id": "disc-sub-13_2-t17",
+   "type": "normal",
+   "content": "[본조신설 2015. 8. 31.]"
+  }
+ ]
+}
