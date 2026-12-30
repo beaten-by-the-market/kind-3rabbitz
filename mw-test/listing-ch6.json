@@ -1,0 +1,25 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch6",
+   "type": "normal",
+   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정(2026년 9월 23일 시행, 규정 제2510호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제3편 “그 밖의 증권의 상장 및 상장관리”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch6"
+   }
+  },
+  {
+   "id": "listing-59",
+   "type": "heading2",
+   "content": "제59조(그 밖의 증권의 적용기준)",
+   "option": {
+    "alias": "listing-59"
+   }
+  },
+  {
+   "id": "listing-59-t0",
+   "type": "normal",
+   "content": "외국주식등, 기업인수목적회사주식, 종류주식(외국종류주식을 포함한다), 신주인수권증권 및 신주인수권증서에 관하여 이 편에서 특별히 정하는 바가 없는 경우 거래소가 필요하다고 인정하는 때에는 보통주식에 관한 규정을 준용할 수 있다."
+  }
+ ]
+}

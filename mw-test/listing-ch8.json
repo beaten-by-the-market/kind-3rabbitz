@@ -1,0 +1,843 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch8",
+   "type": "normal",
+   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정(2026년 9월 23일 시행, 규정 제2510호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제3편 “그 밖의 증권의 상장 및 상장관리”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch8"
+   }
+  },
+  {
+   "id": "listing-ch8-jeol-1",
+   "type": "heading1",
+   "content": "제1절 상장과 상장관리"
+  },
+  {
+   "id": "listing-69",
+   "type": "heading2",
+   "content": "제69조(기업인수목적회사주식의 상장예비심사신청 등)",
+   "option": {
+    "alias": "listing-69"
+   }
+  },
+  {
+   "id": "listing-69-1",
+   "type": "normal",
+   "content": "① 기업인수목적회사주식의 신규상장과 관련한 상장예비심사신청과 신규상장 신청에 관하여는 보통주식의 상장예비심사신청에 관한 제25조 및 신규상장 신청에 관한 제27조를 준용한다.",
+   "option": {
+    "alias": "listing-69-1"
+   }
+  },
+  {
+   "id": "listing-69-2",
+   "type": "normal",
+   "content": "② 상장예비심사 신청일 현재 기업인수목적회사의 주주등은 신규상장일부터 합병상장일 후 6개월까지 기업인수목적회사의 주식등을 의무보유하여야 한다. 이 경우 주식등에는 제2조제1항제1호바목2)에 따른 합병상장과 관련하여 교부받는 합병의 상대방이 되는 법인의 주식등을 포함한다.",
+   "option": {
+    "alias": "listing-69-2"
+   }
+  },
+  {
+   "id": "listing-69-3",
+   "type": "normal",
+   "content": "③ 제2항에도 불구하고 거래소가 경영투명성, 경영안정성 및 투자자 보호 등을 위하여 필요하다고 인정하는 경우에는 해당 의무보유 대상자와 협의하여 제2항의 의무보유 기간 외에 2년 이내의 기간을 연장할 수 있다.",
+   "option": {
+    "alias": "listing-69-3"
+   }
+  },
+  {
+   "id": "listing-70",
+   "type": "heading2",
+   "content": "제70조(기업인수목적회사주식의 신규상장 심사요건)",
+   "option": {
+    "alias": "listing-70"
+   }
+  },
+  {
+   "id": "listing-70-1",
+   "type": "normal",
+   "content": "① 기업인수목적회사주식의 신규상장신청인은 다음 각 호의 형식적 심사요건을 모두 충족하여야 한다.",
+   "option": {
+    "alias": "listing-70-1"
+   }
+  },
+  {
+   "id": "listing-70-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 기업규모: 신규상장신청일 현재 다음 각 목의 어느 하나를 충족할 것</span>",
+   "option": {
+    "alias": "listing-70-1-1"
+   }
+  },
+  {
+   "id": "listing-70-1-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 자기자본이 30억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-70-1-1-ga"
+   }
+  },
+  {
+   "id": "listing-70-1-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 기준시가총액이 200억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-70-1-1-na"
+   }
+  },
+  {
+   "id": "listing-70-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 주식의 분산: 신규상장신청일 현재 제28조제1항제1호가목, 나목, 또는 라목에 따른 주식의 분산 요건을 충족할 것. 이 경우 같은 호의 \"500명\"은 각각 \"200명\"으로 하여 적용한다.</span>",
+   "option": {
+    "alias": "listing-70-1-2"
+   }
+  },
+  {
+   "id": "listing-70-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 감사의견: 설립등기일 현재 재무제표에 대한 감사인의 감사의견이 적정일 것. 다만, 최근 분기나 반기 또는 사업연도의 재무제표에 대한 감사보고서를 제출한 경우에는 해당 감사의견이 적정이어야 한다.</span>",
+   "option": {
+    "alias": "listing-70-1-3"
+   }
+  },
+  {
+   "id": "listing-70-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 주식의 양도제한: 제28조제1항제4호의 주식의 양도제한 요건을 충족할 것</span>",
+   "option": {
+    "alias": "listing-70-1-4"
+   }
+  },
+  {
+   "id": "listing-70-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 액면가액: 제28조제1항제5호의 액면가액 요건을 충족할 것</span>",
+   "option": {
+    "alias": "listing-70-1-5"
+   }
+  },
+  {
+   "id": "listing-70-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 상근감사 및 독립이사 선임: 제28조제1항제6호의 상근감사 선임 요건 및 제28조제1항제7호의 독립이사 선임 요건을 충족할 것 <small>&lt;개정 2026. 9. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-70-1-6"
+   }
+  },
+  {
+   "id": "listing-70-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 임원의 자격: 임원이 「<a class=\"link\" href=\"https://www.law.go.kr/법령/금융회사의지배구조에관한법률\">금융회사의 지배구조에 관한 법률</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/금융회사의지배구조에관한법률/제5조\">제5조</a>의 요건을 충족할 것</span>",
+   "option": {
+    "alias": "listing-70-1-7"
+   }
+  },
+  {
+   "id": "listing-70-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 금융투자업자 소유주식등의 발행금액: <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제6조\">제6조</a>제4항제14호다목에 따라 금융투자업자가 신규상장신청일 현재 소유하는 주식등의 발행금액이 기업인수목적회사가 발행한 주식등의 발행총액의 100분의 5 이상일 것</span>",
+   "option": {
+    "alias": "listing-70-1-8"
+   }
+  },
+  {
+   "id": "listing-70-1-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 정관: 다음 각 목의 사항을 세칙으로 정하는 바에 따라 정관으로 정할 것</span>",
+   "option": {
+    "alias": "listing-70-1-9"
+   }
+  },
+  {
+   "id": "listing-70-1-9-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 다른 법인(기업인수목적회사는 제외한다)과 합병하는 것을 유일한 사업목적으로 할 것</span>",
+   "option": {
+    "alias": "listing-70-1-9-ga"
+   }
+  },
+  {
+   "id": "listing-70-1-9-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 주식(최초 모집 전에 발행된 주식은 제외한다)의 발행을 통하여 모은 금전의 100분의 90 이상을 주금납입일의 다음 날(영업일을 기준으로 한다)까지 예치기관등(「금융투자업규정」 제1-4조의2제2항에 따라 금융위원회가 정하여 고시하는 기관을 말한다. 이하 같다)에 예치 또는 신탁할 것</span>",
+   "option": {
+    "alias": "listing-70-1-9-na"
+   }
+  },
+  {
+   "id": "listing-70-1-9-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 주식의 최초 모집 전에 제2조제1항제10호(마목 및 마목의 증권으로 교환하거나 상환할 수 있는 사채권은 제외한다)에 따른 증권을 취득한 자는 예치기관등에 예치 또는 신탁된 자금의 지급대상에서 제외할 것. 다만, 주식의 최초 모집 전의 취득분에 한정한다.</span>",
+   "option": {
+    "alias": "listing-70-1-9-da"
+   }
+  },
+  {
+   "id": "listing-70-1-9-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 다음의 어느 하나에 해당하는 경우 기업인수목적회사가 해산되고 예치기관등에 예치 또는 신탁된 자금을 주주(다목에 따라 지급대상에서 제외되는 주주는 제외한다)에게 주식의 보유비율에 따라 지급할 것</span>",
+   "option": {
+    "alias": "listing-70-1-9-ra"
+   }
+  },
+  {
+   "id": "listing-70-1-9-ra-l1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">1) <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제6조\">제6조</a>제4항제14호마목에 따른 기한 내에 증권시장에 상장되지 않은 경우</span>"
+  },
+  {
+   "id": "listing-70-1-9-ra-l2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">2) <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제6조\">제6조</a>제4항제14호바목에 따른 기한 내에 합병등기를 완료하지 못한 경우</span>"
+  },
+  {
+   "id": "listing-70-1-9-ra-l3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">3) 해당 기업인수목적회사주식이 상장폐지되는 경우. 다만, 제2조제1항제1호바목2)의 합병상장으로 기업인수목적회사주식이 상장폐지되는 경우는 제외한다.</span>"
+  },
+  {
+   "id": "listing-70-1-9-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 채무증권의 발행(주식의 최초 모집 이후에 발행하는 경우로 한정한다), 차입, 채무보증 및 담보제공을 금지할 것</span>",
+   "option": {
+    "alias": "listing-70-1-9-ma"
+   }
+  },
+  {
+   "id": "listing-70-1-9-ba",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">바. 그 밖에 공익 실현과 투자자 보호를 위하여 거래소가 따로 정하는 사항</span>",
+   "option": {
+    "alias": "listing-70-1-9-ba"
+   }
+  },
+  {
+   "id": "listing-70-1-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">10. 상장예비심사 신청일 현재 기업인수목적회사의 주주등 간에 의결권 행사 제한, 주식매수청구권 행사 제한, 손해배상책임 등 세칙으로 정하는 사항에 대하여 약정을 체결할 것</span>",
+   "option": {
+    "alias": "listing-70-1-10"
+   }
+  },
+  {
+   "id": "listing-70-2",
+   "type": "normal",
+   "content": "② 기업인수목적회사주식의 질적심사에 관하여는 보통주식의 신규상장 질적 심사요건에 관한 제29조를 준용한다. 다만, 제29조제1항제1호의 요건은 준용하지 않는다.",
+   "option": {
+    "alias": "listing-70-2"
+   }
+  },
+  {
+   "id": "listing-71",
+   "type": "heading2",
+   "content": "제71조(기업인수목적회사주식의 변경상장 및 추가상장 등)",
+   "option": {
+    "alias": "listing-71"
+   }
+  },
+  {
+   "id": "listing-71-1",
+   "type": "normal",
+   "content": "① 기업인수목적회사주식의 변경상장 및 추가상장에는 보통주식의 변경상장 및 추가상장에 관한 제44조, 일괄상장에 관한 제45조, 상장의 유예에 관한 제46조의 규정을 준용한다.",
+   "option": {
+    "alias": "listing-71-1"
+   }
+  },
+  {
+   "id": "listing-71-2",
+   "type": "normal",
+   "content": "② 기업인수목적회사주식의 의무보유에 관하여는 보통주식의 제3자 배정 방식의 유상증자 시 의무보유에 관한 제50조 및 최대주주 변경 시 의무보유에 관한 제51조를 준용한다. 이 경우 제50조제1항제1호에 따른 의무보유 기간은 발행일부터 합병상장일 이후 6개월까지로 한다.",
+   "option": {
+    "alias": "listing-71-2"
+   }
+  },
+  {
+   "id": "listing-72",
+   "type": "heading2",
+   "content": "제72조(기업인수목적회사주식의 관리종목 지정)",
+   "option": {
+    "alias": "listing-72"
+   }
+  },
+  {
+   "id": "listing-72-1",
+   "type": "normal",
+   "content": "① 기업인수목적회사주식의 관리종목 지정에 관하여는 보통주식의 관리종목 지정에 관한 제53조를 준용한다. 다만, 제53조제1항제1호의 매출액 미달 사유, 제53조제1항제2호의 법인세비용차감전계속사업손실 발생 사유, 제53조제1항제3호의 자본잠식 사유, 제53조제1항제5호의 시가총액 미달 사유, 제53조제1항제5호의2의 주가 미달 사유, 제53조제1항제8호의 거래량 미달 사유, 제53조제1항제9호의 주식분산 미달 사유는 준용하지 않는다. <small>&lt;개정 2022. 12. 7.,2026. 5. 13.&gt;</small>",
+   "option": {
+    "alias": "listing-72-1"
+   }
+  },
+  {
+   "id": "listing-72-2",
+   "type": "normal",
+   "content": "② 거래소는 제1항 외에 기업인수목적회사가 다음 각 호의 어느 하나에 해당하는 경우에는 해당 기업인수목적회사주식을 관리종목으로 지정한다.",
+   "option": {
+    "alias": "listing-72-2"
+   }
+  },
+  {
+   "id": "listing-72-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 임원이 제70조제1항제7호의 자격요건에 미달한 사실이 확인된 경우. 다만, 해당 요건을 충족하는 이사의 수가 3명 이상이고, 감사의 수가 1명 이상인 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-72-2-1"
+   }
+  },
+  {
+   "id": "listing-72-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 최근 사업연도 말 현재 주식의 분산이 다음 각 목의 어느 하나에 해당하는 경우. 이 경우 소액주주가 소유한 주식 수와 소액주주의 수는 최근 사업연도 말을 기준으로 하되, 최근 사업연도 말 이후 주주명부를 폐쇄한 경우에는 그 폐쇄시점 현재를 기준으로 거래소에 제출한 주주명부 및 「주식·사채 등의 전자등록에 관한 법률」에 따른 소유자명세를 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-72-2-2"
+   }
+  },
+  {
+   "id": "listing-72-2-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 소액주주의 수가 40명 미만인 경우</span>",
+   "option": {
+    "alias": "listing-72-2-2-ga"
+   }
+  },
+  {
+   "id": "listing-72-2-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 소액주주가 소유하는 주식의 수가 유동주식수의 100분의 10에 미달하는 경우. 다만, 소액주주가 60명 이상이고, 소액주주가 소유하는 주식의 수가 유동주식수의 100분의 5 이상인 경우에는 이 목을 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-72-2-2-na"
+   }
+  },
+  {
+   "id": "listing-72-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-72-2-3"
+   }
+  },
+  {
+   "id": "listing-72-2-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 주식(최초 모집 전에 발행된 주식은 제외한다)의 발행을 통하여 모은 금전에 대하여 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제6조\">제6조</a>제4항제14호가목에 따른 예치·신탁 의무를 위반한 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-72-2-3-ga"
+   }
+  },
+  {
+   "id": "listing-72-2-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제6조\">제6조</a>제4항제14호나목을 위반하여 예치기관등에 예치 또는 신탁된 자금이 인출되거나 담보로 제공된 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-72-2-3-na"
+   }
+  },
+  {
+   "id": "listing-72-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 기업인수목적회사의 정관으로 정하는 채무증권의 발행, 차입, 채무보증, 담보제공의 금지 등 재무활동 제한을 위반한 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-72-2-4"
+   }
+  },
+  {
+   "id": "listing-72-2-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 기업인수목적회사의 정관으로 정하는 존립기한의 6개월 전까지 합병상장예비심사신청서를 제출하지 않은 경우(제74조에 따른 상장예비심사신청 대상이 아닌 코스닥시장 상장법인과의 합병인 경우에는 공시규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#6\">제6조</a>제1항제3호가목(8)에 따른 합병의 결의 또는 결정에 대한 신고가 없는 경우를 말한다). 이 경우 존립기한이 6개월 미만인 기업인수목적회사가 합병상장예비심사신청을 철회하거나 상장예비심사 결과가 미승인인 경우 또는 합병 결의·결정이 취소된 경우(제74조에 따른 상장예비심사신청 대상이 아닌 코스닥시장 상장법인과의 합병인 경우를 포함한다)에도 상장예비심사신청서를 제출하지 않은 경우로 본다.</span>",
+   "option": {
+    "alias": "listing-72-2-5"
+   }
+  },
+  {
+   "id": "listing-72-2-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제6조\">제6조</a>제4항제14호다목에 따른 금융투자업자가 소유하는 주식등의 발행금액이 해당 기업인수목적회사가 발행한 주식등의 발행총액의 100분의 5에 미달하는 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-72-2-6"
+   }
+  },
+  {
+   "id": "listing-72-3",
+   "type": "normal",
+   "content": "③ 제1항 및 제2항에도 불구하고 기업인수목적회사가 다른 법인과 합병한 경우 거래소는 제1항과 제2항에 따른 관리종목 지정 사유가 해소된 것으로 본다. 다만, 합병 상대방이 되는 법인에 형식적 상장폐지 사유 또는 상장적격성 실질심사에 따른 상장폐지 사유가 발생한 경우는 제외한다.",
+   "option": {
+    "alias": "listing-72-3"
+   }
+  },
+  {
+   "id": "listing-72-4",
+   "type": "normal",
+   "content": "④ 관리종목 지정 사유의 적용 방법, 관리종목 지정 및 해제 시기, 그 밖에 필요한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-72-4"
+   }
+  },
+  {
+   "id": "listing-73",
+   "type": "heading2",
+   "content": "제73조(기업인수목적회사주식의 상장폐지)",
+   "option": {
+    "alias": "listing-73"
+   }
+  },
+  {
+   "id": "listing-73-1",
+   "type": "normal",
+   "content": "① 기업인수목적회사주식의 상장폐지에 관하여는 보통주식의 상장폐지에 관한 제54조부터 제58조까지의 규정을 준용한다. 다만, 제54조제1항제4호의 거래량 미달 사유, 제54조제1항제5호의 주식분산 미달 사유, 제54조제1항제6호의 자본전액잠식 사유, 제54조제1항제12호의 시가총액 미달 사유, 제54조제1항제13호의 주가 미달 사유, 제56조제1항제5호의 <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a> 위반 사유 중 세칙으로 정하는 사유, 제56조제1항제6호의 주된 영업정지 사유, 제56조제1항제9호의 경영권 변동 등 사유, 제56조제1항제15호의 매출액 미달 사유, 제56조제1항제16호의 법인세비용차감전계속사업손실 발생 사유, 제56조제1항제17호의 자본잠식 사유, 제56조제1항제17호의2의 반기 자본전액잠식 사유는 준용하지 않는다. <small>&lt;개정 2022. 12. 7.,2025. 7. 9.,2026. 5. 13.&gt;</small>",
+   "option": {
+    "alias": "listing-73-1"
+   }
+  },
+  {
+   "id": "listing-73-2",
+   "type": "normal",
+   "content": "② 거래소는 제1항 외에 기업인수목적회사가 다음 각 호의 어느 하나에 해당하는 경우에는 해당 기업인수목적회사주식의 상장을 폐지한다.",
+   "option": {
+    "alias": "listing-73-2"
+   }
+  },
+  {
+   "id": "listing-73-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 임원의 자격 미달로 제72조제2항제1호에 따라 관리종목으로 지정된 날부터 6개월 이내에 해당 사유를 해소하지 못한 경우</span>",
+   "option": {
+    "alias": "listing-73-2-1"
+   }
+  },
+  {
+   "id": "listing-73-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 주식분산 미달로 제72조제2항제2호에 따라 관리종목으로 지정된 날부터 1년 이내에 해당 규정에 따른 주식분산 미달을 해소하지 못한 경우</span>",
+   "option": {
+    "alias": "listing-73-2-2"
+   }
+  },
+  {
+   "id": "listing-73-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 자금 예치의무 위반 등으로 제72조제2항제3호에 따라 관리종목으로 지정된 날부터 10일 이내에 해당 사유를 해소하지 못한 경우</span>",
+   "option": {
+    "alias": "listing-73-2-3"
+   }
+  },
+  {
+   "id": "listing-73-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 재무활동 제한을 위반하여 제72조제2항제4호에 따라 관리종목으로 지정된 날부터 10일 이내에 해당 사유를 해소하지 못한 경우</span>",
+   "option": {
+    "alias": "listing-73-2-4"
+   }
+  },
+  {
+   "id": "listing-73-2-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 상장예비심사신청서 미제출 등으로 제72조제2항제5호에 따라 관리종목으로 지정된 날부터 1개월 이내에 해당 사유를 해소하지 못한 경우</span>",
+   "option": {
+    "alias": "listing-73-2-5"
+   }
+  },
+  {
+   "id": "listing-73-2-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 금융투자업자의 최소투자의무 위반으로 제72조제2항제6호에 따라 관리종목으로 지정된 날부터 3개월 이내에 해당 사유를 해소하지 못한 경우</span>",
+   "option": {
+    "alias": "listing-73-2-6"
+   }
+  },
+  {
+   "id": "listing-73-2-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 기업인수목적회사의 상장예비심사 신청일 현재 주주등이 제70조제1항제10호의 의결권 행사 제한 등에 관한 약정을 위반한 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-73-2-7"
+   }
+  },
+  {
+   "id": "listing-73-2-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 다른 회사의 주식의 소유, 영업·자산양수, 분할 또는 분할합병 등 합병 외의 사업활동을 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>위하는 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-73-2-8"
+   }
+  },
+  {
+   "id": "listing-73-2-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 합병결의와 관련하여 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-73-2-9"
+   }
+  },
+  {
+   "id": "listing-73-2-9-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 주주총회에서 다음의 어느 하나에 해당하는 법인과 합병을 결의한 경우</span>",
+   "option": {
+    "alias": "listing-73-2-9-ga"
+   }
+  },
+  {
+   "id": "listing-73-2-9-ga-l1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">1) 합병상장예비심사의 결과 부적격 통지를 받은 법인</span>"
+  },
+  {
+   "id": "listing-73-2-9-ga-l2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">2) <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제176조의5\">제176조의5</a>제1항 각 호에 따라 산정된 합병가액 및 최근 사업연도 말 현재 재무상태표상 자산총액이 제75조제1항제4호에서 정하는 요건에 미달하는 법인</span>"
+  },
+  {
+   "id": "listing-73-2-9-ga-l3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">3) 이 규정 또는 「유가증권시장 상장규정」에 따라 관리종목으로 지정된 코스닥시장 상장법인 또는 유가증권시장 주권상장법인</span>"
+  },
+  {
+   "id": "listing-73-2-9-ga-l4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">4) 기업인수목적회사(제69조제1항에 따른 상장예비심사 신청일 현재 기업인수목적회사의 주주등과 임원을 포함한다)와 세칙으로 정하는 특별한 이해관계가 있는 법인</span>"
+  },
+  {
+   "id": "listing-73-2-9-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 기업인수목적회사가 코스닥시장 상장법인이나 유가증권시장 주권상장법인과 합병을 결의한 후에 해당 코스닥시장 상장법인 또는 유가증권시장 주권상장법인이 이 규정이나 「유가증권시장 상장규정」에 따라 관리종목으로 지정된 경우</span>",
+   "option": {
+    "alias": "listing-73-2-9-na"
+   }
+  },
+  {
+   "id": "listing-73-2-9-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 주주총회에서 합병에 따라 회사를 설립하거나 주권비상장법인으로 되는 합병을 결의한 경우. 다만, 제2조제1항제1호바목2)에 따라 합병상장하기 위한 경우는 제외한다.</span>",
+   "option": {
+    "alias": "listing-73-2-9-da"
+   }
+  },
+  {
+   "id": "listing-73-2-9-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 기업인수목적회사가 제75조제1항제6호의 요건을 위반하는 합병을 결의한 경우</span>",
+   "option": {
+    "alias": "listing-73-2-9-ra"
+   }
+  },
+  {
+   "id": "listing-ch8-jeol-2",
+   "type": "heading1",
+   "content": "제2절 합병상장"
+  },
+  {
+   "id": "listing-74",
+   "type": "heading2",
+   "content": "제74조(합병상장예비심사신청)",
+   "option": {
+    "alias": "listing-74"
+   }
+  },
+  {
+   "id": "listing-74-t0",
+   "type": "normal",
+   "content": "기업인수목적회사가 코스닥시장 상장법인에 해당하지 않는 합병의 상대방이 되는 법인(이하 이 절에서 \"합병 대상 법인\"이라 한다)과 합병하기로 결의하거나 결정한 경우 합병상장신청인은 지체 없이 상장주선인을 통하여 세칙으로 정하는 상장예비심사신청서와 첨부서류를 거래소에 제출하여 상장예비심사를 받아야 한다."
+  },
+  {
+   "id": "listing-75",
+   "type": "heading2",
+   "content": "제75조(합병상장 심사요건)",
+   "option": {
+    "alias": "listing-75"
+   }
+  },
+  {
+   "id": "listing-75-1",
+   "type": "normal",
+   "content": "① 기업인수목적회사가 합병 대상 법인과 합병상장하는 경우 합병 대상 법인은 상장예비심사 신청일 현재 다음 각 호의 형식적 심사요건을 모두 충족하여야 한다. 이 경우 재무내용은 제24조제2항의 적용기준을 준용하여 최근 사업연도 말의 재무제표를 기준으로 적용한다.",
+   "option": {
+    "alias": "listing-75-1"
+   }
+  },
+  {
+   "id": "listing-75-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 경영성과 등: 다음 각 목의 어느 하나를 충족할 것</span>",
+   "option": {
+    "alias": "listing-75-1-1"
+   }
+  },
+  {
+   "id": "listing-75-1-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 최근 사업연도의 법인세비용차감전계속사업이익(금융상품 관련 일회성 평가손실로서 거래소가 세칙으로 필요하다고 인정하는 경우에는 조정하여 적용할 수 있다. 이하 이 호에서 같다)이 20억원 이상(벤처기업은 10억원 이상으로 한다)일 것 <small>&lt;신설 2025. 7. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-75-1-1-ga"
+   }
+  },
+  {
+   "id": "listing-75-1-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 최근 사업연도에 법인세비용차감전계속사업이익이 있고, 최근 사업연도의 매출액이 100억원 이상(벤처기업은 50억원 이상으로 한다)일 것</span>",
+   "option": {
+    "alias": "listing-75-1-1-na"
+   }
+  },
+  {
+   "id": "listing-75-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제28조제1항제3호의 감사의견 요건을 충족할 것</span>",
+   "option": {
+    "alias": "listing-75-1-2"
+   }
+  },
+  {
+   "id": "listing-75-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제28조제1항제4호의 주식의 양도제한 요건을 충족할 것</span>",
+   "option": {
+    "alias": "listing-75-1-3"
+   }
+  },
+  {
+   "id": "listing-75-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제176조의5\">제176조의5</a>제2항 또는 제3항에 따라 산정된 합병가액이나 최근 사업연도 말 현재의 재무상태표상 자산총액이 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제6조\">제6조</a>제4항제14호가목에 따라 예치기관등에 예치되거나 신탁된 금액의 100분의 80 이상일 것. 이 경우 합병 대상 법인이 여럿인 경우에는 각 법인의 합병가액이나 자산총액을 각각 합산한 금액을 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-75-1-4"
+   }
+  },
+  {
+   "id": "listing-75-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 벤처기업과의 합병을 목적으로 설립된 기업인수목적회사의 경우 합병 대상 법인이 벤처기업일 것</span>",
+   "option": {
+    "alias": "listing-75-1-5"
+   }
+  },
+  {
+   "id": "listing-75-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 합병대가의 전부 또는 일부를 금전으로 지급하는 경우가 아닐 것. 다만, 단주의 처리 등을 위하여 합병대가를 금전으로 지급하는 것이 불가피하다고 거래소가 인정하는 경우에는 그러하지 아니하다.</span>",
+   "option": {
+    "alias": "listing-75-1-6"
+   }
+  },
+  {
+   "id": "listing-75-2",
+   "type": "normal",
+   "content": "② 합병 대상 법인(외국기업 또는 국내소재외국지주회사는 제외한다)이 제30조제1항의 요건을 충족하는 경우에는 혁신기술기업으로 상장예비심사를 신청할 수 있다. 이 경우 제1항제1호의 경영성과 등 요건을 적용하지 않고 상장예비심사 신청일 현재 자기자본이 10억원 이상일 것으로 갈음한다. <small>&lt;개정 2023. 12. 27.&gt;</small>",
+   "option": {
+    "alias": "listing-75-2"
+   }
+  },
+  {
+   "id": "listing-75-3",
+   "type": "normal",
+   "content": "③ 합병 대상 법인은 제29조의 질적 심사요건을 충족하여야 한다. 다만, 합병 대상 법인이 유가증권시장 주권상장법인인 경우에는 제29조의 질적 심사요건을 적용하지 않을 수 있다.",
+   "option": {
+    "alias": "listing-75-3"
+   }
+  },
+  {
+   "id": "listing-75-4",
+   "type": "normal",
+   "content": "④ 제3항 본문에도 불구하고 다음 각 호의 어느 하나에 해당하는 경우에는 질적 심사요건 중 제29조제1항제1호의 요건을 적용하지 않을 수 있다. 다만, 합병 대상 법인의 현저한 영업 악화 등으로 거래소가 필요하다고 인정하는 경우는 제외한다.",
+   "option": {
+    "alias": "listing-75-4"
+   }
+  },
+  {
+   "id": "listing-75-4-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 합병 대상 법인이 다음 각 목의 요건을 모두 충족하는 코넥스시장 상장법인(이하 \"신속합병상장기업\"이라 한다)인 경우</span>",
+   "option": {
+    "alias": "listing-75-4-1"
+   }
+  },
+  {
+   "id": "listing-75-4-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 최근 2개 사업연도(코넥스시장 상장 이후의 사업연도로서 상장일이 속한 사업연도를 포함하되, 상장일부터 사업연도 말까지의 기간이 6개월 미만인 경우에는 그 다음 사업연도를 말한다)에 각각 당기순이익이 10억원 이상이고, 영업이익이 있을 것</span>",
+   "option": {
+    "alias": "listing-75-4-1-ga"
+   }
+  },
+  {
+   "id": "listing-75-4-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 코넥스시장에 상장한 후 1년 이상 경과하였을 것</span>",
+   "option": {
+    "alias": "listing-75-4-1-na"
+   }
+  },
+  {
+   "id": "listing-75-4-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 해당 법인의 지정자문인이 추천할 것. 다만, 그 지정자문인 선임기간이 6개월 이상 경과한 법인에 한정한다.</span>",
+   "option": {
+    "alias": "listing-75-4-1-da"
+   }
+  },
+  {
+   "id": "listing-75-4-1-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 그 밖에 기업경영의 건전성 등을 감안하여 세칙으로 정하는 요건을 모두 충족할 것</span>",
+   "option": {
+    "alias": "listing-75-4-1-ra"
+   }
+  },
+  {
+   "id": "listing-75-4-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 합병 대상 법인이 인수합병중개망에 등록되어 있으며, 다음 각 목의 요건을 모두 충족하는 합병인 경우</span>",
+   "option": {
+    "alias": "listing-75-4-2"
+   }
+  },
+  {
+   "id": "listing-75-4-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 합병 대상 법인이 상장예비심사신청서 제출일 전 1년 이내에 인수합병중개망에 등록되었을 것</span>",
+   "option": {
+    "alias": "listing-75-4-2-ga"
+   }
+  },
+  {
+   "id": "listing-75-4-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 합병 대상 법인이 인수합병중개망에 등록된 기간(상장예비심사신청서 제출일을 기준으로 한다)이 1개월 이상이 경과하였을 것</span>",
+   "option": {
+    "alias": "listing-75-4-2-na"
+   }
+  },
+  {
+   "id": "listing-75-4-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 최근 사업연도의 매출액과 이익 등 세칙으로 정하는 요건을 모두 충족할 것</span>",
+   "option": {
+    "alias": "listing-75-4-2-da"
+   }
+  },
+  {
+   "id": "listing-75-5",
+   "type": "normal",
+   "content": "⑤ 기업인수목적회사가 코스닥시장 상장법인 또는 유가증권시장 주권상장법인과 합병하는 경우에는 주요사항보고서 제출일(합병의 상대방이 되는 법인이 유가증권시장 주권상장법인인 경우에는 상장예비심사 신청일로 한다) 현재 해당 코스닥시장 상장법인 또는 유가증권시장 주권상장법인이 이 규정 또는「유가증권시장 상장규정」 제47조제1항에 따른 관리종목에 해당하지 아니하여야 한다.",
+   "option": {
+    "alias": "listing-75-5"
+   }
+  },
+  {
+   "id": "listing-75-6",
+   "type": "normal",
+   "content": "⑥ 합병상장과 관련하여 모집 또는 매출에 따른 증권신고서를 제출하지 않는 경우에는 합병상장 신청 시까지 세칙으로 정하는 상장명세서를 전자전달매체에 공표하여야 한다.",
+   "option": {
+    "alias": "listing-75-6"
+   }
+  },
+  {
+   "id": "listing-76",
+   "type": "heading2",
+   "content": "제76조(합병상장 신청)",
+   "option": {
+    "alias": "listing-76"
+   }
+  },
+  {
+   "id": "listing-76-1",
+   "type": "normal",
+   "content": "① 합병상장예비심사의 승인을 통지받은 합병상장신청인은 다음 각 호의 구분에 따라 합병상장을 하여야 한다.",
+   "option": {
+    "alias": "listing-76-1"
+   }
+  },
+  {
+   "id": "listing-76-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제2조제1항제1호바목1)에 따른 합병상장: 기업인수목적회사가 합병으로 새로이 발행한 주식을 제44조에 따라 추가상장할 것</span>",
+   "option": {
+    "alias": "listing-76-1-1"
+   }
+  },
+  {
+   "id": "listing-76-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제2조제1항제1호바목2)에 따른 합병상장: 세칙으로 정하는 바에 따라 합병상장신청서와 첨부서류를 거래소에 제출할 것. 이 경우 액면가액 등 세칙으로 정하는 요건을 충족하여야 한다.</span>",
+   "option": {
+    "alias": "listing-76-1-2"
+   }
+  },
+  {
+   "id": "listing-76-2",
+   "type": "normal",
+   "content": "② 제1항에 따른 합병상장에는 보통주식의 상장의 유예에 관한 제46조를 준용한다. 이 경우 상장 유예의 사유와 그 밖에 상장의 유예를 준용하기 위하여 필요한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-76-2"
+   }
+  },
+  {
+   "id": "listing-76-3",
+   "type": "normal",
+   "content": "③ 거래소는 합병상장 신청의 방법과 절차, 그 밖에 필요한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-76-3"
+   }
+  },
+  {
+   "id": "listing-77",
+   "type": "heading2",
+   "content": "제77조(합병상장 의무보유)",
+   "option": {
+    "alias": "listing-77"
+   }
+  },
+  {
+   "id": "listing-77-t0",
+   "type": "normal",
+   "content": "기업인수목적회사의 합병상장의 경우 다음 각 호에서 정하는 바에 따라 합병 대상 법인의 주식등을 의무보유하여야 한다. 다만, 의무보유 대상자가 상장주선인과의 협의에 따라 요청하는 경우 또는 경영투명성, 경영안정성 및 투자자 보호 등을 위하여 거래소가 필요하다고 인정하는 경우에는 의무보유 대상자와 협의하여 각 호에서 정하는 기간 외에 2년 이내의 범위에서 의무보유 기간을 연장할 수 있다. <small>&lt;개정 2022. 3. 16.&gt;</small>"
+  },
+  {
+   "id": "listing-77-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 합병 대상 법인의 최대주주등(합병 대상 법인의 임원에는 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제401조의2\">제401조의2</a>제1항 각 호의 자를 포함한다. 이하 이 조에서 같다): 합병상장일부터 6개월(합병 대상 법인이 기술성장기업이나 신속합병상장기업인 경우에는 1년으로 한다)</span>",
+   "option": {
+    "alias": "listing-77-0-1"
+   }
+  },
+  {
+   "id": "listing-77-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 합병의 주요사항보고서 제출일 이전 6개월 전의 날부터 합병상장일까지 합병 대상 법인의 최대주주등이 소유하는 주식등을 취득한 자: 합병상장일부터 6개월(합병 대상 법인이 기술성장기업이나 신속합병상장기업인 경우에는 1년으로 한다). 다만, 세칙으로 정하는 경우는 제외한다.</span>",
+   "option": {
+    "alias": "listing-77-0-2"
+   }
+  },
+  {
+   "id": "listing-77-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 합병의 주요사항보고서 제출일 이전 6개월 전의 날부터 합병상장일까지 합병 대상 법인이 제3자 배정 방식으로 발행한 주식등을 취득한 자: 합병상장일부터 6개월(합병 대상 법인이 기술성장기업이나 신속합병상장기업인 경우에는 1년으로 한다). 다만, 세칙으로 정하는 경우는 제외한다.</span>",
+   "option": {
+    "alias": "listing-77-0-3"
+   }
+  },
+  {
+   "id": "listing-77-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 벤처금융 또는 전문투자자가 모집이나 매출이 아닌 방법으로 취득한 투자기간(합병의 주요사항보고서 제출일을 기준으로 한다)이 2년 미만인 주식등(벤처금융 또는 전문투자자가 취득한 주식등 중에서 합병기일 현재 합병 대상 법인의 자본금을 기준으로 각각 100분의 10에 상당하는 한도까지의 주식등으로 한정한다): 합병상장일부터 1개월. 다만, 세칙으로 정하는 경우는 제외한다.</span>",
+   "option": {
+    "alias": "listing-77-0-4"
+   }
+  },
+  {
+   "id": "listing-77-0-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 합병 대상 법인의 최대주주등이 합병상장일 이후 주식매수선택권의 행사로 취득하는 주식: 합병상장일부터 6개월(합병 대상 법인이 기술성장기업이나 신속합병상장기업인 경우에는 1년으로 한다)</span>",
+   "option": {
+    "alias": "listing-77-0-5"
+   }
+  },
+  {
+   "id": "listing-77-0-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 복수의결권주식(벤처기업법 제16조의12에 따라 전환된 보통주식을 포함한다)을 취득한 자: 합병상장일부터 벤처기업법 제16조의12제1항제4호에서 정하는 날의 전일과 제1호 등에 따른 의무보유기간 종료일 중 나중에 도래하는 날까지의 기간 <small>&lt;신설 2026. 7. 1.&gt;</small></span>",
+   "option": {
+    "alias": "listing-77-0-6"
+   }
+  }
+ ]
+}

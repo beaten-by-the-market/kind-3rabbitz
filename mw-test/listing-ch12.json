@@ -1,0 +1,101 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch12",
+   "type": "normal",
+   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정(2026년 9월 23일 시행, 규정 제2510호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-listing-ch12"
+   }
+  },
+  {
+   "id": "listing-86",
+   "type": "heading2",
+   "content": "제86조(상장신청 서류의 불반환)",
+   "option": {
+    "alias": "listing-86"
+   }
+  },
+  {
+   "id": "listing-86-t0",
+   "type": "normal",
+   "content": "이 규정에 따라 제출된 서류는 상장이 승인되지 않거나 상장신청 또는 상장예비심사신청을 철회한 경우에도 반환되지 않는다."
+  },
+  {
+   "id": "listing-87",
+   "type": "heading2",
+   "content": "제87조(외국기업의 서류 작성방법)",
+   "option": {
+    "alias": "listing-87"
+   }
+  },
+  {
+   "id": "listing-87-t0",
+   "type": "normal",
+   "content": "외국기업이 거래소에 제출하거나 신고하는 서류에 사용하는 언어와 통화는 세칙으로 정한다."
+  },
+  {
+   "id": "listing-88",
+   "type": "heading2",
+   "content": "제88조(상장수수료와 연부과금)",
+   "option": {
+    "alias": "listing-88"
+   }
+  },
+  {
+   "id": "listing-88-1",
+   "type": "normal",
+   "content": "① 상장신청인은 상장수수료를 납부하여야 하고, 코스닥시장 상장법인은 증권이 상장되어 있는 동안 연부과금을 납부하여야 한다. 다만, 거래소가 필요하다고 인정하는 경우에는 상장수수료 또는 연부과금의 납부를 면제할 수 있다.",
+   "option": {
+    "alias": "listing-88-1"
+   }
+  },
+  {
+   "id": "listing-88-2",
+   "type": "normal",
+   "content": "② 제1항의 상장수수료 및 연부과금의 수수료율, 산출·납부 방법, 면제 범위, 그 밖에 필요한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-88-2"
+   }
+  },
+  {
+   "id": "listing-89",
+   "type": "heading2",
+   "content": "제89조(업종분류)",
+   "option": {
+    "alias": "listing-89"
+   }
+  },
+  {
+   "id": "listing-89-t0",
+   "type": "normal",
+   "content": "거래소는 상장관리 등을 위하여 세칙으로 정하는 바에 따라 코스닥시장 상장법인의 업종을 분류할 수 있다."
+  },
+  {
+   "id": "listing-90",
+   "type": "heading2",
+   "content": "제90조(의견수렴)",
+   "option": {
+    "alias": "listing-90"
+   }
+  },
+  {
+   "id": "listing-90-t0",
+   "type": "normal",
+   "content": "이 규정(세칙을 포함한다)을 개정하려는 경우에는 세칙으로 정하는 바에 따라 이해관계자들의 의견수렴을 거쳐야 한다."
+  },
+  {
+   "id": "listing-91",
+   "type": "heading2",
+   "content": "제91조(시행세칙)",
+   "option": {
+    "alias": "listing-91"
+   }
+  },
+  {
+   "id": "listing-91-t0",
+   "type": "normal",
+   "content": "이 규정의 시행에 필요한 사항은 세칙으로 정한다."
+  }
+ ]
+}

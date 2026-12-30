@@ -177,7 +177,7 @@
   {
    "id": "disc-sub-4_2-5-1",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">1. 「코스닥시장 상장규정」 제18조 또는 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#37\">제37조</a>와 관련된 공시사항</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-18\">제18조</a> 또는 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#37\">제37조</a>와 관련된 공시사항</span>",
    "option": {
     "alias": "disc-sub-4_2-5-1"
    }
@@ -185,7 +185,7 @@
   {
    "id": "disc-sub-4_2-5-2",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">2. 「코스닥시장 상장규정」 제52조와 관련된 공시사항</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-52\">제52조</a>와 관련된 공시사항</span>",
    "option": {
     "alias": "disc-sub-4_2-5-2"
    }

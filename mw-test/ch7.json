@@ -162,7 +162,7 @@
   {
    "id": "50_7-0-2-ba-2",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「코스닥시장 상장규정」 제54조제9호에 따른 이전상장을 위한 상장폐지를 신청한 때</span>",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-54\">제54조</a>제9호에 따른 이전상장을 위한 상장폐지를 신청한 때</span>",
    "option": {
     "alias": "50_7-0-2-ba-2"
    }
@@ -186,7 +186,7 @@
   {
    "id": "50_7-0-2-ja",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:3em\">자. 「코스닥시장 상장규정」 제5조에 따른 상장예비심사신청을 한 때</span>",
+   "content": "<span style=\"display:block;margin-left:3em\">자. 「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-5\">제5조</a>에 따른 상장예비심사신청을 한 때</span>",
    "option": {
     "alias": "50_7-0-2-ja"
    }
@@ -552,7 +552,7 @@
   {
    "id": "50_10-0-2-ba-2",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「코스닥시장 상장규정」 제54조제9호에 따른 이전상장을 위한 상장폐지를 신청한 때</span>",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-54\">제54조</a>제9호에 따른 이전상장을 위한 상장폐지를 신청한 때</span>",
    "option": {
     "alias": "50_10-0-2-ba-2"
    }
@@ -576,7 +576,7 @@
   {
    "id": "50_10-0-2-ja",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:3em\">자. 「코스닥시장 상장규정」 제5조에 따른 상장예비심사신청을 한 때</span>",
+   "content": "<span style=\"display:block;margin-left:3em\">자. 「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-5\">제5조</a>에 따른 상장예비심사신청을 한 때</span>",
    "option": {
     "alias": "50_10-0-2-ja"
    }

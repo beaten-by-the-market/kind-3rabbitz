@@ -1,0 +1,867 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-addenda",
+   "type": "normal",
+   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정(2026년 9월 23일 시행, 규정 제2510호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-listing-addenda"
+   }
+  },
+  {
+   "id": "listing-b1977",
+   "type": "heading1",
+   "content": "부칙 &lt;제1977호, 2021. 8. 25.&gt;",
+   "option": {
+    "alias": "listing-b1977"
+   }
+  },
+  {
+   "id": "listing-b1977-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 세칙으로 정하는 날부터 시행한다.",
+   "option": {
+    "alias": "listing-b1977-1"
+   }
+  },
+  {
+   "id": "listing-b1977-2",
+   "type": "normal",
+   "content": "제2조(일반적 경과조치)이 규정 시행 당시 종전의 「코스닥시장 상장규정」에 따른 신청·청구·결정·절차, 그 밖의 행위는 이 규정에 따라 이루어진 것으로 본다.",
+   "option": {
+    "alias": "listing-b1977-2"
+   }
+  },
+  {
+   "id": "listing-b1977-3",
+   "type": "normal",
+   "content": "제3조(기업인수목적회사의 합병상장에 관한 경과조치)제69조제2항의 개정규정은 이 규정 시행일 현재 상장되어 있는 기업인수목적회사의 경우에도 적용한다.",
+   "option": {
+    "alias": "listing-b1977-3"
+   }
+  },
+  {
+   "id": "listing-b1977-4",
+   "type": "normal",
+   "content": "제4조(기술성장기업에 관한 경과조치)2013년 4월 1일 전에 종전의 규정(규정 제895호 「코스닥시장 상장규정 일부개정규정」으로 개정되기 전의 것을 말한다)에 따른 신성장동력기업은 규정 제895호 「코스닥시장 상장규정 일부개정규정」 시행일인 2013년 4월 1일부터 기술성장기업으로 본다.",
+   "option": {
+    "alias": "listing-b1977-4"
+   }
+  },
+  {
+   "id": "listing-b1977-5",
+   "type": "normal",
+   "content": "제5조(심사요건 변경에 따른 관리종목 지정 등에 관한 경과조치)2018년 4월 9일 전에 종전의 규정(규정 제1549호 「코스닥시장 상장규정 일부개정규정」으로 개정되기 전의 것을 말한다) 제6조제1항제6호나목·다목, 제7조제1항제2호나목·다목 또는 제7조의2제3항제1호다목(4)·(5)의 요건을 갖추어 상장한 법인은 제13조제7항, 제47조제2항제2호, 제53조제1항제1호가목, 제53조제1항제2호가목 및 제56조제1항제3호차목의 개정규정을 적용함에 있어 제2조제1항제41호의 개정규정을 충족하여 상장한 기업으로 본다.",
+   "option": {
+    "alias": "listing-b1977-5"
+   }
+  },
+  {
+   "id": "listing-b1977-6",
+   "type": "normal",
+   "content": "제6조(연구개발기업 관리종목 지정 및 상장적격성 실질심사에 관한 경과조치)규정 제1613호 「코스닥시장 상장규정 일부개정규정」 제28조의3의 개정규정에 따라 2019년 12월 31일까지 같은 규정 부칙 제2조에 따른 상장관리 특례적용 신청서를 제출한 기업에 대하여 제53조제1항제3호의 개정규정에 따른 관리종목 지정 요건을 적용하는 경우에는 2022년 12월 31일 이후 개시되는 사업연도부터 발생하는 영업손실을 기준으로 해당 규정을 적용한다.",
+   "option": {
+    "alias": "listing-b1977-6"
+   }
+  },
+  {
+   "id": "listing-b1977-7",
+   "type": "normal",
+   "content": "제7조(외국기업의 감사인 선임 등에 관한 경과조치)① 2019년 7월 1일 당시 규정 제1689호 「코스닥시장 상장규정 일부개정규정」 제3조의2제2항의 개정규정에 따른 신규상장사업연도등이 경과하지 않은 코스닥시장 상장외국기업에 대해서는 상장예비심사청구일이 속하는 사업연도부터 같은 규정 제3조의2제2항·제3항의 개정규정이 적용된 것으로 본다.",
+   "option": {
+    "alias": "listing-b1977-7"
+   }
+  },
+  {
+   "id": "listing-b1977-7-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 2019년 7월 1일 전에 종전의 규정(규정 제1689호 코스닥시장 상장규정 일부개정규정으로 개정되기 전의 것을 말한다. 이하 이 조에서 같다) 제3조의2제3항에 따라 종전의 규정 제3조의2제1항 각 호의 어느 하나에 해당하는 자격을 갖춘 감사인 선임 계약을 체결한 경우에는 해당 계약 사업연도 종료 이후 시작되는 사업연도부터 규정 제1689호 「코스닥시장 상장규정 일부개정규정」 제3조의2제2항·제3항의 개정규정을 적용한다.",
+   "option": {
+    "alias": "listing-b1977-7-2"
+   }
+  },
+  {
+   "id": "listing-b1977-8",
+   "type": "normal",
+   "content": "제8조(종류주식의 관리종목 지정 및 상장폐지에 관한 경과조치)① 2020년 10월 1일 당시 상장된 종류주식의 경우에는 제81조제1항제3호·제4호 및 제82조제1항제4호의 개정규정에도 불구하고 2022년 9월 30일까지는 제81조제1항제3호의 개정규정에 따른 상장주식 수와 같은 항 제4호 및 제82조제1항제4호의 개정규정에 따른 시가총액은 다음 표에 따른 상장주식수와 시가총액으로 적용한다.",
+   "option": {
+    "alias": "listing-b1977-8"
+   }
+  },
+  {
+   "id": "listing-b1977-8-l1",
+   "type": "normal",
+   "content": "[그림]"
+  },
+  {
+   "id": "listing-b1977-8-2",
+   "type": "normal",
+   "content": "② 규정 제1857호 「코스닥시장 상장규정 일부개정규정」 적용 당시 종전의 규정(규정 제1857호 「코스닥시장 상장규정 일부개정규정」으로 개정되기 전의 것을 말한다. 이하 이 조에서 같다) 제40조의2제1항제3호·제4호에 따라 관리종목으로 지정된 경우에는 규정 제1857호 「코스닥시장 상장규정 일부개정규정」의 개정규정에 따라 관리종목으로 지정된 것으로 본다.",
+   "option": {
+    "alias": "listing-b1977-8-2"
+   }
+  },
+  {
+   "id": "listing-b1977-8-3",
+   "type": "normal",
+   "content": "③ 규정 제1857호 「코스닥시장 상장규정 일부개정규정」 적용 당시 종전의 규정 제40조의2제1항제4호·제2항제4호에 따른 시가총액 미달일수는 각각 규정 제1857호 「코스닥시장 상장규정 일부개정규정」의 개정규정에 따른 일수로 본다.",
+   "option": {
+    "alias": "listing-b1977-8-3"
+   }
+  },
+  {
+   "id": "listing-b1977-9",
+   "type": "normal",
+   "content": "제9조(다른 규정과의 관계)이 규정 시행 당시 다른 규정에서 종전의 「코스닥시장 상장규정」의 규정을 인용하고 있는 경우에는 이 규정 중 그에 해당하는 규정이 있을 때에는 종전의 규정을 갈음하여 이 규정의 해당 규정을 인용한 것으로 본다.",
+   "option": {
+    "alias": "listing-b1977-9"
+   }
+  },
+  {
+   "id": "listing-b1977-10",
+   "type": "normal",
+   "content": "제10조(다른 규정의 개정)① 「코스닥시장위원회 운영규정」 일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "listing-b1977-10"
+   }
+  },
+  {
+   "id": "listing-b1977-10-l1",
+   "type": "normal",
+   "content": "제12조의2제1항제1호 중 \"제8조제1항에 따른 코스닥시장상장위원회\"를 \"제6조제1항에 따른 코스닥시장상장위원회\"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-l2",
+   "type": "normal",
+   "content": "제12조의2제1항제2호 중 \"상장규정 제38조제2항\"을 \"상장규정 제57조제3항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-l3",
+   "type": "normal",
+   "content": "제12조의2제2항제1호 중 \"상장규정 제8조제1항\"을 \"상장규정 제6조제1항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-l4",
+   "type": "normal",
+   "content": "제12조의2제3항제1호 중 \"상장규정 제38조제1항\"을 \"상장규정 제54조제1항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-l5",
+   "type": "normal",
+   "content": "제12조의2제3항제2호 중 \"상장규정 제38조제2항\"을 \"상장규정 제57조제3항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-l6",
+   "type": "normal",
+   "content": "제12조의2제3항제3호 중 \"상장규정 제45조제1항 및 제2항\"을 \"상장규정 제22조제1항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-2",
+   "type": "normal",
+   "content": "② 「코스닥시장 업무규정」 일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "listing-b1977-10-2"
+   }
+  },
+  {
+   "id": "listing-b1977-10-2-l1",
+   "type": "normal",
+   "content": "제2조제19항 중 \"제2조제26항에 따른 외국주식예탁증권\"을 \"제2조제1항제30호에 따른 외국주식예탁증권\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-2-l2",
+   "type": "normal",
+   "content": "제18조제1항제4호 중 \"상장규정 제29조제2항\"을 \"상장규정 제18조제2항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-2-l3",
+   "type": "normal",
+   "content": "제23조제1항제2호 중 \"상장규정 제47조\"를 \"상장규정 제23조\"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3",
+   "type": "normal",
+   "content": "③ 「코스닥시장 공시규정」 일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "listing-b1977-10-3"
+   }
+  },
+  {
+   "id": "listing-b1977-10-3-l1",
+   "type": "normal",
+   "content": "제2조제7항 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-2\">제2조</a>제10항\"을 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-2\">제2조</a>제1항제14호\"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l2",
+   "type": "normal",
+   "content": "제2조제26항 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-2\">제2조</a>제31항\"을 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-2\">제2조</a>제1항제39호\"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l3",
+   "type": "normal",
+   "content": "제6조제1항제2호마목(3)(나) 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-28\">제28조</a>제1항제2호부터 제4호나목까지\"를 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-53\">제53조</a>제1항제1호부터 제4호나목까지\"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l4",
+   "type": "normal",
+   "content": "제6조제1항제2호마목(3)(다) 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-38\">제38조</a>제1항제4호부터 제4호의2까지, 제10호가목부터 다목까지 및 같은 조 제2항제5호차목의 어느 하나\"를 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-54\">제54조</a>제1항제3호부터 제4호까지, 제8호가목부터 다목까지 및 제56조제1항제3호자목의 어느 하나\"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l5",
+   "type": "normal",
+   "content": "제9조의2제2항제1호나목 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-28\">제28조</a>\"를 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-53\">제53조</a>\"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l6",
+   "type": "normal",
+   "content": "제9조의2제2항제1호다목 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-38\">제38조</a>제1항제24호자목(4)\"를 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-73\">제73조</a>제2항 제9호가목4) \"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l7",
+   "type": "normal",
+   "content": "제9조의2제2항제1호라목 중 \"설립하거나 당해 기업인수목적회사인 코스닥시장상장법인이 소멸하는 방식(주권비상장법인과 합병하는 경우에 한함)으로 합병하는\"을 \"설립하는\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l8",
+   "type": "normal",
+   "content": "제9조의2제2항제2호나목 중 \"「코스닥시장 상장규정」 제4조의3제1항제2호\"를 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-69\">제69조</a>제2항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l9",
+   "type": "normal",
+   "content": "제20조제1항제9호 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-3_2\">제3조의2</a>제2항부터 제7항\"을 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-15\">제15조</a>제2항부터 같은 조 제7항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l10",
+   "type": "normal",
+   "content": "제33조제1항 중 \"상장규정 제38조제2항제5호타목\"을 \"상장규정 제56조제1항제3호카목\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l11",
+   "type": "normal",
+   "content": "제38조제1항제13호 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-23\">제23조</a>제2항\"을 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-51\">제51조</a>제1항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l12",
+   "type": "normal",
+   "content": "제40조제1항제1호 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-27\">제27조</a>\"를 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-47\">제47조</a>\"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-3-l13",
+   "type": "normal",
+   "content": "제40조제1항제2호 중 \"「코스닥시장 상장규정」 제28조의2\"를 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-52\">제52조</a>\"로, \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-29\">제29조</a>제1항\"을 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-18\">제18조</a>제1항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-4",
+   "type": "normal",
+   "content": "④ 「코넥스시장 상장규정」 일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "listing-b1977-10-4"
+   }
+  },
+  {
+   "id": "listing-b1977-10-4-l1",
+   "type": "normal",
+   "content": "제7조제3항제1호 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-7\">제7조</a>제9항\"을 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-31\">제31조</a>제1항\"으로, \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-28\">제28조</a>제1항\"을 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-53\">제53조</a>제1항\"으로, \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-38\">제38조</a>제1항 및 제2항\"을 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-54\">제54조</a>제1항 및 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-56\">제56조</a>제1항\"으로 한다."
+  },
+  {
+   "id": "listing-b1977-10-4-l2",
+   "type": "normal",
+   "content": "제26조의9제2항 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-7\">제7조</a>제9항제3호 각 목의 어느 하나\"를 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-31\">제31조</a>제1항제3호 각 목의 어느 하나\"로 한다."
+  },
+  {
+   "id": "listing-b1977-10-4-l3",
+   "type": "normal",
+   "content": "제26조의9제3항 중 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-7\">제7조</a>제9항제3호 각 목의 어느 하나\"를 \"「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-31\">제31조</a>제1항제3호 각 목의 어느 하나\"로 한다."
+  },
+  {
+   "id": "listing-b2027",
+   "type": "heading1",
+   "content": "부칙 &lt;제2027호, 2022. 3. 16.&gt;",
+   "option": {
+    "alias": "listing-b2027"
+   }
+  },
+  {
+   "id": "listing-b2027-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 2022년 3월 18일부터 시행한다.",
+   "option": {
+    "alias": "listing-b2027-1"
+   }
+  },
+  {
+   "id": "listing-b2027-2",
+   "type": "normal",
+   "content": "제2조(의무보유에 관한 적용례)① 제26조, 제61조, 제77조의 개정규정은 이 규정 시행일 이후 상장예비심사를 신청하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2027-2"
+   }
+  },
+  {
+   "id": "listing-b2027-2-2",
+   "type": "normal",
+   "content": "② 제36조의 개정규정은 이 규정 시행일 이후 제34조제2항에 따른 우회상장 심사서류를 제출하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2027-2-2"
+   }
+  },
+  {
+   "id": "listing-b2034",
+   "type": "heading1",
+   "content": "부칙 &lt;제2034호, 2022. 4. 27.&gt;",
+   "option": {
+    "alias": "listing-b2034"
+   }
+  },
+  {
+   "id": "listing-b2034-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 2022년 5월 2일부터 시행한다.",
+   "option": {
+    "alias": "listing-b2034-1"
+   }
+  },
+  {
+   "id": "listing-b2034-2",
+   "type": "normal",
+   "content": "제2조(적용례)제13조, 제28조 및 제31조의 개정규정은 이 규정 시행 이후 상장예비심사를 신청하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2034-2"
+   }
+  },
+  {
+   "id": "listing-b2088",
+   "type": "heading1",
+   "content": "부칙 &lt;제2088호, 2022. 12. 7.&gt;",
+   "option": {
+    "alias": "listing-b2088"
+   }
+  },
+  {
+   "id": "listing-b2088-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 2022년 12월 12일부터 시행한다.",
+   "option": {
+    "alias": "listing-b2088-1"
+   }
+  },
+  {
+   "id": "listing-b2088-2",
+   "type": "normal",
+   "content": "제2조(투자주의 환기종목 지정 등에 관한 적용례)① 제52조의 개정규정은 이 규정 시행 이후 해당 투자주의 환기종목 지정 사유가 발생하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2088-2"
+   }
+  },
+  {
+   "id": "listing-b2088-2-2",
+   "type": "normal",
+   "content": "② 제53조의 개정규정은 이 규정 시행 이후 해당 관리종목 지정 사유가 발생하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2088-2-2"
+   }
+  },
+  {
+   "id": "listing-b2088-2-3",
+   "type": "normal",
+   "content": "③ 제54조 및 제56조의 개정규정은 이 규정 시행 이후 해당 형식적 상장폐지 사유 또는 상장적격성 실질심사 사유가 발생하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2088-2-3"
+   }
+  },
+  {
+   "id": "listing-b2088-3",
+   "type": "normal",
+   "content": "제3조(법인세비용차감전계속사업손실에 관한 적용례)제53조제1항제2호 각 목 외의 부분 본문 및 제56조제1항제3호하목 후단의 개정규정은 이 규정 시행일이 속하는 사업연도의 법인세비용차감전계속사업손실부터 적용한다.",
+   "option": {
+    "alias": "listing-b2088-3"
+   }
+  },
+  {
+   "id": "listing-b2088-4",
+   "type": "normal",
+   "content": "제4조(영업손실에 관한 경과조치 등)① 이 규정 시행 전에 종전의 제56조제1항제3호자목의 사유로 상장적격성 실질심사 대상으로 결정된 법인은 종전의 규정에 따라 상장적격성 실질심사를 적용한다.",
+   "option": {
+    "alias": "listing-b2088-4"
+   }
+  },
+  {
+   "id": "listing-b2088-4-2",
+   "type": "normal",
+   "content": "② 이 규정 시행 전에 종전의 제53조제1항제3호에 따라 관리종목으로 지정된 법인은 이 규정 시행일에 해당 사유에 따른 관리종목 지정을 해제한다. 다만, 이 조 제1항에 해당하는 법인은 기업심사위원회 또는 시장위원회에서 상장유지를 결정하는 날의 다음 날에 해당 사유에 따른 관리종목 지정을 해제한다.",
+   "option": {
+    "alias": "listing-b2088-4-2"
+   }
+  },
+  {
+   "id": "listing-b2088-5",
+   "type": "normal",
+   "content": "제5조(자본잠식 등에 관한 경과조치 등)① 이 규정 시행 전에 종전의 제54조제1항제8호나목·다목·라목에 따라 형식적 상장폐지 사유가 발생한 법인은 종전의 규정에 따라 형식적 상장폐지를 적용한다.",
+   "option": {
+    "alias": "listing-b2088-5"
+   }
+  },
+  {
+   "id": "listing-b2088-5-2",
+   "type": "normal",
+   "content": "② 이 조 제1항에 해당하는 법인은 종전의 제54조제1항제8호나목·다목·라목에 따른 형식적 상장폐지 사유를 모두 해소하는 날의 다음 날에 해당 사유에 따른 관리종목 지정을 해제한다. 이 경우 종전의 제53조제1항제4호가목·나목·다목에 따른 관리종목 지정 사유를 해소하지 못한 때에는 부칙 제2조제1항에도 불구하고 관리종목 지정을 해제하는 날에 제52조제1항제2호아목·자목·차목에 따른 투자주의 환기종목으로 지정한다.",
+   "option": {
+    "alias": "listing-b2088-5-2"
+   }
+  },
+  {
+   "id": "listing-b2088-5-3",
+   "type": "normal",
+   "content": "③ 이 규정 시행 전에 종전의 제53조제1항제4호가목·나목에 따라 반기 말 자본잠식 또는 자기자본 미달로 관리종목으로 지정된 법인은 이 규정 시행일에 해당 사유에 따른 관리종목 지정을 해제하고, 부칙 제2조제1항에도 불구하고 제52조제1항제2호아목·자목의 개정규정에 따라 투자주의 환기종목으로 지정한다. 다만, 이 조 제1항에 해당하는 법인은 제외한다.",
+   "option": {
+    "alias": "listing-b2088-5-3"
+   }
+  },
+  {
+   "id": "listing-b2088-5-4",
+   "type": "normal",
+   "content": "④ 이 규정 시행 전에 종전의 제53조제1항제4호다목에 따라 반기 재무제표에 대한 감사인의 검토·감사의견 부적정, 의견거절, 감사범위 제한에 따른 한정으로 관리종목으로 지정된 법인은 이 규정 시행일에 해당 사유에 따른 관리종목 지정을 해제하고, 부칙 제2조제1항에도 불구하고 제52조제1항제2호차목의 개정규정에 따라 투자주의 환기종목으로 지정한다. 다만, 이 조 제1항에 해당하는 법인은 제외한다.",
+   "option": {
+    "alias": "listing-b2088-5-4"
+   }
+  },
+  {
+   "id": "listing-b2088-5-5",
+   "type": "normal",
+   "content": "⑤ 이 규정 시행 전에 종전의 제53조제1항제4호라목에 따라 관리종목으로 지정된 법인은 이 규정 시행일에 해당 사유에 따른 관리종목 지정을 해제한다. 다만, 이 조 제1항에 해당하는 법인은 제외한다.",
+   "option": {
+    "alias": "listing-b2088-5-5"
+   }
+  },
+  {
+   "id": "listing-b2088-6",
+   "type": "normal",
+   "content": "제6조(형식적 상장폐지 이의신청에 관한 경과조치)이 규정 시행 전에 종전의 제54조제1항제6호·제9호에 따라 형식적 상장폐지 사유가 발생한 법인은 제55조제1항제2호·제4호의 개정규정에도 불구하고 종전의 규정에 따른다.",
+   "option": {
+    "alias": "listing-b2088-6"
+   }
+  },
+  {
+   "id": "listing-b2088-7",
+   "type": "normal",
+   "content": "제7조(상장적격성 실질심사에 관한 경과조치)이 규정 시행 전에 종전의 제54조제1항제3호·제4호에 따라 형식적 상장폐지 사유가 발생한 법인은 종전의 규정에 따라 형식적 상장폐지를 적용한다.",
+   "option": {
+    "alias": "listing-b2088-7"
+   }
+  },
+  {
+   "id": "listing-b2088-8",
+   "type": "normal",
+   "content": "제8조(내부회계관리제도 운영실태에 관한 경과조치)이 규정 시행 전에 종전의 제56조제1항제3호파목의 사유로 상장적격성 실질심사 대상으로 결정된 법인은 종전의 규정에 따라 상장적격성 실질심사를 적용한다.",
+   "option": {
+    "alias": "listing-b2088-8"
+   }
+  },
+  {
+   "id": "listing-b2203",
+   "type": "heading1",
+   "content": "부칙 &lt;제2203호, 2023. 12. 27.&gt;",
+   "option": {
+    "alias": "listing-b2203"
+   }
+  },
+  {
+   "id": "listing-b2203-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 2024년 1월 1일부터 시행한다.",
+   "option": {
+    "alias": "listing-b2203-1"
+   }
+  },
+  {
+   "id": "listing-b2203-2",
+   "type": "normal",
+   "content": "제2조(적용례)제13조, 제30조, 제63조 및 제75조의 개정규정은 이 규정 시행 이후 상장예비심사를 신청하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2203-2"
+   }
+  },
+  {
+   "id": "listing-b2343",
+   "type": "heading1",
+   "content": "부칙 &lt;제2343호, 2025. 7. 9.&gt;",
+   "option": {
+    "alias": "listing-b2343"
+   }
+  },
+  {
+   "id": "listing-b2343-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 2025년 7월 10일부터 시행한다. 다만, 제53조제1항제5호 및 제54조제1항제12호의 개정규정은 2026년 1월 1일부터 시행하고, 제53조제1항제1호, 제56조제1항제15호 및 부칙 제9조 중 「코스닥시장 공시규정」<a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#6\">제6조</a>제1항제2호마목(1)(다)의 개정규정은 2027년 1월 1일부터 시행한다.",
+   "option": {
+    "alias": "listing-b2343-1"
+   }
+  },
+  {
+   "id": "listing-b2343-2",
+   "type": "normal",
+   "content": "제2조(상장예비심사 절차 및 상장주선인 의무보유 개선 관련 적용례)제6조 및 제26조의 개정규정은 이 규정 시행 이후 상장예비심사 또는 합병상장예비심사를 신청하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2343-2"
+   }
+  },
+  {
+   "id": "listing-b2343-3",
+   "type": "normal",
+   "content": "제3조(우회상장 심사대상 관련 적용례)제33조제1항제1호가목의 개정규정은 이 규정 시행일 이후 합병의 당사자가 되는 보통주식 상장법인의 이사회가 합병을 위하여 결의하는 경우부터 적용한다.",
+   "option": {
+    "alias": "listing-b2343-3"
+   }
+  },
+  {
+   "id": "listing-b2343-4",
+   "type": "normal",
+   "content": "제4조(시가총액 미달 관련 경과조치 및 적용례)① 삭제 <small>&lt;2026. 7. 1.&gt;</small>",
+   "option": {
+    "alias": "listing-b2343-4"
+   }
+  },
+  {
+   "id": "listing-b2343-4-2",
+   "type": "normal",
+   "content": "② 이 규정 시행 당시 종전의 규정에 따라 시가총액 미달 사유로 관리종목으로 지정되어 있는 코스닥시장 상장법인은 제53조제1항제5호의 개정규정에 따라 관리종목으로 지정된 것으로 본다.",
+   "option": {
+    "alias": "listing-b2343-4-2"
+   }
+  },
+  {
+   "id": "listing-b2343-4-3",
+   "type": "normal",
+   "content": "③ 이 규정 적용 당시 제53조제1항제5호 및 제54조제1항제12호의 개정규정에 따른 시가총액 미달 일수 산정은 제1항에 따른 적용기간별 시가총액을 기준으로 각각의 해당일에 따른 시가총액 미달일수로 산정한다.",
+   "option": {
+    "alias": "listing-b2343-4-3"
+   }
+  },
+  {
+   "id": "listing-b2343-5",
+   "type": "normal",
+   "content": "제5조(매출액 미달 관련 경과조치 및 적용례)",
+   "option": {
+    "alias": "listing-b2343-5"
+   }
+  },
+  {
+   "id": "listing-b2343-5-l1",
+   "type": "normal",
+   "content": "① 제53조제1항제1호 및 제56조제1항제15호의 개정규정에도 불구하고 2027년 1월 1일부터 2028년 12월 31일까지는 제53조제1항제1호 및 제56조제1항제15호의 개정규정에 따른 매출액(최근 사업연도 감사보고서의 매출액을 말한다. 이하 이 조에서 같다)은 다음 표에 따른 매출액으로 적용한다."
+  },
+  {
+   "id": "listing-b2343-5-table2",
+   "type": "table",
+   "content": "<table><caption></caption><thead><tr><th><div>적용기간(감사보고서 제출시점 기준)</div></th><th><div>매출액</div></th><th><div>비고</div></th></tr></thead><tbody><tr><td><div>2025년 7월 10일부터 2026년 12월 31일까지</div></td><td><div>30억원</div></td><td><div>종전</div></td></tr><tr><td><div>2027년 1월 1일부터 2027년 12월 31일까지</div></td><td><div>50억원</div></td><td><div>-</div></td></tr><tr><td><div>2028년 1월 1일부터 2028년 12월 31일까지</div></td><td><div>75억원</div></td><td><div>-</div></td></tr></tbody></table>"
+  },
+  {
+   "id": "listing-b2343-5-2",
+   "type": "normal",
+   "content": "② 이 규정 시행 당시 종전의 규정에 따라 매출액 미달 사유로 관리종목으로 지정되어 있는 코스닥시장 상장법인은 제53조제1항제1호의 개정규정에 따라 관리종목으로 지정된 것으로 본다.",
+   "option": {
+    "alias": "listing-b2343-5-2"
+   }
+  },
+  {
+   "id": "listing-b2343-5-3",
+   "type": "normal",
+   "content": "③ 이 규정 적용 당시 종전의 규정에 따라 매출액 미달로 관리종목으로 지정되어 있는 코스닥시장 상장법인에 대해 관리종목 지정 해제 여부를 판단하는 경우에는 관리종목 지정 당시의 매출액 미달 기준을 적용한다.",
+   "option": {
+    "alias": "listing-b2343-5-3"
+   }
+  },
+  {
+   "id": "listing-b2343-5-4",
+   "type": "normal",
+   "content": "④ 거래소는 제3항에 따라 관리종목 지정에서 해제된 코스닥시장 상장법인이 제53조제1항제1호의 개정규정에 따른 매출액 기준에 미달하는 경우에는 신규로 관리종목에 지정한다.",
+   "option": {
+    "alias": "listing-b2343-5-4"
+   }
+  },
+  {
+   "id": "listing-b2343-6",
+   "type": "normal",
+   "content": "제6조(2년 연속 감사인 의견 미달 관련 적용례)제54조제1항제1호의2의 개정규정은 이 규정 시행일 이후에 최초로 제54조제1항제1호의 감사인 의견 미달이 발생한 경우부터 적용한다.",
+   "option": {
+    "alias": "listing-b2343-6"
+   }
+  },
+  {
+   "id": "listing-b2343-7",
+   "type": "normal",
+   "content": "제7조(실질심사 절차 개선 관련 적용례)제57조의 개정규정은 이 규정 시행 이후 제57조제3항에 따라 기업심사위원회의 심의·의결을 거치는 보통주식 상장법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2343-7"
+   }
+  },
+  {
+   "id": "listing-b2343-8",
+   "type": "normal",
+   "content": "제8조(법인세비용차감전계속사업손익에 관한 적용례)제28조, 제75조의 개정규정은 이 규정 시행 이후 상장예비심사 또는 합병상장예비심사를 신청하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2343-8"
+   }
+  },
+  {
+   "id": "listing-b2343-9",
+   "type": "normal",
+   "content": "제9조(다른 규정의 개정) 「코스닥시장 공시규정」일부를 다음과 같이 개정한다.",
+   "option": {
+    "alias": "listing-b2343-9"
+   }
+  },
+  {
+   "id": "listing-b2343-9-l1",
+   "type": "normal",
+   "content": "제6조제1항제2호마목(1)(다) 중 \"30억원\"을 \"100억원\"으로 한다."
+  },
+  {
+   "id": "listing-b2343-9-l2",
+   "type": "normal",
+   "content": "제6조제1항제2호마목(3)(다) 중 \"제56조제1항제3호파목부터 너목까지의\"를 \"제56조제1항제15호부터 제18호까지의\"로 한다."
+  },
+  {
+   "id": "listing-b2343-9-l3",
+   "type": "normal",
+   "content": "제33조제1항 중 \"제56조제1항제3호차목\"을 \"제56조제1항제12호\"로 한다."
+  },
+  {
+   "id": "listing-b2343-10",
+   "type": "normal",
+   "content": "제10조(다른 규정의 개정에 따른 특례)부칙 제9조에 따라 개정되는 「코스닥시장 공시규정」의 개정규정에도 불구하고 2027년 1월 1일부터 2028년 12월 31일까지는 부칙 제9조 중「코스닥시장 공시규정」<a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#6\">제6조</a>제1항제2호마목(1)(다)의 개정규정에 따른 매출액은 부칙 제5조제1항의 표에 따른 매출액으로 적용한다.",
+   "option": {
+    "alias": "listing-b2343-10"
+   }
+  },
+  {
+   "id": "listing-b2415",
+   "type": "heading1",
+   "content": "부칙 &lt;제2415호, 2026. 3. 4.&gt;",
+   "option": {
+    "alias": "listing-b2415"
+   }
+  },
+  {
+   "id": "listing-b2415-t0",
+   "type": "normal",
+   "content": "이 규정은 2026년 3월 17일부터 시행한다."
+  },
+  {
+   "id": "listing-b2440",
+   "type": "heading1",
+   "content": "부칙 &lt;제2440호, 2026. 5. 13.&gt;",
+   "option": {
+    "alias": "listing-b2440"
+   }
+  },
+  {
+   "id": "listing-b2440-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 2026년 7월 1일부터 시행한다. 다만, 제56조제1항제17호의2의 개정규정은 2026년 6월 1일부터 시행한다.",
+   "option": {
+    "alias": "listing-b2440-1"
+   }
+  },
+  {
+   "id": "listing-b2440-t1",
+   "type": "normal",
+   "content": "<small>[신설 2026. 5. 13.]</small>"
+  },
+  {
+   "id": "listing-b2440-2",
+   "type": "normal",
+   "content": "제2조(시가총액 미달 관련 적용례)",
+   "option": {
+    "alias": "listing-b2440-2"
+   }
+  },
+  {
+   "id": "listing-b2440-2-l1",
+   "type": "normal",
+   "content": "① 2026년 7월 1일부터 2027년 6월 30일까지는 제53조제1항제5호 및 제54조제1항제12호의 시가총액 미달 기준을 다음 표에 따른 시가총액으로 적용한다."
+  },
+  {
+   "id": "listing-b2440-2-table2",
+   "type": "table",
+   "content": "<table><caption></caption><thead><tr><th><div>적용기간</div></th><th><div>시가총액</div></th><th><div>비고</div></th></tr></thead><tbody><tr><td><div>2026년 1월 1일부터 2026년 6월 30일까지</div></td><td><div>150억원</div></td><td><div>종전</div></td></tr><tr><td><div>2026년 7월 1일부터 2027년 6월 30일까지</div></td><td><div>200억원</div></td><td><div>-</div></td></tr></tbody></table>"
+  },
+  {
+   "id": "listing-b2440-2-l3",
+   "type": "normal",
+   "content": "<small>&lt;개정 2026. 9. 23.&gt;</small>"
+  },
+  {
+   "id": "listing-b2440-2-2",
+   "type": "normal",
+   "content": "② 이 규정 시행 당시 종전의 규정에 따라 시가총액 미달 사유로 관리종목으로 지정되어 있는 코스닥시장 상장법인은 제53조제1항제5호의 개정규정에 따라 관리종목으로 지정된 것으로 본다.",
+   "option": {
+    "alias": "listing-b2440-2-2"
+   }
+  },
+  {
+   "id": "listing-b2440-2-3",
+   "type": "normal",
+   "content": "③ 제53조제1항제5호 및 제54조제1항제12호의 개정규정에 따른 시가총액 미달 일수 산정은 제1항에 따른 적용기간별 시가총액을 기준으로 시가총액 미달 여부를 판단하여 산정한다.",
+   "option": {
+    "alias": "listing-b2440-2-3"
+   }
+  },
+  {
+   "id": "listing-b2440-2-4",
+   "type": "normal",
+   "content": "④ 제54조제1항제12호의 개정규정에 따른 시가총액 미달 일수 산정 방식은 이 규정 시행 이후 제53조제1항제5호의 개정규정에 따라 관리종목으로 지정된 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2440-2-4"
+   }
+  },
+  {
+   "id": "listing-b2440-t6",
+   "type": "normal",
+   "content": "<small>[신설 2026. 5. 13.]</small>"
+  },
+  {
+   "id": "listing-b2440-3",
+   "type": "normal",
+   "content": "제3조(주가 미달 관련 적용례)① 제53조제1항제5호의2의 개정규정에 따른 주가 미달 일수는 이 규정 시행 이후에 최초로 보통주식의 종가가 1,000원 미만인 날부터 그 일수를 산정한다.",
+   "option": {
+    "alias": "listing-b2440-3"
+   }
+  },
+  {
+   "id": "listing-b2440-3-2",
+   "type": "normal",
+   "content": "② 주식병합 또는 자본금의 감소에 따른 변경상장일이 이 규정 시행일 이전인 경우는 제54조제1항제13호나목의 개정규정의 \"과거 1년 이내에 주식병합 또는 자본금의 감소에 따른 변경상장이 있었던 경우\"에 해당하지 않는 것으로 본다.",
+   "option": {
+    "alias": "listing-b2440-3-2"
+   }
+  },
+  {
+   "id": "listing-b2440-t9",
+   "type": "normal",
+   "content": "<small>[신설 2026. 5. 13.]</small>"
+  },
+  {
+   "id": "listing-b2440-4",
+   "type": "normal",
+   "content": "제4조(반기 자본전액잠식에 따른 실질심사 관련 적용례)제56조제1항제17호의2의 개정규정은 해당 개정규정의 시행일 이후 최초로 반기말이 도래하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2440-4"
+   }
+  },
+  {
+   "id": "listing-b2440-t11",
+   "type": "normal",
+   "content": "<small>[신설 2026. 5. 13.]</small>"
+  },
+  {
+   "id": "listing-b2440-5",
+   "type": "normal",
+   "content": "제5조(공시위반에 따른 실질심사 관련 적용례)제56조제1항제12호의 개정규정을 적용함에 있어서 개정규정 시행일 이전에 이미 부과받은 벌점의 누계는 그 벌점의 3분의 2로 환산하여 적용한다.",
+   "option": {
+    "alias": "listing-b2440-5"
+   }
+  },
+  {
+   "id": "listing-b2440-t13",
+   "type": "normal",
+   "content": "<small>[신설 2026. 5. 13.]</small>"
+  },
+  {
+   "id": "listing-b2453",
+   "type": "heading1",
+   "content": "부칙 &lt;제2453호, 2026. 7. 1.&gt;",
+   "option": {
+    "alias": "listing-b2453"
+   }
+  },
+  {
+   "id": "listing-b2453-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 2026년 7월 2일부터 시행한다.",
+   "option": {
+    "alias": "listing-b2453-1"
+   }
+  },
+  {
+   "id": "listing-b2453-t1",
+   "type": "normal",
+   "content": "<small>[신설 2026. 7. 1.]</small>"
+  },
+  {
+   "id": "listing-b2453-2",
+   "type": "normal",
+   "content": "제2조(기술성장기업의 사업목적 추가·변경에 따른 실질심사 관련 적용례)제56조제1항제6호의2의 개정규정은 이 규정 시행일 이후에 상장예비심사를 신청하는 코스닥시장 상장법인부터 적용한다.",
+   "option": {
+    "alias": "listing-b2453-2"
+   }
+  },
+  {
+   "id": "listing-b2453-t3",
+   "type": "normal",
+   "content": "<small>[신설 2026. 7. 1.]</small>"
+  },
+  {
+   "id": "listing-b2477",
+   "type": "heading1",
+   "content": "부칙 &lt;제2477호, 2026. 7. 31.&gt;",
+   "option": {
+    "alias": "listing-b2477"
+   }
+  },
+  {
+   "id": "listing-b2477-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 2026년 8월 3일부터 시행한다.",
+   "option": {
+    "alias": "listing-b2477-1"
+   }
+  },
+  {
+   "id": "listing-b2477-2",
+   "type": "normal",
+   "content": "제2조(종속회사등 상장에 관한 특례 적용례)제19조의2 및 제53조의2의 개정규정은 이 규정 시행일 이후에 종속회사등이 상장을 신청(상장을 신청하는 것과 유사한 절차를 해외증권시장에서 이행하는 경우를 포함한다)하는 코스닥시장 상장법인부터 적용한다. 다만, 이 규정 시행일 전에 해외증권시장 상장을 위해 해당 국가의 관련 규제기관 등에 증권신고서 등을 제출한 경우에는 적용하지 않는다.",
+   "option": {
+    "alias": "listing-b2477-2"
+   }
+  },
+  {
+   "id": "listing-b2477-3",
+   "type": "normal",
+   "content": "제3조(주권비상장법인과의 거래를 통한 우회상장 관련 적용례)제33조제3항의 개정규정은 이 규정 시행일 이후에 보통주식 상장법인이 그 이사회를 통하여 주권비상장법인과 제33조제1항 각 호의 어느 하나에 해당하는 거래를 할 것을 결의하는 경우부터 적용한다.",
+   "option": {
+    "alias": "listing-b2477-3"
+   }
+  },
+  {
+   "id": "listing-b2488",
+   "type": "heading1",
+   "content": "부칙 &lt;제2488호, 2026. 9. 9.&gt;",
+   "option": {
+    "alias": "listing-b2488"
+   }
+  },
+  {
+   "id": "listing-b2488-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 규정은 2026년 9월 10일부터 시행한다.",
+   "option": {
+    "alias": "listing-b2488-1"
+   }
+  },
+  {
+   "id": "listing-b2510",
+   "type": "heading1",
+   "content": "부칙 &lt;제2510호, 2026. 9. 23.&gt;",
+   "option": {
+    "alias": "listing-b2510"
+   }
+  },
+  {
+   "id": "listing-b2510-t0",
+   "type": "normal",
+   "content": "이 규정은 2026년 9월 23일부터 시행한다."
+  }
+ ]
+}

@@ -227,7 +227,7 @@
   {
    "id": "disc-sub-7-1-1-ma",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:3em\">마. 「코스닥시장 상장규정」 제51조제1항에 따른 의무보유 대상자인 경우 출자지분의 비율이 100분의 10 이상인 출자자 및 그 출자비율</span>",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-51\">제51조</a>제1항에 따른 의무보유 대상자인 경우 출자지분의 비율이 100분의 10 이상인 출자자 및 그 출자비율</span>",
    "option": {
     "alias": "disc-sub-7-1-1-ma"
    }

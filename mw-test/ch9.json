@@ -167,7 +167,7 @@
   {
    "id": "50_20-0-1",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신규상장, 추가상장, 변경상장, 관리종목의 지정과 지정해제, 상장폐지사유 발생, 제50조의18과 「코스닥시장 상장규정」 제18조에 따른 매매거래정지 종목의 지정과 지정해제</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신규상장, 추가상장, 변경상장, 관리종목의 지정과 지정해제, 상장폐지사유 발생, 제50조의18과 「코스닥시장 상장규정」 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-18\">제18조</a>에 따른 매매거래정지 종목의 지정과 지정해제</span>",
    "option": {
     "alias": "50_20-0-1"
    }

@@ -93,6 +93,58 @@
    "name": "disc-sub-forms 별표 및 서식"
   },
   {
+   "id": "kosdaq-listing-ch1",
+   "name": "listing-ch1 제1편 제1장 통 칙"
+  },
+  {
+   "id": "kosdaq-listing-ch2",
+   "name": "listing-ch2 제1편 제2장 상장업무 일반"
+  },
+  {
+   "id": "kosdaq-listing-ch3",
+   "name": "listing-ch3 제2편 제1장 상장요건과 절차"
+  },
+  {
+   "id": "kosdaq-listing-ch4",
+   "name": "listing-ch4 제2편 제2장 상장종목 관리"
+  },
+  {
+   "id": "kosdaq-listing-ch5",
+   "name": "listing-ch5 제2편 제3장 상장폐지"
+  },
+  {
+   "id": "kosdaq-listing-ch6",
+   "name": "listing-ch6 제3편 제1장 통칙"
+  },
+  {
+   "id": "kosdaq-listing-ch7",
+   "name": "listing-ch7 제3편 제2장 외국주식등"
+  },
+  {
+   "id": "kosdaq-listing-ch8",
+   "name": "listing-ch8 제3편 제3장 기업인수목적회사주식"
+  },
+  {
+   "id": "kosdaq-listing-ch9",
+   "name": "listing-ch9 제3편 제4장 종류주식"
+  },
+  {
+   "id": "kosdaq-listing-ch10",
+   "name": "listing-ch10 제3편 제5장 신주인수권증권 및 신주인수권증서"
+  },
+  {
+   "id": "kosdaq-listing-ch11",
+   "name": "listing-ch11 제3편 제6장 기업성장집합투자증권"
+  },
+  {
+   "id": "kosdaq-listing-ch12",
+   "name": "listing-ch12 제4편 보칙"
+  },
+  {
+   "id": "kosdaq-listing-addenda",
+   "name": "listing-addenda 부칙"
+  },
+  {
    "id": "kosdaq-listing-sub-ch1",
    "name": "listing-sub-ch1 제1장 총 칙"
   },
