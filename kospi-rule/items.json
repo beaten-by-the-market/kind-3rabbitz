@@ -1,0 +1,208 @@
+{
+ "items": [
+  {
+   "id": "kospi-ch1",
+   "name": "ch1 제1편 제1장 총칙"
+  },
+  {
+   "id": "kospi-ch2",
+   "name": "ch2 제1편 제2장 공시의무"
+  },
+  {
+   "id": "kospi-ch3",
+   "name": "ch3 제1편 제3장 자율공시"
+  },
+  {
+   "id": "kospi-ch4",
+   "name": "ch4 제1편 제4장 불성실공시"
+  },
+  {
+   "id": "kospi-ch5",
+   "name": "ch5 제1편 제5장 유가증권시장주권상장법인 관리"
+  },
+  {
+   "id": "kospi-ch6",
+   "name": "ch6 제2편 채권상장법인의 신고 등"
+  },
+  {
+   "id": "kospi-ch7",
+   "name": "ch7 제3편 전자문서에 의한 신고 등"
+  },
+  {
+   "id": "kospi-ch8",
+   "name": "ch8 제4편 제1장 총칙"
+  },
+  {
+   "id": "kospi-ch9",
+   "name": "ch9 제4편 제2장 집합투자업자등의 의결권행사내용의 공시"
+  },
+  {
+   "id": "kospi-ch10",
+   "name": "ch10 제4편 제3장 불성실공시"
+  },
+  {
+   "id": "kospi-ch11",
+   "name": "ch11 제5편 보칙"
+  },
+  {
+   "id": "kospi-addenda",
+   "name": "addenda 부칙"
+  },
+  {
+   "id": "kospi-forms",
+   "name": "forms 별표 및 서식"
+  },
+  {
+   "id": "kospi-disc-sub-ch1",
+   "name": "disc-sub-ch1 본칙"
+  },
+  {
+   "id": "kospi-disc-sub-addenda",
+   "name": "disc-sub-addenda 부칙"
+  },
+  {
+   "id": "kospi-disc-sub-forms",
+   "name": "disc-sub-forms 별표 및 서식"
+  },
+  {
+   "id": "kospi-listing-ch1",
+   "name": "listing-ch1 제1편 제1장 통칙"
+  },
+  {
+   "id": "kospi-listing-ch2",
+   "name": "listing-ch2 제1편 제2장 상장업무 일반"
+  },
+  {
+   "id": "kospi-listing-ch3",
+   "name": "listing-ch3 제2편 제1장 통칙"
+  },
+  {
+   "id": "kospi-listing-ch4",
+   "name": "listing-ch4 제2편 제2장 보통주권"
+  },
+  {
+   "id": "kospi-listing-ch5",
+   "name": "listing-ch5 제2편 제3장 외국주권등"
+  },
+  {
+   "id": "kospi-listing-ch6",
+   "name": "listing-ch6 제2편 제4장 종류주권"
+  },
+  {
+   "id": "kospi-listing-ch7",
+   "name": "listing-ch7 제2편 제5장 기업인수목적회사주권"
+  },
+  {
+   "id": "kospi-listing-ch8",
+   "name": "listing-ch8 제2편 제6장 주권상장법인의 의무"
+  },
+  {
+   "id": "kospi-listing-ch9",
+   "name": "listing-ch9 제3편 제1장 통칙"
+  },
+  {
+   "id": "kospi-listing-ch10",
+   "name": "listing-ch10 제3편 제2장 채무증권"
+  },
+  {
+   "id": "kospi-listing-ch11",
+   "name": "listing-ch11 제3편 제3장 외국채무증권"
+  },
+  {
+   "id": "kospi-listing-ch12",
+   "name": "listing-ch12 제4편 제1장 통칙"
+  },
+  {
+   "id": "kospi-listing-ch13",
+   "name": "listing-ch13 제4편 제2장 투자회사주권"
+  },
+  {
+   "id": "kospi-listing-ch14",
+   "name": "listing-ch14 제4편 제3장 수익증권"
+  },
+  {
+   "id": "kospi-listing-ch15",
+   "name": "listing-ch15 제4편 제4장 상장지수펀드"
+  },
+  {
+   "id": "kospi-listing-ch16",
+   "name": "listing-ch16 제4편 제5장 부동산투자회사주권"
+  },
+  {
+   "id": "kospi-listing-ch17",
+   "name": "listing-ch17 제4편 제5장의2 부동산투자회사 종류주권"
+  },
+  {
+   "id": "kospi-listing-ch18",
+   "name": "listing-ch18 제4편 제6장 선박투자회사주권"
+  },
+  {
+   "id": "kospi-listing-ch19",
+   "name": "listing-ch19 제5편 제1장 통칙"
+  },
+  {
+   "id": "kospi-listing-ch20",
+   "name": "listing-ch20 제5편 제2장 주식워런트증권"
+  },
+  {
+   "id": "kospi-listing-ch21",
+   "name": "listing-ch21 제5편 제3장 주가연계증권"
+  },
+  {
+   "id": "kospi-listing-ch22",
+   "name": "listing-ch22 제5편 제3장의2 상장지수증권"
+  },
+  {
+   "id": "kospi-listing-ch23",
+   "name": "listing-ch23 제5편 제4장 신주인수권증권·증서"
+  },
+  {
+   "id": "kospi-listing-ch24",
+   "name": "listing-ch24 제6편 상장관리"
+  },
+  {
+   "id": "kospi-listing-ch25",
+   "name": "listing-ch25 제7편 보칙"
+  },
+  {
+   "id": "kospi-listing-addenda",
+   "name": "listing-addenda 부칙"
+  },
+  {
+   "id": "kospi-listing-sub-ch1",
+   "name": "listing-sub-ch1 제1장 총칙"
+  },
+  {
+   "id": "kospi-listing-sub-ch2",
+   "name": "listing-sub-ch2 제2장 주권"
+  },
+  {
+   "id": "kospi-listing-sub-ch3",
+   "name": "listing-sub-ch3 제3장 채무증권"
+  },
+  {
+   "id": "kospi-listing-sub-ch4",
+   "name": "listing-sub-ch4 제4장 집합투자증권"
+  },
+  {
+   "id": "kospi-listing-sub-ch5",
+   "name": "listing-sub-ch5 제5장 파생결합증권 등"
+  },
+  {
+   "id": "kospi-listing-sub-ch6",
+   "name": "listing-sub-ch6 제6장 상장관리"
+  },
+  {
+   "id": "kospi-listing-sub-ch7",
+   "name": "listing-sub-ch7 제7장 보칙"
+  },
+  {
+   "id": "kospi-listing-sub-addenda",
+   "name": "listing-sub-addenda 부칙"
+  },
+  {
+   "id": "kospi-listing-sub-forms",
+   "name": "listing-sub-forms 별표 및 서식"
+  }
+ ]
+}

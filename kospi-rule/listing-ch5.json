@@ -1,0 +1,614 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch5",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제2편 “주권”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch5"
+   }
+  },
+  {
+   "id": "listing-52",
+   "type": "heading2",
+   "content": "제52조(상장예비심사와 신규상장 신청)",
+   "option": {
+    "alias": "listing-52"
+   }
+  },
+  {
+   "id": "listing-52-1",
+   "type": "normal",
+   "content": "① 외국주권등의 신규상장과 관련한 상장예비심사, 의무보유, 신규상장 신청에는 보통주권의 상장예비심사에 관한 제26조, 의무보유에 관한 제27조, 신규상장 신청에 관한 제28조를 준용한다. <small>&lt;개정 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-52-1"
+   }
+  },
+  {
+   "id": "listing-52-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 거래소는 다음 각 호의 어느 하나에 해당하는 자에 대하여 의무보유를 요구하지 않을 수 있다. <small>&lt;개정 2014. 6. 18., 2019. 8. 28., 2022. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-52-2"
+   }
+  },
+  {
+   "id": "listing-52-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신규상장신청인이 해외증권시장 상장법인이거나 신규상장신청일 현재 「코스닥시장 상장규정」에 따른 의무보유기간이 지난 코스닥시장 상장법인인 경우 해당 신규상장신청인의 최대주주등</span>",
+   "option": {
+    "alias": "listing-52-2-1"
+   }
+  },
+  {
+   "id": "listing-52-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 상장예비심사 신청일 전 1년 이내에 제1호의 법인이 제3자 배정 방식으로 발행한 주식등을 취득하거나 같은 기간 동안 그 법인의 최대주주등이 소유한 주식등을 취득한 자</span>",
+   "option": {
+    "alias": "listing-52-2-2"
+   }
+  },
+  {
+   "id": "listing-52-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 신규상장신청인의 최대주주의 특수관계인으로서 100주 미만의 주식을 소유한 자이거나 제27조제3항제1호라목에 해당하는 자인 경우</span>",
+   "option": {
+    "alias": "listing-52-2-3"
+   }
+  },
+  {
+   "id": "listing-53",
+   "type": "heading2",
+   "content": "제53조(신규상장 심사요건)",
+   "option": {
+    "alias": "listing-53"
+   }
+  },
+  {
+   "id": "listing-53-1",
+   "type": "normal",
+   "content": "① 외국주권등의 신규상장에는 보통주권의 신규상장에 관한 제29조의 형식적 심사요건과 제30조의 질적 심사요건을 준용한다. 다만, 그 적용 방법은 다음 각 호에 따른다. <small>&lt;개정 2014. 6. 18.&gt;</small>",
+   "option": {
+    "alias": "listing-53-1"
+   }
+  },
+  {
+   "id": "listing-53-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제29조제1항제2호의 기업규모 요건: \"상장예정인 보통주식총수\"는 \"국내에서 모집·매출을 하는 외국주권등의 수\"로 한다.</span>",
+   "option": {
+    "alias": "listing-53-1-1"
+   }
+  },
+  {
+   "id": "listing-53-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제29조제1항제3호의 주식분산 요건: 다음 각 목의 기준을 적용한다.</span>",
+   "option": {
+    "alias": "listing-53-1-2"
+   }
+  },
+  {
+   "id": "listing-53-1-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 신규상장신청인이 해외증권시장 상장법인인 경우에는 제29조제1항제3호다목의 일반주주 수 요건만을 적용한다. 이 경우 주주 수 산정 방법은 세칙으로 정한다.</span>",
+   "option": {
+    "alias": "listing-53-1-2-ga"
+   }
+  },
+  {
+   "id": "listing-53-1-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 제13조에 따라 상장주선인이 취득하는 증권은 발행증권의 총수에서 제외한다.</span>",
+   "option": {
+    "alias": "listing-53-1-2-na"
+   }
+  },
+  {
+   "id": "listing-53-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제29조제1항제2호의 기업규모 요건, 제29조제1항제4호의 경영성과 요건, 같은 항 제5호의 감사의견 요건: 연결재무제표를 기준으로 해당 요건을 적용한다. 다만, 신규상장신청인이 한국채택 국제회계기준에 따라 재무제표를 작성한 경우에는 보통주권의 신규상장에 관한 제29조제1항을 그대로 적용한다.</span>",
+   "option": {
+    "alias": "listing-53-1-3"
+   }
+  },
+  {
+   "id": "listing-53-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 삭제 <small>&lt;2014. 6. 18.&gt;</small></span>",
+   "option": {
+    "alias": "listing-53-1-4"
+   }
+  },
+  {
+   "id": "listing-53-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 제30조의 질적 심사요건: 본국의 법령, 사용언어, 시차, 지리적 여건 등을 고려하여 질적 심사를 할 수 있으며, 같은 조 제2항 각 호의 요건은 제1항제3호의 적용방법을 따른다.</span>",
+   "option": {
+    "alias": "listing-53-1-5"
+   }
+  },
+  {
+   "id": "listing-53-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 신규상장신청인이 다음 각 호를 모두 충족하는 외국기업인 경우에는 제30조의 질적 심사요건을 적용하지 않을 수 있으며, 제29조제1항제4호의 경영성과 요건은 같은 호 가목의 매출액과 수익성 요건만을 적용한다. <small>&lt;개정 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-53-2"
+   }
+  },
+  {
+   "id": "listing-53-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 적격 해외증권시장에 상장한 후 5년 이상이 지났을 것</span>",
+   "option": {
+    "alias": "listing-53-2-1"
+   }
+  },
+  {
+   "id": "listing-53-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 상장예비심사 신청일 현재 적격 해외증권시장에 상장된 외국주권등의 기준시가총액(제18조제5호다목에 따라 산정한 금액을 말한다)이 2조원 이상일 것</span>",
+   "option": {
+    "alias": "listing-53-2-2"
+   }
+  },
+  {
+   "id": "listing-53-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 경영성과가 다음 각 목을 모두 충족할 것. 이 경우 그 적용에 필요한 사항은 세칙으로 정한다.</span>",
+   "option": {
+    "alias": "listing-53-2-3"
+   }
+  },
+  {
+   "id": "listing-53-2-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 매출액: 최근 사업연도에 2조원 이상이고, 최근 3사업연도(1사업연도가 1년 미만인 경우에는 3년으로 한다. 이하 이 호에서 같다) 평균 1조원 이상일 것</span>",
+   "option": {
+    "alias": "listing-53-2-3-ga"
+   }
+  },
+  {
+   "id": "listing-53-2-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 수익성: 법인세비용차감전계속사업이익이 최근사업연도에 3천억원 이상이고, 최근 3사업연도의 합계가 7천억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-53-2-3-na"
+   }
+  },
+  {
+   "id": "listing-53-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 최근 3년 이내에 상장된 해외증권시장이나 본국의 감독기관, 거래소 등으로부터 제재 조치 등을 받은 사실이 없을 것</span>",
+   "option": {
+    "alias": "listing-53-2-4"
+   }
+  },
+  {
+   "id": "listing-53-3",
+   "type": "normal",
+   "content": "③ 적격소재 외 외국지주회사의 경우에는 외국기업지배지주회사의 요건을 준용한다. <small>&lt;신설 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-53-3"
+   }
+  },
+  {
+   "id": "listing-54",
+   "type": "heading2",
+   "content": "제54조(우회상장)",
+   "option": {
+    "alias": "listing-54"
+   }
+  },
+  {
+   "id": "listing-54-t0",
+   "type": "normal",
+   "content": "외국주권등 상장법인의 우회상장에는 보통주권의 우회상장에 관한 제32조부터 제36조까지와 외국주권등의 의무보유 면제에 관한 제52조제2항을 준용한다. 이 경우 제36조의 우회상장 심사요건은 외국주권등의 신규상장 심사요건에 관한 제53조제1항 각 호의 적용 방법을 따른다. <small>&lt;개정 2019. 8. 28.&gt;</small>"
+  },
+  {
+   "id": "listing-55",
+   "type": "heading2",
+   "content": "제55조(추가상장)",
+   "option": {
+    "alias": "listing-55"
+   }
+  },
+  {
+   "id": "listing-55-1",
+   "type": "normal",
+   "content": "① 외국주권등의 추가상장에는 보통주권의 추가상장에 관한 제43조와 의무보유에 관한 제44조를 준용한다. 이 경우 세칙으로 정하는 바에 따라 외국주권이 외국주식예탁증권으로 전환되어 외국주식예탁증권이 추가로 상장되는 것은 추가상장에 포함한다. <small>&lt;개정 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-55-1"
+   }
+  },
+  {
+   "id": "listing-55-2",
+   "type": "normal",
+   "content": "② 외국주권등 상장법인이 유상증자로 외국주권등을 추가상장하려는 경우에는 사전에 거래소와 상장 절차, 상장 시기 등을 협의해야 한다.",
+   "option": {
+    "alias": "listing-55-2"
+   }
+  },
+  {
+   "id": "listing-56",
+   "type": "heading2",
+   "content": "제56조(변경상장)",
+   "option": {
+    "alias": "listing-56"
+   }
+  },
+  {
+   "id": "listing-56-1",
+   "type": "normal",
+   "content": "① 외국주권등의 변경상장에는 보통주권의 변경상장에 관한 제46조를 준용한다.",
+   "option": {
+    "alias": "listing-56-1"
+   }
+  },
+  {
+   "id": "listing-56-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 외국주권을 외국주식예탁증권으로 전환하거나 외국주식예탁증권을 외국주권으로 전환하여 외국주식예탁증권의 수량이 변경되는 경우에는 변경상장의 신청 대상에서 제외한다.",
+   "option": {
+    "alias": "listing-56-2"
+   }
+  },
+  {
+   "id": "listing-56-3",
+   "type": "normal",
+   "content": "③ 외국주권등의 종목명이 바뀌어 변경상장을 신청하는 자가 외국채무증권을 이미 상장하고 있는 경우에 이에 대한 변경상장 신청은 외국주권등의 변경상장신청서에 그 외국채무증권의 바뀐 사항을 적는 것으로 갈음할 수 있다.",
+   "option": {
+    "alias": "listing-56-3"
+   }
+  },
+  {
+   "id": "listing-57",
+   "type": "heading2",
+   "content": "제57조(관리종목지정)",
+   "option": {
+    "alias": "listing-57"
+   }
+  },
+  {
+   "id": "listing-57-1",
+   "type": "normal",
+   "content": "① 외국주권등의 관리종목지정에는 보통주권의 관리종목지정에 관한 제47조를 준용한다. 다만, 그 적용 방법은 다음 각 호에 따른다. <small>&lt;개정 2016. 6. 8., 2019. 8. 28., 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-57-1"
+   }
+  },
+  {
+   "id": "listing-57-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제47조제1항제1호의 정기보고서 미제출 사유: 사업보고서, 반기보고서, 분기보고서의 제출 기준과 방법에 관하여는 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제165조\">제165조</a>의 외국법인등에 대한 특례를 적용한다.</span>",
+   "option": {
+    "alias": "listing-57-1-1"
+   }
+  },
+  {
+   "id": "listing-57-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제47조제1항제2호의 감사인 의견 미달 사유: 연결재무제표를 기준으로 적용한다. 다만, 외국주권등 상장법인이 한국채택 국제회계기준에 따라 재무제표를 작성한 경우에는 개별재무제표 또는 연결재무제표를 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-57-1-2"
+   }
+  },
+  {
+   "id": "listing-57-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제47조제1항제3호의 자본잠식 사유: 다음 각 목의 적용 방법에 따른다.</span>",
+   "option": {
+    "alias": "listing-57-1-3"
+   }
+  },
+  {
+   "id": "listing-57-1-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 연결재무제표를 기준으로 적용한다. 다만, 외국주권등 상장법인이 종속회사가 없는 법인으로서 한국채택 국제회계기준에 따라 재무제표를 작성한 경우에는 개별재무제표를 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-57-1-3-ga"
+   }
+  },
+  {
+   "id": "listing-57-1-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 무액면주식을 발행한 외국기업에 대하여 자본금을 기준으로 자본잠식 여부를 판단할 수 없는 경우에는 해당 사유를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-57-1-3-na"
+   }
+  },
+  {
+   "id": "listing-57-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제47조제1항제4호의 주식분산 미달 사유: 다음 각 목의 적용 방법에 따른다.</span>",
+   "option": {
+    "alias": "listing-57-1-4"
+   }
+  },
+  {
+   "id": "listing-57-1-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 일반주주 수, 일반주주 소유주식 수, 유동주식수는 국내에 예탁된 주식 수와 소유자명세(전자증권법에 따른 소유자명세를 말한다. 이하 같다)를 기준으로 산정한다.</span>",
+   "option": {
+    "alias": "listing-57-1-4-ga"
+   }
+  },
+  {
+   "id": "listing-57-1-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 해외증권시장에 외국주권등을 상장한 법인에 대하여는 해당 사유를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-57-1-4-na"
+   }
+  },
+  {
+   "id": "listing-57-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 제47조제1항제5호의 거래량 미달 사유: 일반주주 수, 일반주주 소유주식 수, 유동주식수는 국내에 예탁된 주식 수와 예탁결제원이 작성한 실질소유자명세를 기준으로 산정한다.</span>",
+   "option": {
+    "alias": "listing-57-1-5"
+   }
+  },
+  {
+   "id": "listing-57-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 제47조제1항제7호의 매출액 미달 사유: 연결재무제표를 기준으로 해당 요건을 적용한다. 다만, 외국주권등 상장법인이 외국지주회사가 아닌 법인으로서 한국채택 국제회계기준에 따라 재무제표를 작성한 경우에는 개별재무제표를 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-57-1-6"
+   }
+  },
+  {
+   "id": "listing-57-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 삭제 <small>&lt;2022. 12. 7.&gt;</small></span>",
+   "option": {
+    "alias": "listing-57-1-7"
+   }
+  },
+  {
+   "id": "listing-57-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 제47조제1항제9호의 시가총액 미달 사유: 다음 각 목의 적용 방법에 따른다.</span>",
+   "option": {
+    "alias": "listing-57-1-8"
+   }
+  },
+  {
+   "id": "listing-57-1-8-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 외국주식예탁증권을 상장한 법인의 경우에는 상장된 외국주식예탁증권의 수를 기준으로 상장시가총액을 산정한다.</span>",
+   "option": {
+    "alias": "listing-57-1-8-ga"
+   }
+  },
+  {
+   "id": "listing-57-1-8-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 해외증권시장에 외국주권등을 상장한 법인에 대하여는 해당 사유를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-57-1-8-na"
+   }
+  },
+  {
+   "id": "listing-57-1-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 제47조제1항제10호의 파산신청 사유와 같은 항 제11호의 회생절차개시신청 사유: 본국의 법령에 따라 회생절차나 파산절차에 상응하는 신청을 한 경우에 적용한다.</span>",
+   "option": {
+    "alias": "listing-57-1-9"
+   }
+  },
+  {
+   "id": "listing-57-2",
+   "type": "normal",
+   "content": "② 거래소는 제1항 외에 외국주권등 상장법인이 다음 각 호의 어느 하나에 해당하는 경우에는 해당 외국주권등을 관리종목으로 지정한다. 이 경우 사업보고서 등으로 관리종목지정사유가 해소된 사실이 확인된 경우에는 지체 없이 관리종목지정을 해제한다. <small>&lt;개정 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-57-2"
+   }
+  },
+  {
+   "id": "listing-57-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 외국주권등 상장법인이 제11조제3항을 위반하여 다른 종류의 회계처리기준으로 변경한 경우. 다만, 제11조제2항 각 호의 회계처리기준으로 변경한 경우는 제외한다.</span>",
+   "option": {
+    "alias": "listing-57-2-1"
+   }
+  },
+  {
+   "id": "listing-57-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제15조를 위반하여 감사인을 선임, 변경 또는 해임한 사실과 제79조제6항을 위반한 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-57-2-2"
+   }
+  },
+  {
+   "id": "listing-58",
+   "type": "heading2",
+   "content": "제58조(상장폐지)",
+   "option": {
+    "alias": "listing-58"
+   }
+  },
+  {
+   "id": "listing-58-1",
+   "type": "normal",
+   "content": "① 외국주권등의 상장폐지에는 보통주권의 상장폐지에 관한 제48조와 상장적격성 실질심사에 관한 제49조를 준용한다. 다만, 그 적용 방법은 다음 각 호에 따른다. <small>&lt;개정 2014. 6. 18., 2016. 6. 8., 2019. 8. 28., 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-58-1"
+   }
+  },
+  {
+   "id": "listing-58-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제48조제1항제1호의 정기보고서 미제출 사유: 사업보고서, 반기보고서, 분기보고서의 제출 기준과 방법에 관하여는 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제165조\">제165조</a>의 외국법인등에 대한 특례를 적용한다.</span>",
+   "option": {
+    "alias": "listing-58-1-1"
+   }
+  },
+  {
+   "id": "listing-58-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제48조제1항제2호의 감사인 의견 미달 사유: 연결재무제표를 기준으로 적용한다. 다만, 외국주권등 상장법인이 한국채택 국제회계기준에 따라 재무제표를 작성한 경우에는 개별재무제표 또는 연결재무제표를 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-58-1-2"
+   }
+  },
+  {
+   "id": "listing-58-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제48조제1항제3호 및 같은 조 제2항제1호의 자본잠식 사유: 다음 각 목의 적용 방법에 따른다.</span>",
+   "option": {
+    "alias": "listing-58-1-3"
+   }
+  },
+  {
+   "id": "listing-58-1-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 연결재무제표를 기준으로 적용한다. 다만, 외국주권등 상장법인이 종속회사가 없는 법인으로서 한국채택 국제회계기준에 따라 재무제표를 작성한 경우에는 개별재무제표를 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-58-1-3-ga"
+   }
+  },
+  {
+   "id": "listing-58-1-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 무액면주식을 발행한 외국기업에 대하여 자본금을 기준으로 자본잠식 여부를 판단할 수 없는 경우에는 해당 사유를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-58-1-3-na"
+   }
+  },
+  {
+   "id": "listing-58-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제48조제1항제4호의 주식분산 미달 사유: 일반주주 수, 일반주주 소유주식 수, 유동주식수는 국내에 예탁된 주식 수와 소유자명세를 기준으로 산정한다.</span>",
+   "option": {
+    "alias": "listing-58-1-4"
+   }
+  },
+  {
+   "id": "listing-58-1-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 삭제 <small>&lt;2016. 6. 8.&gt;</small></span>",
+   "option": {
+    "alias": "listing-58-1-4-ga"
+   }
+  },
+  {
+   "id": "listing-58-1-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 삭제 <small>&lt;2016. 6. 8.&gt;</small></span>",
+   "option": {
+    "alias": "listing-58-1-4-na"
+   }
+  },
+  {
+   "id": "listing-58-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 제48조제1항제5호의 거래량 미달 사유: 일반주주 수, 일반주주 소유주식 수, 유동주식수는 국내에 예탁된 주식 수와 소유자명세를 기준으로 산정한다.</span>",
+   "option": {
+    "alias": "listing-58-1-5"
+   }
+  },
+  {
+   "id": "listing-58-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 삭제 <small>&lt;2022. 12. 7.&gt;</small></span>",
+   "option": {
+    "alias": "listing-58-1-6"
+   }
+  },
+  {
+   "id": "listing-58-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 삭제 <small>&lt;2022. 12. 7.&gt;</small></span>",
+   "option": {
+    "alias": "listing-58-1-7"
+   }
+  },
+  {
+   "id": "listing-58-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 제48조제1항제9호의 시가총액 미달 사유: 외국주식예탁증권을 상장한 법인의 경우에는 상장된 외국주식예탁증권의 수를 기준으로 상장시가총액을 산정한다.</span>",
+   "option": {
+    "alias": "listing-58-1-8"
+   }
+  },
+  {
+   "id": "listing-58-1-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 제48조제1항제10호의 해산 사유와 같은 조 제2항제3호의 회생절차개시신청 기각 등의 사유: 본국의 법령에 따른 해산 사유와 회생절차를 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-58-1-9"
+   }
+  },
+  {
+   "id": "listing-58-1-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">10. 제48조제2항제2호의 매출액 미달 사유: 연결재무제표를 기준으로 해당 요건을 적용한다. 다만, 외국주권등 상장법인이 외국지주회사가 아닌 법인으로서 한국채택 국제회계기준에 따라 재무제표를 작성한 경우에는 개별재무제표를 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-58-1-10"
+   }
+  },
+  {
+   "id": "listing-58-1-11",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">11. 제48조제2항제6호다목의 국내회계기준 위반 사유: 본국의 법령(외국지주회사의 경우에는 주요 자회사 소재지의 법령을 포함한다)에 따른 회계처리기준과 감독기관의 조치 등을 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-58-1-11"
+   }
+  },
+  {
+   "id": "listing-58-2",
+   "type": "normal",
+   "content": "② 거래소는 제1항 외에 외국주권등 상장법인이 다음 각 호의 어느 하나에 해당하는 경우에는 해당 외국주권등을 상장폐지한다. 다만, 제2호에 해당하는 경우에는 제49조를 준용하여 상장적격성 실질심사를 실시한 결과 기업의 계속성, 경영의 투명성, 그 밖에 공익 실현과 투자자 보호 등을 종합적으로 고려하여 필요하다고 인정하는 경우에 해당 외국주권등을 상장폐지한다. <small>&lt;개정 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-58-2"
+   }
+  },
+  {
+   "id": "listing-58-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 회계처리기준 변경 제한 위반으로 제57조제2항제1호에 따라 관리종목으로 지정된 상태에서 관리종목지정일 이후 최초로 도래하는 사업보고서 또는 반기보고서의 법정 제출기한까지 제11조제3항에 맞게 회계처리기준을 변경하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-58-2-1"
+   }
+  },
+  {
+   "id": "listing-58-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제57조제2항제2호에 따라 관리종목으로 지정된 상태에서 관리종목지정일 이후 최초로 도래하는 사업보고서 또는 반기보고서의 법정 제출기한까지 해당 관리종목 지정 사유를 해소하지 못한 경우</span>",
+   "option": {
+    "alias": "listing-58-2-2"
+   }
+  },
+  {
+   "id": "listing-58-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 외국주식예탁증권의 상장 증권 수가 10만 증권 미만인 경우. 이 경우 상장 증권의 수는 외국주권이 외국주식예탁증권으로 전환되거나 외국주식예탁증권이 외국주권으로 전환되어 늘어나거나 줄어든 외국주식예탁증권의 수를 반영하여 산정한다.</span>",
+   "option": {
+    "alias": "listing-58-2-3"
+   }
+  },
+  {
+   "id": "listing-58-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 해외증권시장에 외국주권등을 상장한 외국주권등 상장법인이 그 해외증권시장의 상장폐지 사유에 해당하는 경우. 다만, 국내투자자에게 미치는 영향을 고려하여 외국주권등의 상장을 유지하는 것이 필요하다고 거래소가 인정하는 경우에는 그러지 아니한다.</span>",
+   "option": {
+    "alias": "listing-58-2-4"
+   }
+  },
+  {
+   "id": "listing-59",
+   "type": "heading2",
+   "content": "제59조(관리종목지정과 상장폐지의 특례 등)",
+   "option": {
+    "alias": "listing-59"
+   }
+  },
+  {
+   "id": "listing-59-t0",
+   "type": "normal",
+   "content": "보통주권의 관리종목지정·상장폐지 특례에 관한 제50조제2항과 상장폐지 유예에 관한 제51조는 외국주권등에 준용한다."
+  }
+ ]
+}

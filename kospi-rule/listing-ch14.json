@@ -1,0 +1,198 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch14",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제4편 “집합투자증권”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch14"
+   }
+  },
+  {
+   "id": "listing-106",
+   "type": "heading2",
+   "content": "제106조(신규상장)",
+   "option": {
+    "alias": "listing-106"
+   }
+  },
+  {
+   "id": "listing-106-1",
+   "type": "normal",
+   "content": "① 수익증권의 신규상장신청인은 수익증권별로 세칙으로 정하는 신규상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-106-1"
+   }
+  },
+  {
+   "id": "listing-106-2",
+   "type": "normal",
+   "content": "② 수익증권을 신규상장하려면 다음 각 호의 심사요건을 모두 충족해야 한다. 다만, 한국주택금융공사의 수익증권, 그 밖에 거래소가 필요하다고 인정하여 세칙으로 정하는 수익증권은 그러지 아니한다. <small>&lt;개정 2015. 11. 4.&gt;</small>",
+   "option": {
+    "alias": "listing-106-2"
+   }
+  },
+  {
+   "id": "listing-106-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신탁의 원본액이 3억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-106-2-1"
+   }
+  },
+  {
+   "id": "listing-106-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 수익증권이 모집·매출로 발행되었을 것</span>",
+   "option": {
+    "alias": "listing-106-2-2"
+   }
+  },
+  {
+   "id": "listing-106-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 수익증권의 1좌당 원본액이 500원 이상일 것</span>",
+   "option": {
+    "alias": "listing-106-2-3"
+   }
+  },
+  {
+   "id": "listing-106-3",
+   "type": "normal",
+   "content": "③ 제2항에도 불구하고 거래소는 수익증권을 상장하는 것이 공익 실현과 투자자 보호에 적합하지 않다고 인정하는 경우에는 상장을 거부할 수 있다.",
+   "option": {
+    "alias": "listing-106-3"
+   }
+  },
+  {
+   "id": "listing-107",
+   "type": "heading2",
+   "content": "제107조(추가상장)",
+   "option": {
+    "alias": "listing-107"
+   }
+  },
+  {
+   "id": "listing-107-1",
+   "type": "normal",
+   "content": "① 수익증권 상장법인이 이미 상장되어 있는 것과 같은 종목의 수익증권을 새로이 발행하여 이를 상장하려면 세칙으로 정하는 추가상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-107-1"
+   }
+  },
+  {
+   "id": "listing-107-2",
+   "type": "normal",
+   "content": "② 제1항의 추가상장 신청은 해당 증권 발행의 효력이 생긴 후에 지체 없이 해야 한다.",
+   "option": {
+    "alias": "listing-107-2"
+   }
+  },
+  {
+   "id": "listing-108",
+   "type": "heading2",
+   "content": "제108조(변경상장)",
+   "option": {
+    "alias": "listing-108"
+   }
+  },
+  {
+   "id": "listing-108-1",
+   "type": "normal",
+   "content": "① 수익증권 상장법인이 해당 수익증권의 종목명, 수량 또는 신탁원본액을 변경하였을 경우에는 세칙으로 정하는 변경상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-108-1"
+   }
+  },
+  {
+   "id": "listing-108-2",
+   "type": "normal",
+   "content": "② 제1항의 변경상장 신청은 해당 변경사유의 효력이 생긴 후에 지체 없이 해야 한다.",
+   "option": {
+    "alias": "listing-108-2"
+   }
+  },
+  {
+   "id": "listing-109",
+   "type": "heading2",
+   "content": "제109조(상장폐지)",
+   "option": {
+    "alias": "listing-109"
+   }
+  },
+  {
+   "id": "listing-109-t0",
+   "type": "normal",
+   "content": "거래소는 수익증권이 다음 각 호의 어느 하나에 해당하는 경우에는 해당 수익증권을 상장폐지한다."
+  },
+  {
+   "id": "listing-109-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신탁의 원본액이 3억원 미만이 되어 시장성이 상실되었다고 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-109-0-1"
+   }
+  },
+  {
+   "id": "listing-109-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 수익증권의 신탁계약기간이 만료되거나 중도에 전액 환매 등이 된 경우</span>",
+   "option": {
+    "alias": "listing-109-0-2"
+   }
+  },
+  {
+   "id": "listing-109-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 그 밖에 공익 실현과 투자자 보호를 위하여 수익증권의 상장폐지가 필요하다고 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-109-0-3"
+   }
+  },
+  {
+   "id": "listing-110",
+   "type": "heading2",
+   "content": "제110조(신고의무 등)",
+   "option": {
+    "alias": "listing-110"
+   }
+  },
+  {
+   "id": "listing-110-1",
+   "type": "normal",
+   "content": "① 수익증권 상장법인은 거래소가 상장관리에 필요하다고 인정하여 세칙으로 정하는 사유가 발생한 경우에는 그 내용을 지체 없이 거래소에 신고해야 한다.",
+   "option": {
+    "alias": "listing-110-1"
+   }
+  },
+  {
+   "id": "listing-110-2",
+   "type": "normal",
+   "content": "② 수익증권 상장법인은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>에 따른 영업보고서와 결산서류를 법정 제출기한까지 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-110-2"
+   }
+  },
+  {
+   "id": "listing-110-3",
+   "type": "normal",
+   "content": "③ 수익증권 상장법인은 신탁회계기간 종료일의 15일 전까지 수익증권의 이익금분배에 관한 사항을 거래소에 신고하여야 한다. 다만, 수익증권의 신탁기간 만료의 경우는 그러지 아니한다.",
+   "option": {
+    "alias": "listing-110-3"
+   }
+  },
+  {
+   "id": "listing-111",
+   "type": "heading2",
+   "content": "제111조(채무증권형 수익증권의 특례)",
+   "option": {
+    "alias": "listing-111"
+   }
+  },
+  {
+   "id": "listing-111-t0",
+   "type": "normal",
+   "content": "수익증권 중 이익금의 분배 방법, 투자원본의 보장 여부 등이 채무증권과 유사한 수익증권은 이 규정에서 달리 정하는 경우를 제외하고는 제3편의 채무증권에 관한 규정을 적용한다."
+  }
+ ]
+}

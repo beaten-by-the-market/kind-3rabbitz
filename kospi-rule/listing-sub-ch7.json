@@ -1,0 +1,471 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-sub-ch7",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정 시행세칙(2027년 1월 1일 시행, 규정 제2533호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-listing-sub-ch7"
+   }
+  },
+  {
+   "id": "listing-sub-128",
+   "type": "heading2",
+   "content": "제128조(상장수수료와 연부과금)",
+   "option": {
+    "alias": "listing-sub-128"
+   }
+  },
+  {
+   "id": "listing-sub-128-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-158\">제158조</a>제2항에 따라 상장수수료 및 연부과금과 관련한 수수료율, 산출·납부방법, 면제범위, 그 밖에 필요한 사항은 별표 10에서 정한다."
+  },
+  {
+   "id": "listing-sub-129",
+   "type": "heading2",
+   "content": "제129조(의무보유 주식등의 처분등&lt;개정 2019. 9. 10.&gt;)",
+   "option": {
+    "alias": "listing-sub-129"
+   }
+  },
+  {
+   "id": "listing-sub-129-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-159\">제159조</a> 전단에서 \"세칙으로 정하는 경우\"란 다음 각 호를 말한다. <small>&lt;개정 2014. 6. 25., 2019. 9. 10., 2020. 12. 18., 2021. 5. 13., 2023. 7. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-129-1"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 다음 각 목의 어느 하나에 해당하는 경우로서 실물증권의 인출이 필요한 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-1-1"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 합병, 분할, 분할합병, 액면분할, 액면병합 등에 따라 신주권을 교부받기 위한 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-1-1-ga"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 전환사채권, 신주인수권부사채권 등의 권리행사를 위한 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-1-1-na"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 전환사채권, 신주인수권부사채권 등의 상환을 위한 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-1-1-da"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 삭제 <small>&lt;2019. 9. 10.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-129-1-2"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 삭제 <small>&lt;2019. 9. 10.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-129-1-3"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제21조제3항제3호부터 제18호까지 및 같은 항 제20호·제21호에 해당하는 금융기관에 대하여 다음 각 목의 어느 하나에 해당하는 목적으로 질권을 설정하기 위한 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-1-4"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 해당 주식등을 발행한 법인(기업인수목적회사주권은 제외한다)의 경영에 필요한 자금 마련을 위한 대출</span>",
+   "option": {
+    "alias": "listing-sub-129-1-4-ga"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 해당 주식등을 발행한 법인의 유상증자(일반공모증자 또는 제3자 배정 방식의 증자는 제외한다)에 참여하기 위하여 납입자금 마련을 위한 대출</span>",
+   "option": {
+    "alias": "listing-sub-129-1-4-na"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 제4호에 따라 설정된 질권을 변경하거나 해지하기 위한 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-1-5"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-5_2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5의2. 최대주주가 사모집합투자기구(그에 상응하는 외국법인을 포함한다)인 상장법인이 최대주주 변경을 하기 위하여 사모집합투자기구가 소유하는 주식등을 매각하려는 경우. 다만, 변경 후 최대주주등이 소유하는 해당 상장법인의 주식등을 최대주주 변경일부터 6개월간 의무보유 하는 경우로 한정하고, 해당 최대주주 변경이 공익 실현과 투자자 보호 측면에서 부적절 하다고 거래소가 인정하는 경우에는 인출을 제한할 수 있다.</span>",
+   "option": {
+    "alias": "listing-sub-129-1-5_2"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 상장신청인이 물적분할로 설립된 경우로서 상장신청인의 모회사(상법 제342조의2제1항에 따른 모회사를 말한다. 이하 이 목에서 같다) 주주 보호를 위하여 모회사의 주주가 주식등을 취득하는 것으로 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-1-6"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 회사의 경영상 필요에 따라 기업구조 변경을 하기 위한 경우로서 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-1-7"
+   }
+  },
+  {
+   "id": "listing-sub-129-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 그 밖에 법령상 의무 이행 등을 위하여 주식등의 처분등이 불가피하다고 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-1-8"
+   }
+  },
+  {
+   "id": "listing-sub-129-2",
+   "type": "normal",
+   "content": "② 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-159\">제159조</a> 후단에서 세칙으로 정하는 경우란 다음 각 호를 말한다. <small>&lt;신설 2022. 12. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-129-2"
+   }
+  },
+  {
+   "id": "listing-sub-129-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제1항제6호의 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-2-1"
+   }
+  },
+  {
+   "id": "listing-sub-129-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 그 밖에 의무보유 면제가 필요하다고 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-129-2-2"
+   }
+  },
+  {
+   "id": "listing-sub-130",
+   "type": "heading2",
+   "content": "제130조(상장주권의 액면액&lt;개정 2019. 9. 10.&gt;)",
+   "option": {
+    "alias": "listing-sub-130"
+   }
+  },
+  {
+   "id": "listing-sub-130-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-162\">제162조</a>에 따라 1주의 액면금액은 다음 각 호와 같다. 다만, 외국보통주권의 경우에는 그러지 않을 수 있다."
+  },
+  {
+   "id": "listing-sub-130-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 1주의 금액이 5천원 이하인 주권을 발행하는 경우: 100원, 200원, 500원, 1,000원, 2,500원, 5,000원</span>",
+   "option": {
+    "alias": "listing-sub-130-0-1"
+   }
+  },
+  {
+   "id": "listing-sub-130-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 1주의 금액이 5천원을 초과하는 주권을 발행하는 경우: 1만원의 배수에 해당하는 금액</span>",
+   "option": {
+    "alias": "listing-sub-130-0-2"
+   }
+  },
+  {
+   "id": "listing-sub-130-t3",
+   "type": "normal",
+   "content": "[전문개정 2014. 6. 25.]"
+  },
+  {
+   "id": "listing-sub-131",
+   "type": "heading2",
+   "content": "제131조(합병 등과 관련한 변경상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-131"
+   }
+  },
+  {
+   "id": "listing-sub-131-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-163\">제163조</a>제2항 각 호 외의 부분에 따른 변경상장신청서는 별지 제33호 서식을 말하며, 첨부서류는 다음 각 호와 같다. <small>&lt;개정 2014. 6. 25., 2014. 9. 2., 2019. 9. 10.&gt;</small>"
+  },
+  {
+   "id": "listing-sub-131-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 주식워런트증권, 상장지수증권 또는 채무증권의 발행등록사실확인서</span>",
+   "option": {
+    "alias": "listing-sub-131-0-1"
+   }
+  },
+  {
+   "id": "listing-sub-131-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 법인등기부등본</span>",
+   "option": {
+    "alias": "listing-sub-131-0-2"
+   }
+  },
+  {
+   "id": "listing-sub-131-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 합병 등과 관련된 다음 각 목의 서류</span>",
+   "option": {
+    "alias": "listing-sub-131-0-3"
+   }
+  },
+  {
+   "id": "listing-sub-131-0-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 합병의 경우 합병계약서 사본</span>",
+   "option": {
+    "alias": "listing-sub-131-0-3-ga"
+   }
+  },
+  {
+   "id": "listing-sub-131-0-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 분할의 경우 분할을 결의한 주주총회 또는 이사회의사록 사본</span>",
+   "option": {
+    "alias": "listing-sub-131-0-3-na"
+   }
+  },
+  {
+   "id": "listing-sub-131-0-3-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 자산·부채 이전의 경우 해당 자산·부채 이전에 관한 계약서 사본</span>",
+   "option": {
+    "alias": "listing-sub-131-0-3-da"
+   }
+  },
+  {
+   "id": "listing-sub-131-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 그 밖에 거래소가 상장심사에 필요하다고 인정하는 서류</span>",
+   "option": {
+    "alias": "listing-sub-131-0-4"
+   }
+  },
+  {
+   "id": "listing-sub-132",
+   "type": "heading2",
+   "content": "제132조(업종분류 기준)",
+   "option": {
+    "alias": "listing-sub-132"
+   }
+  },
+  {
+   "id": "listing-sub-132-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-166\">제166조</a>에 따라 거래소는 시세정보 등의 공표를 위하여 주권상장법인의 업종을 분류할 수 있다. 이 경우 업종은 「통계법」에 따라 통계청장이 고시하는 한국표준산업분류(이하 \"한국표준산업분류\"라 한다)를 기준으로 별표 11에서 정하는 업종 및 코드분류표에 따라 대분류, 중분류 및 소분류로 분류하고 업종코드를 부여한다.",
+   "option": {
+    "alias": "listing-sub-132-1"
+   }
+  },
+  {
+   "id": "listing-sub-132-2",
+   "type": "normal",
+   "content": "② 제1항의 업종분류는 다음 각 호의 방법으로 한다. <small>&lt;개정 2018. 12. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-132-2"
+   }
+  },
+  {
+   "id": "listing-sub-132-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 주권상장법인의 사업 종류가 2 이상인 경우에는 매출액 비율이 큰 사업의 업종으로 하고, 이의 적용이 곤란한 경우에는 종업원 수, 설비 등을 고려하여 분류한다.</span>",
+   "option": {
+    "alias": "listing-sub-132-2-1"
+   }
+  },
+  {
+   "id": "listing-sub-132-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 사업 내용이 불분명하여 업종분류가 곤란한 경우에는 유사산업의 기타 업종으로 분류한다.</span>",
+   "option": {
+    "alias": "listing-sub-132-2-2"
+   }
+  },
+  {
+   "id": "listing-sub-132-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제조업 또는 도소매업의 분류에 관한 한국표준산업분류 기준에도 불구하고 도소매업으로 분류하는 것이 적절치 않다고 거래소가 인정하는 경우 해당 제품의 제조업으로 분류할 수 있다.</span>",
+   "option": {
+    "alias": "listing-sub-132-2-3"
+   }
+  },
+  {
+   "id": "listing-sub-132-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 지주회사의 경우 한국표준산업분류에 따라 분류하되, 특정 산업부문의 매출액이 연결재무제표상 50% 이상인 경우에는 해당 산업의 업종으로 분류한다. 이 경우 지주회사는 업종분류와 관련한 경영계획 등 자료를 제출할 수 있으며, 거래소는 공익실현 및 투자자 보호 등을 종합적으로 고려하여 업종을 분류할 수 있다.</span>",
+   "option": {
+    "alias": "listing-sub-132-2-4"
+   }
+  },
+  {
+   "id": "listing-sub-132-3",
+   "type": "normal",
+   "content": "③ 업종변경은 해당 주권상장법인이 다음 각 호의 어느 하나에 해당되는 경우에 한다. 다만, 해당 주권상장법인의 업력, 향후 영업전망, 연결재무제표 등을 고려하여 업종변경을 하는 것이 필요하지 않다고 거래소가 인정하는 경우에는 업종변경을 하지 않으며 같은 중분류 내에서의 소분류 변경은 하지 않을 수 있다. <small>&lt;개정 2015. 7. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-132-3"
+   }
+  },
+  {
+   "id": "listing-sub-132-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 한국표준산업분류의 개정에 따라 업종분류의 변경이 필요한 경우</span>",
+   "option": {
+    "alias": "listing-sub-132-3-1"
+   }
+  },
+  {
+   "id": "listing-sub-132-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 합병, 분할, 분할합병 또는 영업의 양도·양수 등으로 주된 사업내용이 변경된 경우</span>",
+   "option": {
+    "alias": "listing-sub-132-3-2"
+   }
+  },
+  {
+   "id": "listing-sub-132-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 주요제품의 매출액 비율 순위가 최근 2사업연도 계속하여 변동이 있고, 앞으로도 분류되어 있는 업종으로서의 신장이 기대될 수 없는 경우</span>",
+   "option": {
+    "alias": "listing-sub-132-3-3"
+   }
+  },
+  {
+   "id": "listing-sub-132-3-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 법률의 규정 및 주주총회에서 행한 결의에 따라 업종이 전환된 경우</span>",
+   "option": {
+    "alias": "listing-sub-132-3-4"
+   }
+  },
+  {
+   "id": "listing-sub-132-3-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 지주회사로 전환되거나 지주회사에 해당하지 않게 된 경우</span>",
+   "option": {
+    "alias": "listing-sub-132-3-5"
+   }
+  },
+  {
+   "id": "listing-sub-132-3-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 그 밖에 업종의 변경이 필요하다고 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-132-3-6"
+   }
+  },
+  {
+   "id": "listing-sub-132-4",
+   "type": "normal",
+   "content": "④ 제3항에 따른 업종변경의 시기는 다음 각 호와 같다.",
+   "option": {
+    "alias": "listing-sub-132-4"
+   }
+  },
+  {
+   "id": "listing-sub-132-4-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제3항제1호, 제4호 및 제6호의 경우: 해당 사실이 확인된 때</span>",
+   "option": {
+    "alias": "listing-sub-132-4-1"
+   }
+  },
+  {
+   "id": "listing-sub-132-4-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제3항제2호 및 제5호의 경우: 해당 사실의 확인을 위한 입증자료가 제출된 때</span>",
+   "option": {
+    "alias": "listing-sub-132-4-2"
+   }
+  },
+  {
+   "id": "listing-sub-132-4-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제3항제3호의 경우: 해당 주권상장법인의 결산일이 속한 달의 다음 달부터 5개월이 되는 달의 최초 매매거래일</span>",
+   "option": {
+    "alias": "listing-sub-132-4-3"
+   }
+  },
+  {
+   "id": "listing-sub-132-5",
+   "type": "normal",
+   "content": "⑤ 주권상장법인은 업종분류 심사에 필요한 자료를 사업보고서 제출 기한까지 거래소에 제출하여야 한다.",
+   "option": {
+    "alias": "listing-sub-132-5"
+   }
+  },
+  {
+   "id": "listing-sub-132-6",
+   "type": "normal",
+   "content": "⑥ 제4항 및 제5항에도 불구하고 거래소는 외국주권등 상장법인의 본국 법령에 따른 사업보고서 제출 기한을 고려하여 업종의 변경 시기와 심사 자료의 제출 기한을 변경할 수 있다.",
+   "option": {
+    "alias": "listing-sub-132-6"
+   }
+  },
+  {
+   "id": "listing-sub-133",
+   "type": "heading2",
+   "content": "제133조",
+   "option": {
+    "alias": "listing-sub-133"
+   }
+  },
+  {
+   "id": "listing-sub-133-t0",
+   "type": "normal",
+   "content": "삭제 <small>&lt;2015. 12. 16.&gt;</small>"
+  },
+  {
+   "id": "listing-sub-134",
+   "type": "heading2",
+   "content": "제134조(의견수렴)",
+   "option": {
+    "alias": "listing-sub-134"
+   }
+  },
+  {
+   "id": "listing-sub-134-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-166_2\">제166조의2</a>에 따른 의견수렴은 「내규관리규정」 제5조 및 「규제관리규정」 제6조에서 정하는 바에 따른다."
+  },
+  {
+   "id": "listing-sub-134-t1",
+   "type": "normal",
+   "content": "[본조신설 2020. 5. 7.]"
+  }
+ ]
+}

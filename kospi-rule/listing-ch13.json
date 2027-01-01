@@ -1,0 +1,284 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch13",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제4편 “집합투자증권”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch13"
+   }
+  },
+  {
+   "id": "listing-101",
+   "type": "heading2",
+   "content": "제101조(신규상장)",
+   "option": {
+    "alias": "listing-101"
+   }
+  },
+  {
+   "id": "listing-101-1",
+   "type": "normal",
+   "content": "① 투자회사주권의 신규상장신청인은 세칙으로 정하는 신규상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-101-1"
+   }
+  },
+  {
+   "id": "listing-101-2",
+   "type": "normal",
+   "content": "② 투자회사주권의 신규상장신청인이 상장예정일 전 1년 이내에 사모로 발행한 주식을 취득한 자는 그 주식을 발행일부터 1년간 의무보유해야 한다. 이 경우 신규상장신청인은 의무보유와 관련하여 세칙으로 정하는 첨부서류를 신규상장을 신청할 때에 거래소에 제출해야 한다. <small>&lt;개정 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-101-2"
+   }
+  },
+  {
+   "id": "listing-101-3",
+   "type": "normal",
+   "content": "③ 투자회사주권을 신규상장하려면 다음 각 호의 심사요건을 모두 충족해야 한다. <small>&lt;개정 2015. 11. 4.&gt;</small>",
+   "option": {
+    "alias": "listing-101-3"
+   }
+  },
+  {
+   "id": "listing-101-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 투자회사가 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제182조\">제182조</a>에 따라 금융위원회에 등록되어 있을 것</span>",
+   "option": {
+    "alias": "listing-101-3-1"
+   }
+  },
+  {
+   "id": "listing-101-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 상장신청일 현재 투자회사의 자본금이 50억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-101-3-2"
+   }
+  },
+  {
+   "id": "listing-101-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 투자회사가 모집·매출한 주식이 상장신청일 현재 보통주식총수의 100분의 25(「사회기반시설에 대한 민간투자법」 제41조의 사회기반시설투융자회사는 100분의 10으로 한다) 이상이고, 주주 수가 50명 이상일 것</span>",
+   "option": {
+    "alias": "listing-101-3-3"
+   }
+  },
+  {
+   "id": "listing-101-3-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 투자회사의 경영에 중대한 영향을 미치는 소송 등의 분쟁사건이 없을 것</span>",
+   "option": {
+    "alias": "listing-101-3-4"
+   }
+  },
+  {
+   "id": "listing-101-3-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 주식의 양도에 제한이 없을 것. 다만, 법령·정관 등에 따라 주식의 양도가 제한되는 경우로서 그 제한이 유가증권시장의 매매거래를 해치지 않는다고 거래소가 인정하는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-101-3-5"
+   }
+  },
+  {
+   "id": "listing-101-4",
+   "type": "normal",
+   "content": "④ 제3항에도 불구하고 거래소는 투자회사 주권을 상장하는 것이 공익 실현과 투자자 보호에 적합하지 않다고 인정하는 경우에는 상장을 거부할 수 있다.",
+   "option": {
+    "alias": "listing-101-4"
+   }
+  },
+  {
+   "id": "listing-101-5",
+   "type": "normal",
+   "content": "⑤ 투자회사주권의 신규상장신청인은 신규상장을 신청하기 전에 거래소와 상장 절차, 상장 시기 등을 협의해야 한다.",
+   "option": {
+    "alias": "listing-101-5"
+   }
+  },
+  {
+   "id": "listing-101-6",
+   "type": "normal",
+   "content": "⑥ 투자회사주권의 신규상장에는 증권의 상장 승인 및 유예에 관한 제24조를 준용한다.",
+   "option": {
+    "alias": "listing-101-6"
+   }
+  },
+  {
+   "id": "listing-102",
+   "type": "heading2",
+   "content": "제102조(추가상장)",
+   "option": {
+    "alias": "listing-102"
+   }
+  },
+  {
+   "id": "listing-102-1",
+   "type": "normal",
+   "content": "① 투자회사주권 상장법인이 이미 상장되어 있는 것과 같은 종목의 투자회사주권을 새로이 발행하여 이를 상장하려면 세칙으로 정하는 추가상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-102-1"
+   }
+  },
+  {
+   "id": "listing-102-2",
+   "type": "normal",
+   "content": "② 제1항의 추가상장 신청은 해당 신주 발행의 효력이 생긴 후에 지체 없이 해야 한다.",
+   "option": {
+    "alias": "listing-102-2"
+   }
+  },
+  {
+   "id": "listing-103",
+   "type": "heading2",
+   "content": "제103조(변경상장)",
+   "option": {
+    "alias": "listing-103"
+   }
+  },
+  {
+   "id": "listing-103-1",
+   "type": "normal",
+   "content": "① 투자회사주권 상장법인이 해당 주권의 종목명, 수량 등을 변경한 경우에는 세칙으로 정하는 변경상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-103-1"
+   }
+  },
+  {
+   "id": "listing-103-2",
+   "type": "normal",
+   "content": "② 제1항의 변경상장 신청은 해당 변경사유의 효력이 생긴 후에 지체 없이 해야 한다.",
+   "option": {
+    "alias": "listing-103-2"
+   }
+  },
+  {
+   "id": "listing-104",
+   "type": "heading2",
+   "content": "제104조(상장폐지)",
+   "option": {
+    "alias": "listing-104"
+   }
+  },
+  {
+   "id": "listing-104-1",
+   "type": "normal",
+   "content": "① 거래소는 투자회사주권 상장법인이 다음 각 호의 어느 하나에 해당하는 경우에는 해당 투자회사주권을 상장폐지한다.",
+   "option": {
+    "alias": "listing-104-1"
+   }
+  },
+  {
+   "id": "listing-104-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>에 따른 결산서류 또는 매분기의 영업보고서를 거래소에 제출하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-104-1-1"
+   }
+  },
+  {
+   "id": "listing-104-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 업무의 전부가 정지되었거나 이에 준하는 상태의 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-104-1-2"
+   }
+  },
+  {
+   "id": "listing-104-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제202조\">제202조</a>의 해산 사유가 발생한 경우</span>",
+   "option": {
+    "alias": "listing-104-1-3"
+   }
+  },
+  {
+   "id": "listing-104-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 고의, 중과실 또는 상습적으로 신고의무를 위반한 경우</span>",
+   "option": {
+    "alias": "listing-104-1-4"
+   }
+  },
+  {
+   "id": "listing-104-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 그 밖에 공익 실현과 투자자 보호를 위하여 상장폐지가 필요하다고 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-104-1-5"
+   }
+  },
+  {
+   "id": "listing-104-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 투자회사주권 상장법인이 제1항제1호 또는 제2호에 해당하는 경우 거래소는 1개월간 상장폐지를 유예할 수 있다. 이 경우 상장폐지 유예기간의 산정 기산일은 다음 각 호와 같다.",
+   "option": {
+    "alias": "listing-104-2"
+   }
+  },
+  {
+   "id": "listing-104-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제1항제1호의 경우 영업보고서나 결산서류의 제출 마감일 다음 날</span>",
+   "option": {
+    "alias": "listing-104-2-1"
+   }
+  },
+  {
+   "id": "listing-104-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제1항제2호의 경우 해당 업무정지 등의 발생을 확인한 날</span>",
+   "option": {
+    "alias": "listing-104-2-2"
+   }
+  },
+  {
+   "id": "listing-105",
+   "type": "heading2",
+   "content": "제105조(신고의무 등)",
+   "option": {
+    "alias": "listing-105"
+   }
+  },
+  {
+   "id": "listing-105-1",
+   "type": "normal",
+   "content": "① 투자회사주권 상장법인은 거래소가 상장관리에 필요하다고 인정하여 세칙으로 정하는 사유가 발생한 경우에는 그 내용을 지체 없이 거래소에 신고해야 한다.",
+   "option": {
+    "alias": "listing-105-1"
+   }
+  },
+  {
+   "id": "listing-105-2",
+   "type": "normal",
+   "content": "② 투자회사주권 상장법인은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제242조\">제242조</a>에 따른 이익금 분배와 관련하여 세칙으로 정하는 사유가 발생한 경우에는 거래소에 문서로 신고하여야 한다. 다만, 투자회사가 존립기간만료로 해산하는 경우에는 그러하지 아니하다. <small>&lt;개정 2015. 11. 4.&gt;</small>",
+   "option": {
+    "alias": "listing-105-2"
+   }
+  },
+  {
+   "id": "listing-105-3",
+   "type": "normal",
+   "content": "③ 투자회사주권 상장법인은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>에 따른 영업보고서와 결산서류를 법정 제출기한까지 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-105-3"
+   }
+  },
+  {
+   "id": "listing-105-4",
+   "type": "normal",
+   "content": "④ 투자회사주권 상장법인은 제1항에 따른 신고를 위하여 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제198조\">제198조</a>에 따른 법인이사 1명을 신고책임자로 지정해야 하며, 이를 지정하거나 변경하는 경우 거래소에 알려야 한다.",
+   "option": {
+    "alias": "listing-105-4"
+   }
+  },
+  {
+   "id": "listing-105-5",
+   "type": "normal",
+   "content": "⑤ 투자회사주권 상장법인에는 주권상장법인의 주주총회 참석에 관한 제84조를 준용한다. <small>&lt;개정 2014. 10. 1., 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-105-5"
+   }
+  }
+ ]
+}

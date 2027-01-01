@@ -1,0 +1,625 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch1",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제1편 “총칙”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch1"
+   }
+  },
+  {
+   "id": "listing-1",
+   "type": "heading2",
+   "content": "제1조(목적)",
+   "option": {
+    "alias": "listing-1"
+   }
+  },
+  {
+   "id": "listing-1-t0",
+   "type": "normal",
+   "content": "이 규정은 한국거래소가 「<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">자본시장과 금융투자업에 관한 법률</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제390조\">제390조</a>에 따라 유가증권시장에 상장할 증권을 심사하고 상장법인과 상장증권을 관리하는 데에 필요한 사항을 규정함을 목적으로 한다."
+  },
+  {
+   "id": "listing-2",
+   "type": "heading2",
+   "content": "제2조(정의)",
+   "option": {
+    "alias": "listing-2"
+   }
+  },
+  {
+   "id": "listing-2-1",
+   "type": "normal",
+   "content": "① 이 규정에서 사용하는 용어의 뜻은 다음과 같다. <small>&lt;개정 2014. 6. 18., 2015. 11. 4., 2016. 6. 8., 2019. 6. 26., 2019. 8. 28., 2021. 8. 25.&gt;</small>",
+   "option": {
+    "alias": "listing-2-1"
+   }
+  },
+  {
+   "id": "listing-2-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. \"상장\"이란 이 규정에서 달리 정하는 경우를 제외하고는 특정한 종목의 증권에 유가증권시장에서 거래될 수 있는 자격을 부여하는 것을 말한다. 이 경우 상장의 종류는 다음 각 목과 같이 구분한다.</span>",
+   "option": {
+    "alias": "listing-2-1-1"
+   }
+  },
+  {
+   "id": "listing-2-1-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 신규상장: 유가증권시장에 상장되지 않은 종목의 증권을 처음 상장하는 것. 다만, 라목(2)에 따른 기업인수목적회사의 합병상장은 제외한다.</span>",
+   "option": {
+    "alias": "listing-2-1-1-ga"
+   }
+  },
+  {
+   "id": "listing-2-1-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 재상장: 유가증권시장에서 상장이 폐지된 보통주권 또는 채무증권을 다시 상장하거나 보통주권 상장법인의 분할, 분할합병, 합병으로 설립된 법인의 보통주권을 상장하는 것으로서 제38조 또는 제89조에서 정하는 것</span>",
+   "option": {
+    "alias": "listing-2-1-1-na"
+   }
+  },
+  {
+   "id": "listing-2-1-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 우회상장: 합병, 주식의 포괄적 교환, 영업 또는 자산의 양수, 현물출자 등과 관련하여 주권상장법인의 경영권이 변동되고 주권비상장법인의 지분증권이 상장되는 효과가 있는 것으로서 제32조 또는 제54조에서 정하는 것</span>",
+   "option": {
+    "alias": "listing-2-1-1-da"
+   }
+  },
+  {
+   "id": "listing-2-1-1-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 합병상장: 기업인수목적회사와 주권비상장법인의 합병에 따라 주권을 상장하는 것. 이 경우 합병상장의 종류는 다음과 같이 구분한다.</span>",
+   "option": {
+    "alias": "listing-2-1-1-ra"
+   }
+  },
+  {
+   "id": "listing-2-1-1-ra-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 기업인수목적회사가 합병 후 존속하는 경우에는 해당 기업인수목적회사가 새로이 발행한 주권의 상장</span>",
+   "option": {
+    "alias": "listing-2-1-1-ra-1"
+   }
+  },
+  {
+   "id": "listing-2-1-1-ra-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 주권비상장법인이 합병 후 존속하는 경우에는 해당 주권비상장법인이 발행한 주권의 상장</span>",
+   "option": {
+    "alias": "listing-2-1-1-ra-2"
+   }
+  },
+  {
+   "id": "listing-2-1-1-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 추가상장: 상장법인이 자본금, 사채액, 신탁원본액 등의 증가에 따라 이미 상장되어 있는 증권과 같은 종목의 증권을 새로이 발행하여 이를 상장하는 것</span>",
+   "option": {
+    "alias": "listing-2-1-1-ma"
+   }
+  },
+  {
+   "id": "listing-2-1-1-ba",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">바. 변경상장: 상장증권의 종류, 종목명, 액면금액, 수량 등을 변경하여 상장하는 것. 다만, 추가상장에 해당하는 것은 제외한다.</span>",
+   "option": {
+    "alias": "listing-2-1-1-ba"
+   }
+  },
+  {
+   "id": "listing-2-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. \"상장신청인\"이란 증권을 상장하기 위하여 상장예비심사나 상장심사를 신청하는 자를 말한다. 이 경우 상장신청인의 종류는 다음 각 목과 같이 구분한다.</span>",
+   "option": {
+    "alias": "listing-2-1-2"
+   }
+  },
+  {
+   "id": "listing-2-1-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 신규상장신청인</span>",
+   "option": {
+    "alias": "listing-2-1-2-ga"
+   }
+  },
+  {
+   "id": "listing-2-1-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 재상장신청인</span>",
+   "option": {
+    "alias": "listing-2-1-2-na"
+   }
+  },
+  {
+   "id": "listing-2-1-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 우회상장신청인</span>",
+   "option": {
+    "alias": "listing-2-1-2-da"
+   }
+  },
+  {
+   "id": "listing-2-1-2-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 합병상장신청인</span>",
+   "option": {
+    "alias": "listing-2-1-2-ra"
+   }
+  },
+  {
+   "id": "listing-2-1-2-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 추가상장신청인</span>",
+   "option": {
+    "alias": "listing-2-1-2-ma"
+   }
+  },
+  {
+   "id": "listing-2-1-2-ba",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">바. 변경상장신청인</span>",
+   "option": {
+    "alias": "listing-2-1-2-ba"
+   }
+  },
+  {
+   "id": "listing-2-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. \"상장법인\"이란 유가증권시장에 증권이 상장된 법인을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-3"
+   }
+  },
+  {
+   "id": "listing-2-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. \"주권상장법인\"이란 유가증권시장에 주권이나 외국주식예탁증권(외국보통주권과 관련된 증권예탁증권을 말한다. 이하 같다)이 상장된 법인을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-4"
+   }
+  },
+  {
+   "id": "listing-2-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. \"코스닥시장 상장법인\"이란 코스닥시장에 주권이나 외국주식예탁증권이 상장된 법인을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-5"
+   }
+  },
+  {
+   "id": "listing-2-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. \"주권비상장법인\"이란 이 규정에서 달리 정하는 경우를 제외하고는 주권상장법인이 아닌 법인을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-6"
+   }
+  },
+  {
+   "id": "listing-2-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. \"우회상장 대상 법인\"이란 우회상장의 대상이 되는 주권비상장법인(유가증권시장에 지분증권이 상장되지 않은 단체나 조합, 그 밖의 발행인을 포함한다)을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-7"
+   }
+  },
+  {
+   "id": "listing-2-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. \"주권\"이란 주주권을 나타내는 증권으로서 다음 각 목의 것을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-8"
+   }
+  },
+  {
+   "id": "listing-2-1-8-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」상의 주식회사가 발행한 보통주권과 종류주권</span>",
+   "option": {
+    "alias": "listing-2-1-8-ga"
+   }
+  },
+  {
+   "id": "listing-2-1-8-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」상의 주식회사에 상응하는 외국기업(외국의 법령에 따라 설립된 기업을 말한다. 이하 같다)이 본국의 법령에 따라 발행한 외국보통주권과 외국종류주권</span>",
+   "option": {
+    "alias": "listing-2-1-8-na"
+   }
+  },
+  {
+   "id": "listing-2-1-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. \"주식등\"이란 다음 각 목의 어느 하나에 해당하는 증권을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-9"
+   }
+  },
+  {
+   "id": "listing-2-1-9-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 주권</span>",
+   "option": {
+    "alias": "listing-2-1-9-ga"
+   }
+  },
+  {
+   "id": "listing-2-1-9-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 신주인수권이 표시된 것</span>",
+   "option": {
+    "alias": "listing-2-1-9-na"
+   }
+  },
+  {
+   "id": "listing-2-1-9-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 전환사채권</span>",
+   "option": {
+    "alias": "listing-2-1-9-da"
+   }
+  },
+  {
+   "id": "listing-2-1-9-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 신주인수권부사채권</span>",
+   "option": {
+    "alias": "listing-2-1-9-ra"
+   }
+  },
+  {
+   "id": "listing-2-1-9-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 가목부터 라목까지의 증권으로 교환하거나 상환할 수 있는 사채권</span>",
+   "option": {
+    "alias": "listing-2-1-9-ma"
+   }
+  },
+  {
+   "id": "listing-2-1-9-ba",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">바. 제85조제5호의3에 따른 전환형 조건부자본증권</span>",
+   "option": {
+    "alias": "listing-2-1-9-ba"
+   }
+  },
+  {
+   "id": "listing-2-1-9-sa",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">사. 외국기업이 발행한 것으로서 나목부터 바목까지의 증권에 상응하는 것</span>",
+   "option": {
+    "alias": "listing-2-1-9-sa"
+   }
+  },
+  {
+   "id": "listing-2-1-9-a",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">아. 외국주식예탁증권</span>",
+   "option": {
+    "alias": "listing-2-1-9-a"
+   }
+  },
+  {
+   "id": "listing-2-1-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">10. \"외국주권등\"이란 외국보통주권과 외국주식예탁증권을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-10"
+   }
+  },
+  {
+   "id": "listing-2-1-11",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">11. \"최대주주등\"이란 다음 각 목의 어느 하나에 해당하는 자를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-11"
+   }
+  },
+  {
+   "id": "listing-2-1-11-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/금융회사의지배구조에관한법률\">금융회사의 지배구조에 관한 법률</a>」(이하 \"<a class=\"link\" href=\"https://www.law.go.kr/법령/금융회사의지배구조에관한법률\">금융사지배구조법</a>\"이라 한다) <a class=\"link\" href=\"https://www.law.go.kr/법령/금융회사의지배구조에관한법률/제2조\">제2조</a>제6호가목에 따른 최대주주(이하 \"최대주주\"라 한다). 이 경우 \"금융회사\"는 \"법인\"으로 본다(이하 이 조에서 같다).</span>",
+   "option": {
+    "alias": "listing-2-1-11-ga"
+   }
+  },
+  {
+   "id": "listing-2-1-11-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/금융회사의지배구조에관한법률시행령\">금융회사의 지배구조에 관한 법률 시행령</a>」(이하 \"금융사지배구조법시행령\"이라 한다) 제3조제1항 각 호에 따라 최대주주와 특수한 관계에 있는 자(이하 \"특수관계인\"이라 한다).</span>",
+   "option": {
+    "alias": "listing-2-1-11-na"
+   }
+  },
+  {
+   "id": "listing-2-1-12",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">12. \"일반주주\"란 해당 법인의 주주 중에서 최대주주등과 <a class=\"link\" href=\"https://www.law.go.kr/법령/금융회사의지배구조에관한법률\">금융사지배구조법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/금융회사의지배구조에관한법률/제2조\">제2조</a>제6호나목의 주요주주를 제외한 주주를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-12"
+   }
+  },
+  {
+   "id": "listing-2-1-12_2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">12의2. \"전자등록\"이란 「주식·사채 등의 전자등록에 관한 법률」(이하 \"전자증권법\"이라 한다)에 따라 증권에 관한 권리의 발생·변경·소멸에 관한 정보를 전자등록계좌부에 전자적 방식으로 기재하는 것을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-12_2"
+   }
+  },
+  {
+   "id": "listing-2-1-13",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">13. \"의무보유\"란 이 규정에 따른 의무보유대상자가 소유한 주식등을 일정 기간 동안 한국예탁결제원(이하 \"예탁결제원\"이라 한다)에 계좌간 대체 및 질권 설정·말소 (이하 \"처분등\"이라 한다)가 제한되도록 전자등록 하는 것을 말한다. 다만, 외국주권등을 신규상장하는 경우로서 한국거래소(이하 \"거래소\"라 한다)가 필요하다고 인정하는 경우에는 대표주관회사와 매각 제한에 관한 계약을 체결함으로써 의무보유에 갈음할 수 있다.</span>",
+   "option": {
+    "alias": "listing-2-1-13"
+   }
+  },
+  {
+   "id": "listing-2-1-14",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">14. \"본국\"이란 「<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">자본시장과 금융투자업에 관한 법률</a>」(이하 \"<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>\"이라 한다) <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제9조\">제9조</a>제16항의 외국법인등(이하 \"외국법인등\"이라 한다)이 설립된 국가를 말한다. 다만, 해당 국가를 본국으로 하는 것이 적당하지 않다고 인정하는 경우에는 실질적인 소재지를 고려하여 거래소가 본국을 정한다.</span>",
+   "option": {
+    "alias": "listing-2-1-14"
+   }
+  },
+  {
+   "id": "listing-2-1-15",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">15. \"자기자본\"이란 최근 사업연도 말 현재의 자산총액에서 부채총액을 뺀 금액을 말한다. 다만, 최근 사업연도 말이 지난 후에 자본금과 자본잉여금이 변동된 경우에는 그 변동 내용을 반영하여 자기자본을 산정한다.</span>",
+   "option": {
+    "alias": "listing-2-1-15"
+   }
+  },
+  {
+   "id": "listing-2-1-16",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">16. \"자기자본이익률\"이란 최근 사업연도 말 현재의 자기자본에서 최근 사업연도의 당기순이익이 차지하는 비율을 말한다. 이 경우 자기자본을 산정할 때에는 최근 사업연도 말이 지난 후에 이루어진 자본금과 자본잉여금의 변동 내용을 반영하지 않는다.</span>",
+   "option": {
+    "alias": "listing-2-1-16"
+   }
+  },
+  {
+   "id": "listing-2-1-17",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">17. \"독립이사\"란 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의8\">제542조의8</a>에 따른 독립이사를 말한다. <small>&lt;개정 2026. 9. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-2-1-17"
+   }
+  },
+  {
+   "id": "listing-2-1-18",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">18. \"대표주관회사\"란 상장신청인에게서 직접 증권의 인수를 의뢰받아 인수조건 등을 정하는 금융투자회사를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-18"
+   }
+  },
+  {
+   "id": "listing-2-1-19",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">19. \"명목회사\"란 주권비상장법인으로서 이 규정 시행세칙(이하 \"세칙\"이라 한다)으로 정하는 요건을 모두 충족하는 회사를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-19"
+   }
+  },
+  {
+   "id": "listing-2-1-20",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">20. \"지주회사\"란 다음 각 목의 어느 하나에 해당하는 회사를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-20"
+   }
+  },
+  {
+   "id": "listing-2-1-20-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/독점규제및공정거래에관한법률\">독점규제 및 공정거래에 관한 법률</a>」(이하 \"<a class=\"link\" href=\"https://www.law.go.kr/법령/독점규제및공정거래에관한법률\">공정거래법</a>\"이라 한다) <a class=\"link\" href=\"https://www.law.go.kr/법령/독점규제및공정거래에관한법률/제2조\">제2조</a>제7호에 따른 지주회사(이하 \"일반지주회사\"라 한다) <small>&lt;개정 2025. 7. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-2-1-20-ga"
+   }
+  },
+  {
+   "id": "listing-2-1-20-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/금융지주회사법\">금융지주회사법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/금융지주회사법/제2조\">제2조</a>제1항제1호에 따른 금융지주회사(이하 \"금융지주회사\"라 한다)</span>",
+   "option": {
+    "alias": "listing-2-1-20-na"
+   }
+  },
+  {
+   "id": "listing-2-1-20-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 주식의 소유를 통하여 외국기업의 사업 활동을 지배하는 것을 주된 사업(소유하는 자회사 주식가액의 합계액이 자산총액의 100분의 50 이상인 경우를 말한다. 이하 같다)으로 하는 국내법인으로서 세칙으로 정하는 요건을 모두 충족한 회사(이하 \"외국기업지배지주회사\"라 한다)</span>",
+   "option": {
+    "alias": "listing-2-1-20-da"
+   }
+  },
+  {
+   "id": "listing-2-1-21",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">21. \"외국지주회사\"란 주식의 소유를 통하여 다른 회사의 사업 활동을 지배하는 것을 주된 사업으로 하는 외국기업을 말하며, 다음 각 목과 같이 구분한다.</span>",
+   "option": {
+    "alias": "listing-2-1-21"
+   }
+  },
+  {
+   "id": "listing-2-1-21-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 적격소재 외국지주회사: 적격 해외증권시장(제13조제4항에 따른 적격 해외증권시장을 말한다) 소재지에 설립된 회사를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-21-ga"
+   }
+  },
+  {
+   "id": "listing-2-1-21-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 적격소재 외 외국지주회사: 적격소재 외국지주회사가 아닌 외국지주회사를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-21-na"
+   }
+  },
+  {
+   "id": "listing-2-1-22",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">22. \"자회사\"란 다음 각 목의 어느 하나에 해당하는 회사를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-22"
+   }
+  },
+  {
+   "id": "listing-2-1-22-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 일반지주회사의 경우에는 <a class=\"link\" href=\"https://www.law.go.kr/법령/독점규제및공정거래에관한법률\">공정거래법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/독점규제및공정거래에관한법률/제2조\">제2조</a>제8호에 따른 회사 <small>&lt;개정 2025. 7. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-2-1-22-ga"
+   }
+  },
+  {
+   "id": "listing-2-1-22-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 금융지주회사의 경우에는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/금융지주회사법\">금융지주회사법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/금융지주회사법/제2조\">제2조</a>제1항제2호에 따른 회사</span>",
+   "option": {
+    "alias": "listing-2-1-22-na"
+   }
+  },
+  {
+   "id": "listing-2-1-22-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 외국기업지배지주회사와 외국지주회사의 경우에는 해당 지주회사가 채택하고 있는 회계처리기준에 따라 연결대상이 되는 회사</span>",
+   "option": {
+    "alias": "listing-2-1-22-da"
+   }
+  },
+  {
+   "id": "listing-2-1-23",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">23. \"주요 자회사\"란 최근 사업연도 말 현재 지주회사의 재무상태표(설립 또는 전환 후에 1사업연도가 지나지 않은 경우에는 설립 또는 전환 시의 재무상태표로 한다)에 기재된 자회사의 장부가액을 큰 순서대로 더한 금액이 그 장부가액 합계의 100분의 75에 해당하는 자회사를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-23"
+   }
+  },
+  {
+   "id": "listing-2-1-24",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">24. \"종속회사\"란 「<a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률시행령\">주식회사 등의 외부감사에 관한 법률 시행령</a>」(이하 \"외부감사법시행령\"이라 한다) 제3조제1항에 따른 종속회사를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-24"
+   }
+  },
+  {
+   "id": "listing-2-1-25",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">25. \"기업인수목적회사\"란 「<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">자본시장과 금융투자업에 관한 법률 시행령</a>」(이하 \"<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">법시행령</a>\"이라 한다) <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제6조\">제6조</a>제4항제14호 각 목 외의 부분에 따른 기업인수목적회사를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-25"
+   }
+  },
+  {
+   "id": "listing-2-1-26",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">26. \"해외증권시장\"이란 거래소가 개설하는 유가증권시장 또는 코스닥시장과 비슷한 시장으로서 해외에 있는 시장을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-26"
+   }
+  },
+  {
+   "id": "listing-2-1-27",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">27. \"감사인\"이란 국내 또는 외국의 법령에 따라 회계감사를 할 수 있는 회계법인을 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-27"
+   }
+  },
+  {
+   "id": "listing-2-1-28",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">28. \"재무제표\"란 국내 법령에서 정하는 회계처리기준(이하 \"국내회계기준\"이라 한다)이나 외국에서 일반적으로 인정되는 회계처리기준(이하 \"외국회계기준\"이라 한다)에 따라 작성한 개별재무제표와 연결재무제표를 말한다.</span>",
+   "option": {
+    "alias": "listing-2-1-28"
+   }
+  },
+  {
+   "id": "listing-2-1-29",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">29. \"영업일\"이란 공휴일, 토요일을 제외한 날을 말한다. <small>&lt;개정 2026. 7. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-2-1-29"
+   }
+  },
+  {
+   "id": "listing-2-2",
+   "type": "normal",
+   "content": "② 제1항 외에 이 규정에서 사용하는 용어의 뜻은 관련 법령과 거래소의 업무 관련 규정에서 정하는 바에 따른다.",
+   "option": {
+    "alias": "listing-2-2"
+   }
+  },
+  {
+   "id": "listing-3",
+   "type": "heading2",
+   "content": "제3조(적용기준)",
+   "option": {
+    "alias": "listing-3"
+   }
+  },
+  {
+   "id": "listing-3-1",
+   "type": "normal",
+   "content": "① 국내법인에 대하여는 이 규정에서 달리 정하는 경우를 제외하고는 감사인의 감사보고서상 개별재무제표를 기준으로 하되, 감사보고서상 감사인의 감사의견이 적정(계속기업으로서의 존속능력에 대한 불확실성에 의한 한정의견을 포함한다)인 재무제표를 기준으로 적용한다. 다만, 감사인의 감사 결과 국내회계기준을 위반한 사실이 확인되어 한정의견이 제시된 경우에는 해당 한정사항을 반영한 수정된 재무 내용을 기준으로 적용한다. <small>&lt;개정 2019. 3. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-3-1"
+   }
+  },
+  {
+   "id": "listing-3-2",
+   "type": "normal",
+   "content": "② 외국법인등에 대하여는 이 규정에서 달리 정하는 경우를 제외하고는 감사인의 감사보고서상 연결재무제표를 기준으로 하되, 감사보고서상 감사인의 감사의견이 적정(계속기업으로서의 존속능력에 대한 불확실성에 의한 한정의견을 포함한다)인 재무제표를 기준으로 적용한다. 다만, 감사인의 감사 결과 외국회계기준을 위반한 사실이 확인되어 한정에 상응하는 의견이 제시된 경우에는 해당 한정 사항을 반영한 수정된 재무 내용을 기준으로 적용한다. <small>&lt;개정 2019. 3. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-3-2"
+   }
+  },
+  {
+   "id": "listing-3-3",
+   "type": "normal",
+   "content": "③ 상장신청인의 최대주주가 명목회사인 경우에는 이 규정에서 정하는 의무보유기준 외에 다음 각 호의 기준을 추가로 적용한다. <small>&lt;개정 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-3-3"
+   }
+  },
+  {
+   "id": "listing-3-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 의무보유대상자와 관련하여 상장신청인의 최대주주등에는 명목회사의 최대주주등을 포함한다.</span>",
+   "option": {
+    "alias": "listing-3-3-1"
+   }
+  },
+  {
+   "id": "listing-3-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 의무보유 대상 증권과 관련하여 상장신청인의 최대주주등이 소유한 주식등에 명목회사의 최대주주등이 소유한 다음 각 목의 증권을 포함한다.</span>",
+   "option": {
+    "alias": "listing-3-3-2"
+   }
+  },
+  {
+   "id": "listing-3-3-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 명목회사가 발행한 주식등</span>",
+   "option": {
+    "alias": "listing-3-3-2-ga"
+   }
+  },
+  {
+   "id": "listing-3-3-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 명목회사의 주식등을 기초로 제3자가 발행한 증권</span>",
+   "option": {
+    "alias": "listing-3-3-2-na"
+   }
+  }
+ ]
+}

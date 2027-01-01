@@ -1,0 +1,184 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch11",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제3편 “채무증권”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch11"
+   }
+  },
+  {
+   "id": "listing-94",
+   "type": "heading2",
+   "content": "제94조(신규상장 신청)",
+   "option": {
+    "alias": "listing-94"
+   }
+  },
+  {
+   "id": "listing-94-1",
+   "type": "normal",
+   "content": "① 외국채무증권의 신규상장신청인은 세칙으로 정하는 신규상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-94-1"
+   }
+  },
+  {
+   "id": "listing-94-2",
+   "type": "normal",
+   "content": "② 외국채무증권의 신규상장신청인은 신규상장을 신청하기 전에 거래소와 상장 절차, 상장 시기 등에 관하여 협의해야 한다.",
+   "option": {
+    "alias": "listing-94-2"
+   }
+  },
+  {
+   "id": "listing-95",
+   "type": "heading2",
+   "content": "제95조(신규상장 심사요건)",
+   "option": {
+    "alias": "listing-95"
+   }
+  },
+  {
+   "id": "listing-95-t0",
+   "type": "normal",
+   "content": "외국채무증권을 신규상장하려면 다음 각 호의 요건을 모두 충족해야 한다. <small>&lt;개정 2015. 11. 4., 2019. 8. 28.&gt;</small>"
+  },
+  {
+   "id": "listing-95-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 최근 사업연도 말 현재 신규상장신청인의 자기자본(연결재무제표상 자본총계에서 비지배지분을 제외한 금액으로 한다)이 100억원 이상이고, 자본잠식이 없을 것. 다만, 보증사채권, 담보부사채권, 자산유동화채권, 국제금융기구·외국정부가 발행한 채무증권을 신규상장하려는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-95-0-1"
+   }
+  },
+  {
+   "id": "listing-95-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 신규상장신청인이 다음 각 목의 어느 하나에 해당할 것. 다만, 보증사채권, 담보부사채권, 자산유동화채권, 국제금융기구·외국정부가 발행한 채무증권을 신규상장하려는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-95-0-2"
+   }
+  },
+  {
+   "id": "listing-95-0-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 해외증권시장에 외국주권이 상장되어 있는 법인일 것</span>",
+   "option": {
+    "alias": "listing-95-0-2-ga"
+   }
+  },
+  {
+   "id": "listing-95-0-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 유가증권시장 또는 코스닥시장에 외국주권등이 상장되어 있는 법인일 것</span>",
+   "option": {
+    "alias": "listing-95-0-2-na"
+   }
+  },
+  {
+   "id": "listing-95-0-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 증권을 모집·매출한 법인일 것</span>",
+   "option": {
+    "alias": "listing-95-0-2-da"
+   }
+  },
+  {
+   "id": "listing-95-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 삭제 <small>&lt;2019. 8. 28.&gt;</small></span>",
+   "option": {
+    "alias": "listing-95-0-3"
+   }
+  },
+  {
+   "id": "listing-95-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 해당 외국채무증권이 신용평가회사로부터 투자적격 등급(BBB 이상)을 받았을 것</span>",
+   "option": {
+    "alias": "listing-95-0-4"
+   }
+  },
+  {
+   "id": "listing-95-0-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 해당 외국채무증권이 제88조제2호의 공모 요건과 같은 조 제3호의 발행총액 요건을 충족할 것</span>",
+   "option": {
+    "alias": "listing-95-0-5"
+   }
+  },
+  {
+   "id": "listing-96",
+   "type": "heading2",
+   "content": "제96조(추가상장과 변경상장)",
+   "option": {
+    "alias": "listing-96"
+   }
+  },
+  {
+   "id": "listing-96-t0",
+   "type": "normal",
+   "content": "외국채무증권의 추가상장과 변경상장에는 채무증권의 추가상장에 관한 제90조의 규정과 변경상장에 관한 제91조의 규정을 준용한다."
+  },
+  {
+   "id": "listing-97",
+   "type": "heading2",
+   "content": "제97조(상장폐지)",
+   "option": {
+    "alias": "listing-97"
+   }
+  },
+  {
+   "id": "listing-97-t0",
+   "type": "normal",
+   "content": "거래소는 다음 각 호의 어느 하나에 해당하는 경우에는 해당 외국채무증권을 상장폐지한다. 이 경우 상장폐지 사유의 적용에 필요한 사항은 세칙으로 정한다. <small>&lt;개정 2014. 10. 1.&gt;</small>"
+  },
+  {
+   "id": "listing-97-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 최근 사업연도 말 현재 외국채무증권 상장법인의 자기자본(연결재무제표상 자본총계에서 비지배지분을 제외한 금액으로 한다)이 50억원에 미달한 경우. 다만, 보증사채권, 담보부사채권, 자산유동화채권, 국제금융기구·외국정부가 발행한 채무증권인 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-97-0-1"
+   }
+  },
+  {
+   "id": "listing-97-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 외국채무증권 상장법인이 채무증권 상장법인의 상장폐지에 관한 제92조제1항제1호나목부터 카목까지의 사유에 해당하는 경우. 이 경우 외국주권등의 상장폐지 사유 적용 방법에 관한 제58조제1항 각 호를 준용한다.</span>",
+   "option": {
+    "alias": "listing-97-0-2"
+   }
+  },
+  {
+   "id": "listing-97-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 해당 외국채무증권이 채무증권의 상장폐지에 관한 제92조제1항제2호의 사유에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-97-0-3"
+   }
+  },
+  {
+   "id": "listing-97-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 해당 외국채무증권이 보증사채권의 상장폐지에 관한 제92조제1항제3호의 사유에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-97-0-4"
+   }
+  },
+  {
+   "id": "listing-98",
+   "type": "heading2",
+   "content": "제98조(신고의무)",
+   "option": {
+    "alias": "listing-98"
+   }
+  },
+  {
+   "id": "listing-98-t0",
+   "type": "normal",
+   "content": "외국채무증권 상장법인이나 그의 상장대리인은 거래소가 외국채무증권의 발행과 관리에 필요하다고 인정하여 세칙으로 정하는 사유가 발생한 경우에는 그 내용을 지체 없이 거래소에 신고해야 한다."
+  }
+ ]
+}

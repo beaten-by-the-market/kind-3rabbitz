@@ -1,0 +1,209 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch23",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제5편 “파생결합증권 등”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch23"
+   }
+  },
+  {
+   "id": "listing-150",
+   "type": "heading2",
+   "content": "제150조(신규상장)",
+   "option": {
+    "alias": "listing-150"
+   }
+  },
+  {
+   "id": "listing-150-1",
+   "type": "normal",
+   "content": "① 신주인수권증권 또는 신주인수권증서의 신규상장신청인은 세칙으로 정하는 신규상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-150-1"
+   }
+  },
+  {
+   "id": "listing-150-2",
+   "type": "normal",
+   "content": "② 신주인수권증권을 신규상장하려면 다음 각 호의 심사요건을 모두 충족해야 한다. <small>&lt;개정 2014. 6. 18.&gt;</small>",
+   "option": {
+    "alias": "listing-150-2"
+   }
+  },
+  {
+   "id": "listing-150-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신규상장신청인이 보통주권 상장법인이거나 외국주권등 상장법인일 것</span>",
+   "option": {
+    "alias": "listing-150-2-1"
+   }
+  },
+  {
+   "id": "listing-150-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 신주인수권의 목적인 상장주권이 상장신청일 현재 이 규정에 따른 관리종목지정 또는 상장폐지의 사유에 해당하지 않을 것</span>",
+   "option": {
+    "alias": "listing-150-2-2"
+   }
+  },
+  {
+   "id": "listing-150-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 신주인수권증권의 발행총수가 1만증권 이상일 것. 이 경우 신주인수권의 목적인 신주가 액면주식인 경우에는 액면가액 5,000원을 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-150-2-3"
+   }
+  },
+  {
+   "id": "listing-150-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 신주인수권증권의 잔존권리행사기간이 상장신청일 현재 1년 이상일 것</span>",
+   "option": {
+    "alias": "listing-150-2-4"
+   }
+  },
+  {
+   "id": "listing-150-2-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 신주인수권증권이 모집·매출로 발행되었을 것. 다만, 주주에게 그 사채권의 인수권이 주어진 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-150-2-5"
+   }
+  },
+  {
+   "id": "listing-150-3",
+   "type": "normal",
+   "content": "③ 신주인수권증서를 신규상장하려면 다음 각 호의 심사요건을 모두 충족해야 한다. <small>&lt;개정 2014. 6. 18., 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-150-3"
+   }
+  },
+  {
+   "id": "listing-150-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신규상장신청인이 보통주권 상장법인이거나 외국주권등 상장법인일 것</span>",
+   "option": {
+    "alias": "listing-150-3-1"
+   }
+  },
+  {
+   "id": "listing-150-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 신주인수권의 목적인 상장주권이 상장신청일 현재 이 규정에 따른 관리종목지정 또는 상장폐지의 사유에 해당하지 않을 것</span>",
+   "option": {
+    "alias": "listing-150-3-2"
+   }
+  },
+  {
+   "id": "listing-150-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 신주인수권의 양도를 허용하고, 신주인수권을 갖는 모든 주주(전자증권법에 따른 소유자명세상의 소유자를 말한다)에게 신주인수권증서를 발행하였을 것</span>",
+   "option": {
+    "alias": "listing-150-3-3"
+   }
+  },
+  {
+   "id": "listing-150-3-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 신주인수권증서의 발행총수가 1만증서 이상일 것. 이 경우 신주인수권의 목적인 신주가 액면주식인 경우에는 액면가액 5,000원을 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-150-3-4"
+   }
+  },
+  {
+   "id": "listing-150-3-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 신주인수권증서의 거래 가능 기간이 5일(매매거래일을 기준으로 한다) 이상일 것</span>",
+   "option": {
+    "alias": "listing-150-3-5"
+   }
+  },
+  {
+   "id": "listing-151",
+   "type": "heading2",
+   "content": "제151조(변경상장)",
+   "option": {
+    "alias": "listing-151"
+   }
+  },
+  {
+   "id": "listing-151-t0",
+   "type": "normal",
+   "content": "신주인수권증권과 신주인수권증서의 변경상장에 관하여는 주식워런트증권의 변경상장에 관한 제142조를 준용한다."
+  },
+  {
+   "id": "listing-152",
+   "type": "heading2",
+   "content": "제152조(상장폐지)",
+   "option": {
+    "alias": "listing-152"
+   }
+  },
+  {
+   "id": "listing-152-1",
+   "type": "normal",
+   "content": "① 거래소는 다음 각 호의 어느 하나에 해당하는 경우에는 해당 신주인수권증권의 상장을 폐지한다.",
+   "option": {
+    "alias": "listing-152-1"
+   }
+  },
+  {
+   "id": "listing-152-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신주인수권의 목적인 주권이 관리종목지정 또는 상장폐지 되는 경우</span>",
+   "option": {
+    "alias": "listing-152-1-1"
+   }
+  },
+  {
+   "id": "listing-152-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 신주인수권의 행사기간이 만료되거나 신주인수권의 행사가 완료된 경우</span>",
+   "option": {
+    "alias": "listing-152-1-2"
+   }
+  },
+  {
+   "id": "listing-152-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 그 밖에 공익 실현과 투자자 보호를 위하여 거래소가 신주인수권증권의 상장폐지가 필요하다고 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-152-1-3"
+   }
+  },
+  {
+   "id": "listing-152-2",
+   "type": "normal",
+   "content": "② 거래소는 신주인수권증서가 다음 각 호의 어느 하나에 해당하는 경우에는 해당 신주인수권증서의 상장을 폐지한다.",
+   "option": {
+    "alias": "listing-152-2"
+   }
+  },
+  {
+   "id": "listing-152-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신주인수권권의 목적인 주권이 관리종목지정 또는 상장폐지되는 경우</span>",
+   "option": {
+    "alias": "listing-152-2-1"
+   }
+  },
+  {
+   "id": "listing-152-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 신주 청약개시일의 5일(매매거래일을 기준으로 한다) 전이 된 경우. 다만, 신주인수권증서의 유통상황을 고려하여 세칙으로 정하는 경우에는 그 기간 전으로 한다.</span>",
+   "option": {
+    "alias": "listing-152-2-2"
+   }
+  },
+  {
+   "id": "listing-152-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 그 밖에 공익 실현과 투자자 보호를 위하여 거래소가 신주인수권증서의 상장폐지가 필요하다고 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-152-2-3"
+   }
+  }
+ ]
+}

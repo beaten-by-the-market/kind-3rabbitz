@@ -1,0 +1,451 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch6",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제2편 “주권”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch6"
+   }
+  },
+  {
+   "id": "listing-60",
+   "type": "heading2",
+   "content": "제60조(상장예비심사와 신규상장 신청)",
+   "option": {
+    "alias": "listing-60"
+   }
+  },
+  {
+   "id": "listing-60-1",
+   "type": "normal",
+   "content": "① 종류주권(외국종류주권을 포함한다. 이하 이 장에서 같다)의 신규상장과 관련한 상장예비심사, 의무보유, 신규상장 신청에는 보통주권의 상장예비심사에 관한 제26조, 의무보유에 관한 제27조, 신규상장 신청에 관한 제28조를 준용한다. 다만, 보통주권의 분할재상장 또는 합병재상장에 따라 종류주권을 신규상장하는 경우에는 제27조를 준용하지 않을 수 있다. <small>&lt;개정 2014. 6. 18., 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-60-1"
+   }
+  },
+  {
+   "id": "listing-60-2",
+   "type": "normal",
+   "content": "② 제1항에 따라 제27조를 준용하는 경우에는 다음 각 호의 증권만을 의무보유 대상으로 한다. <small>&lt;개정 2019. 8. 28., 2022. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-60-2"
+   }
+  },
+  {
+   "id": "listing-60-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 종류주권. 이 경우 의무보유기간 이내에 종류주권에 부여된 권리의 행사, 무상증자(유상증자와 무상증자를 동시에 실시하는 경우에는 무상증자만 해당한다) 및 주식배당으로 취득한 종류주권을 포함한다.</span>",
+   "option": {
+    "alias": "listing-60-2-1"
+   }
+  },
+  {
+   "id": "listing-60-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 종류주권으로 전환되거나 상환될 수 있는 증권</span>",
+   "option": {
+    "alias": "listing-60-2-2"
+   }
+  },
+  {
+   "id": "listing-60-3",
+   "type": "normal",
+   "content": "③ 제1항에도 불구하고 의무보유 의무의 면제 기준에 관하여는 외국주권등에 관한 제52조제2항을 준용한다. <small>&lt;개정 2014. 6. 18., 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-60-3"
+   }
+  },
+  {
+   "id": "listing-61",
+   "type": "heading2",
+   "content": "제61조(신규상장 심사요건)",
+   "option": {
+    "alias": "listing-61"
+   }
+  },
+  {
+   "id": "listing-61-1",
+   "type": "normal",
+   "content": "① 종류주권의 신규상장신청인은 상장하려는 종류주권의 종목별로 다음 각 호의 요건을 모두 충족해야 한다. 이 경우 상장예비심사를 신청한 후에 모집·매출을 하는 법인은 상장신청일을 기준으로 제3호부터 제6호까지를 판단한다. <small>&lt;개정 2014. 6. 18., 2015. 11. 4., 2016. 6. 8., 2019. 6. 26., 2020. 7. 22.&gt;</small>",
+   "option": {
+    "alias": "listing-61-1"
+   }
+  },
+  {
+   "id": "listing-61-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신규상장신청인이 다음 각 목의 어느 하나에 해당할 것</span>",
+   "option": {
+    "alias": "listing-61-1-1"
+   }
+  },
+  {
+   "id": "listing-61-1-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 보통주권 상장법인 또는 외국주권등 상장법인</span>",
+   "option": {
+    "alias": "listing-61-1-1-ga"
+   }
+  },
+  {
+   "id": "listing-61-1-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 보통주권 또는 외국주권등의 신규상장신청인</span>",
+   "option": {
+    "alias": "listing-61-1-1-na"
+   }
+  },
+  {
+   "id": "listing-61-1-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 보통주권의 재상장신청인</span>",
+   "option": {
+    "alias": "listing-61-1-1-da"
+   }
+  },
+  {
+   "id": "listing-61-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 상장예비심사 신청일 현재 신규상장신청인의 보통주권 또는 외국주권등이 관리종목지정 사유에 해당하지 않을 것</span>",
+   "option": {
+    "alias": "listing-61-1-2"
+   }
+  },
+  {
+   "id": "listing-61-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 상장예정인 주식 수가 100만주 이상일 것</span>",
+   "option": {
+    "alias": "listing-61-1-3"
+   }
+  },
+  {
+   "id": "listing-61-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 기준시가총액이 50억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-61-1-4"
+   }
+  },
+  {
+   "id": "listing-61-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 일반주주가 해당 종류주식총수의 100분의 25 이상을 소유하고 있을 것</span>",
+   "option": {
+    "alias": "listing-61-1-5"
+   }
+  },
+  {
+   "id": "listing-61-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 일반주주 수가 300명 이상일 것 <small>&lt;단서 삭제 2019. 6. 26.&gt;</small></span>",
+   "option": {
+    "alias": "listing-61-1-6"
+   }
+  },
+  {
+   "id": "listing-61-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 전환청구권 등의 잔존 권리행사기간 또는 만기가 상장신청일 현재 1년 이상 남아 있을 것</span>",
+   "option": {
+    "alias": "listing-61-1-7"
+   }
+  },
+  {
+   "id": "listing-61-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 주식의 양도에 제한이 없을 것. 다만, 법령(외국종류주권은 본국의 법령으로 한다)·정관 등에 따라 주식양도가 제한되는 경우로서 그 제한이 유가증권시장의 매매거래를 해치지 않는다고 거래소가 인정하는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-61-1-8"
+   }
+  },
+  {
+   "id": "listing-61-1-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 종류주권의 발행이 경영권 방어수단으로 남용되거나 기존 주주의 이익을 침해할 우려가 있다고 인정되는 경우로서 세칙으로 정하는 사유에 해당하지 않을 것</span>",
+   "option": {
+    "alias": "listing-61-1-9"
+   }
+  },
+  {
+   "id": "listing-61-2",
+   "type": "normal",
+   "content": "② 제1항제1호와 제2호는 해당 상장예비심사 신청일부터 신규상장일의 전일까지의 기간에도 적용한다.",
+   "option": {
+    "alias": "listing-61-2"
+   }
+  },
+  {
+   "id": "listing-62",
+   "type": "heading2",
+   "content": "제62조(추가상장)",
+   "option": {
+    "alias": "listing-62"
+   }
+  },
+  {
+   "id": "listing-62-t0",
+   "type": "normal",
+   "content": "종류주권의 추가상장에는 보통주권의 추가상장에 관한 제43조, 의무보유에 관한 제44조, 외국주권등의 추가상장에 관한 제55조를 준용한다. <small>&lt;개정 2019. 8. 28.&gt;</small>"
+  },
+  {
+   "id": "listing-63",
+   "type": "heading2",
+   "content": "제63조(변경상장)",
+   "option": {
+    "alias": "listing-63"
+   }
+  },
+  {
+   "id": "listing-63-t0",
+   "type": "normal",
+   "content": "종류주권의 변경상장에는 보통주권의 변경상장에 관한 제46조제1항 및 제2항을 준용한다. 이 경우 종류주식의 종류를 변경한 경우에도 변경상장의 대상으로 한다."
+  },
+  {
+   "id": "listing-64",
+   "type": "heading2",
+   "content": "제64조(관리종목지정)",
+   "option": {
+    "alias": "listing-64"
+   }
+  },
+  {
+   "id": "listing-64-1",
+   "type": "normal",
+   "content": "① 거래소는 종류주권이 다음 각 호의 어느 하나에 해당하는 경우에는 해당 종류주권을 관리종목으로 지정한다. 이 경우 제2호부터 제5호까지는 해당 종류주권의 종목별로 적용한다. <small>&lt;개정 2019. 6. 26., 2020. 7. 22.&gt;</small>",
+   "option": {
+    "alias": "listing-64-1"
+   }
+  },
+  {
+   "id": "listing-64-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 발행인 자격 미달: 종류주권 상장법인의 보통주권 또는 외국주권등이 관리종목으로 지정되는 경우</span>",
+   "option": {
+    "alias": "listing-64-1-1"
+   }
+  },
+  {
+   "id": "listing-64-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 일반주주 수 미달: 최근 사업연도 말 현재 일반주주 수가 100명 미만인 경우</span>",
+   "option": {
+    "alias": "listing-64-1-2"
+   }
+  },
+  {
+   "id": "listing-64-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 상장주식 수 미달: 반기 말 현재 상장주식 수가 20만주 미만인 경우</span>",
+   "option": {
+    "alias": "listing-64-1-3"
+   }
+  },
+  {
+   "id": "listing-64-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 거래량 미달: 반기의 월평균거래량이 1만주 미만인 경우. 다만, 다음 각 목의 어느 하나에 해당하는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-64-1-4"
+   }
+  },
+  {
+   "id": "listing-64-1-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 종류주권이 신규로 상장된 경우. 다만, 신규상장일이 속하는 반기에 한정한다.</span>",
+   "option": {
+    "alias": "listing-64-1-4-ga"
+   }
+  },
+  {
+   "id": "listing-64-1-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 반기 중 매매거래정지일 수가 해당 반기의 매매거래일 수의 100분의 50 이상인 경우</span>",
+   "option": {
+    "alias": "listing-64-1-4-na"
+   }
+  },
+  {
+   "id": "listing-64-1-4-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 해당 반기 말 현재 업무규정 제20조의3제1항에 따른 유동성공급계약(계약기간이 6개월 이상인 것만 해당한다)이 체결되어 있는 경우</span>",
+   "option": {
+    "alias": "listing-64-1-4-da"
+   }
+  },
+  {
+   "id": "listing-64-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 시가총액 미달: 상장시가총액이 20억원에 미달하는 상태가 30일(해당 주권의 매매거래일을 기준으로 한다) 동안 계속되는 경우</span>",
+   "option": {
+    "alias": "listing-64-1-5"
+   }
+  },
+  {
+   "id": "listing-64-2",
+   "type": "normal",
+   "content": "② 제1항에 따라 관리종목으로 지정 된 후 다음 각 호의 어느 하나에 해당하는 경우 거래소는 지체 없이 그 관리종목지정을 해제한다.",
+   "option": {
+    "alias": "listing-64-2"
+   }
+  },
+  {
+   "id": "listing-64-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제1항제1호의 경우: 해당 발행인의 보통주권 또는 외국주권등이 관리종목지정사유를 해소한 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-64-2-1"
+   }
+  },
+  {
+   "id": "listing-64-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제1항제2호부터 제5호까지의 경우: 사업보고서 등으로 관리종목 지정사유를 해소한 사실이 확인된 경우</span>",
+   "option": {
+    "alias": "listing-64-2-2"
+   }
+  },
+  {
+   "id": "listing-64-3",
+   "type": "normal",
+   "content": "③ 거래소는 관리종목지정 사유의 적용 방법, 관리종목 지정과 해제 시기, 그 밖에 필요한 사항을 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-64-3"
+   }
+  },
+  {
+   "id": "listing-65",
+   "type": "heading2",
+   "content": "제65조(상장폐지)",
+   "option": {
+    "alias": "listing-65"
+   }
+  },
+  {
+   "id": "listing-65-1",
+   "type": "normal",
+   "content": "① 거래소는 다음 각 호의 어느 하나에 해당하는 경우에는 해당 종류주권을 상장폐지한다. 이 경우 제2호부터 제7호까지는 해당 상장법인이 발행한 종류주권의 종목별로 적용한다. <small>&lt;개정 2014. 6. 18., 2015. 11. 4., 2019. 6. 26., 2020. 7. 22.&gt;</small>",
+   "option": {
+    "alias": "listing-65-1"
+   }
+  },
+  {
+   "id": "listing-65-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 발행인 자격 미달: 종류주권 상장법인의 보통주권 또는 외국주권등이 상장폐지 되는 경우</span>",
+   "option": {
+    "alias": "listing-65-1-1"
+   }
+  },
+  {
+   "id": "listing-65-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 일반주주 수 미달: 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-65-1-2"
+   }
+  },
+  {
+   "id": "listing-65-1-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 일반주주 수 미달로 제64조제1항제2호에 따라 관리종목으로 지정된 상태에서 최근 사업연도 말 현재에도 일반주주 수가 100명 미만인 경우</span>",
+   "option": {
+    "alias": "listing-65-1-2-ga"
+   }
+  },
+  {
+   "id": "listing-65-1-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 최대주주등이 발행주식을 전부 소유하는 경우</span>",
+   "option": {
+    "alias": "listing-65-1-2-na"
+   }
+  },
+  {
+   "id": "listing-65-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 상장주식 수 미달: 상장주식 수 미달로 제64조제1항제3호에 따라 관리종목으로 지정된 상태에서 다음 반기 말 현재에도 상장주식 수가 20만주 미만인 경우</span>",
+   "option": {
+    "alias": "listing-65-1-3"
+   }
+  },
+  {
+   "id": "listing-65-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 거래량 미달: 거래량 미달로 제64조제1항제4호에 따라 관리종목으로 지정된 상태에서 다음 반기에도 월평균거래량이 1만주 미만인 경우. 다만, 제64조제1항제4호 각 목의 어느 하나에 해당하는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-65-1-4"
+   }
+  },
+  {
+   "id": "listing-65-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 시가총액 미달: 시가총액 미달로 제64조제1항제5호에 따라 관리종목으로 지정된 후 90일(해당 주권의 매매거래일을 기준으로 한다. 이하 이 호에서 같다) 동안 상장시가총액이 다음 각 목의 어느 하나라도 충족하지 못하는 경우</span>",
+   "option": {
+    "alias": "listing-65-1-5"
+   }
+  },
+  {
+   "id": "listing-65-1-5-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 20억원 이상인 상태가 10일 이상 계속될 것</span>",
+   "option": {
+    "alias": "listing-65-1-5-ga"
+   }
+  },
+  {
+   "id": "listing-65-1-5-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 20억원 이상인 일수가 30일 이상일 것</span>",
+   "option": {
+    "alias": "listing-65-1-5-na"
+   }
+  },
+  {
+   "id": "listing-65-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 주식양도 제한: 종류주식의 양도가 제한되는 경우. 다만, 법령·정관 등에 따라 제한되는 경우로서 그 제한이 유가증권시장의 매매거래를 해치지 않는다고 거래소가 인정하는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-65-1-6"
+   }
+  },
+  {
+   "id": "listing-65-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 그 밖에 공익 실현과 투자자 보호를 위하여 상장폐지가 필요하다고 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-65-1-7"
+   }
+  },
+  {
+   "id": "listing-65-2",
+   "type": "normal",
+   "content": "② 제1항제4호의 거래량 미달 사유 및 같은 항 제7호의 상장폐지 사유에 해당하여 거래소로부터 통지를 받은 종류주권 상장법인은 제25조에 따라 상장폐지에 대한 이의신청을 할 수 있다. <small>&lt;개정 2014. 6. 18., 2015. 11. 4.&gt;</small>",
+   "option": {
+    "alias": "listing-65-2"
+   }
+  },
+  {
+   "id": "listing-65-3",
+   "type": "normal",
+   "content": "③ 제1항의 상장폐지 사유의 적용 방법, 그 밖에 필요한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-65-3"
+   }
+  },
+  {
+   "id": "listing-66",
+   "type": "heading2",
+   "content": "제66조(관리종목지정과 상장폐지의 특례)",
+   "option": {
+    "alias": "listing-66"
+   }
+  },
+  {
+   "id": "listing-66-t0",
+   "type": "normal",
+   "content": "거래소는 천재지변, 전시사변, 그 밖에 경제사정의 급격한 변동으로 시장 관리상 필요하다고 인정하는 경우에는 일정한 기간을 정하여 시가총액 미달에 따른 제64조제1항제5호의 관리종목지정 사유와 제65조제1항제5호의 상장폐지 사유를 적용하지 않을 수 있다."
+  }
+ ]
+}

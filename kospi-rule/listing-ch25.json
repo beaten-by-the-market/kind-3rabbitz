@@ -1,0 +1,273 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch25",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-listing-ch25"
+   }
+  },
+  {
+   "id": "listing-158",
+   "type": "heading2",
+   "content": "제158조(상장수수료와 연부과금)",
+   "option": {
+    "alias": "listing-158"
+   }
+  },
+  {
+   "id": "listing-158-1",
+   "type": "normal",
+   "content": "① 증권의 상장신청인은 상장수수료를 납부해야 하며, 상장법인은 상장증권의 상장이 계속되는 한 연부과금을 납부해야 한다. 다만, 거래소가 필요하다고 인정하는 경우에는 상장수수료 또는 연부과금의 납부를 면제할 수 있다.",
+   "option": {
+    "alias": "listing-158-1"
+   }
+  },
+  {
+   "id": "listing-158-2",
+   "type": "normal",
+   "content": "② 제1항의 상장수수료 및 연부과금과 관련하여 수수료율, 산출·납부 방법, 면제 범위, 그 밖에 필요한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-158-2"
+   }
+  },
+  {
+   "id": "listing-159",
+   "type": "heading2",
+   "content": "제159조(의무보유 주식등의 처분등)",
+   "option": {
+    "alias": "listing-159"
+   }
+  },
+  {
+   "id": "listing-159-t0",
+   "type": "normal",
+   "content": "이 규정에 따른 의무보유대상자는 의무보유된 주식등의 권리행사 등을 위하여 처분등이 불가피한 경우로서 세칙으로 정하는 경우에는 거래소의 승인을 받아야 한다. 이 경우 주식등을 취득하거나 교부받은 자는 세칙으로 정하는 경우를 제외하고는 잔여 의무보유 기간 동안 해당 주식등을 의무보유하여야 한다. <small>&lt;개정 2022. 12. 7.&gt;</small>"
+  },
+  {
+   "id": "listing-159-t1",
+   "type": "normal",
+   "content": "[전문개정 2019. 8. 28.]"
+  },
+  {
+   "id": "listing-160",
+   "type": "heading2",
+   "content": "제160조(신고 및 서류제출 방법)",
+   "option": {
+    "alias": "listing-160"
+   }
+  },
+  {
+   "id": "listing-160-t0",
+   "type": "normal",
+   "content": "상장법인이 이 규정에 따라 거래소에 신고, 통지 또는 제출해야 할 사항은 서면으로 작성하여 우편, 인편, 전자전달매체 또는 모사전송의 방법으로 제출해야 한다."
+  },
+  {
+   "id": "listing-161",
+   "type": "heading2",
+   "content": "제161조(사고증권 통지)",
+   "option": {
+    "alias": "listing-161"
+   }
+  },
+  {
+   "id": "listing-161-1",
+   "type": "normal",
+   "content": "① 상장법인이 사고증권(분실, 도난 또는 멸실 등의 사유로 그 점유를 상실하였거나 위조 또는 변조된 증권을 말한다)에 관한 신고를 접수한 경우에는 그 내용을 지체 없이 거래소와 예탁결제원에 알려야(거래소에 대한 통지는 위조 또는 변조된 증권에 한정한다) 하며, 그 통지내용에 변동이 있는 경우에도 알려야 한다.",
+   "option": {
+    "alias": "listing-161-1"
+   }
+  },
+  {
+   "id": "listing-161-2",
+   "type": "normal",
+   "content": "② 제1항의 통지는 상장법인이 명의개서대행회사와 명의개서대행계약을 체결한 경우에는 해당 명의개서대행회사를 통하여 할 수 있다.",
+   "option": {
+    "alias": "listing-161-2"
+   }
+  },
+  {
+   "id": "listing-162",
+   "type": "heading2",
+   "content": "제162조(상장주권의 액면액&lt;개정 2019. 8. 28.&gt;)",
+   "option": {
+    "alias": "listing-162"
+   }
+  },
+  {
+   "id": "listing-162-t0",
+   "type": "normal",
+   "content": "상장신청인 또는 상장법인이 발행하는 주권의 액면금액은 세칙으로 정하는 바에 따른다. <small>&lt;개정 2014. 6. 18.&gt;</small>"
+  },
+  {
+   "id": "listing-163",
+   "type": "heading2",
+   "content": "제163조(합병 등과 관련한 채무증권 등 상장)",
+   "option": {
+    "alias": "listing-163"
+   }
+  },
+  {
+   "id": "listing-163-1",
+   "type": "normal",
+   "content": "① 주권상장법인에 흡수합병되는 회사가 발행한 다음 각 호의 어느 하나에 해당하는 증권이 유가증권시장에 이미 상장되어 있는 경우에 이들 증권에 대한 상장신청은 주권상장법인의 추가상장신청서에 흡수합병 되는 회사가 발행한 해당 증권의 변경상장에 관한 사항을 적는 것으로 갈음할 수 있다. <small>&lt;개정 2014. 8. 27.&gt;</small>",
+   "option": {
+    "alias": "listing-163-1"
+   }
+  },
+  {
+   "id": "listing-163-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 채무증권</span>",
+   "option": {
+    "alias": "listing-163-1-1"
+   }
+  },
+  {
+   "id": "listing-163-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 주식워런트증권</span>",
+   "option": {
+    "alias": "listing-163-1-2"
+   }
+  },
+  {
+   "id": "listing-163-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 상장지수증권</span>",
+   "option": {
+    "alias": "listing-163-1-3"
+   }
+  },
+  {
+   "id": "listing-163-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 신주인수권증권</span>",
+   "option": {
+    "alias": "listing-163-1-4"
+   }
+  },
+  {
+   "id": "listing-163-2",
+   "type": "normal",
+   "content": "② 주권비상장법인에 흡수합병 되는 회사가 발행한 다음 각 호의 어느 하나에 해당하는 증권이 유가증권시장에 이미 상장되어 있거나, 합병으로 회사를 신설하고 소멸회사가 발행한 다음 각 호의 증권이 유가증권시장에 이미 상장되어 있는 경우 존속법인 또는 신설법인이 해당 증권을 계속 상장하려면 세칙으로 정하는 변경상장신청서와 첨부서류를 거래소에 제출해야 한다. <small>&lt;개정 2014. 8. 27.&gt;</small>",
+   "option": {
+    "alias": "listing-163-2"
+   }
+  },
+  {
+   "id": "listing-163-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 채무증권</span>",
+   "option": {
+    "alias": "listing-163-2-1"
+   }
+  },
+  {
+   "id": "listing-163-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 주식워런트증권</span>",
+   "option": {
+    "alias": "listing-163-2-2"
+   }
+  },
+  {
+   "id": "listing-163-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 상장지수증권</span>",
+   "option": {
+    "alias": "listing-163-2-3"
+   }
+  },
+  {
+   "id": "listing-163-3",
+   "type": "normal",
+   "content": "③ 제1항과 제2항은 회사의 분할·분할합병(물적분할에 따른 분할·분할합병을 포함한다), 자산·부채의 이전(영업양도에 따른 채권의 이전을 포함한다) 등으로 이미 상장된 증권을 변경상장하려는 경우에 준용한다.",
+   "option": {
+    "alias": "listing-163-3"
+   }
+  },
+  {
+   "id": "listing-164",
+   "type": "heading2",
+   "content": "제164조(유가증권시장 상장공시위원회)",
+   "option": {
+    "alias": "listing-164"
+   }
+  },
+  {
+   "id": "listing-164-1",
+   "type": "normal",
+   "content": "① 거래소는 이 규정에 따른 증권의 상장심사 및 상장관리와 관련하여 필요한 사항을 심의하기 위하여 유가증권시장 상장공시위원회를 설치할 수 있다.",
+   "option": {
+    "alias": "listing-164-1"
+   }
+  },
+  {
+   "id": "listing-164-2",
+   "type": "normal",
+   "content": "② 제1항에 따른 유가증권시장 상장공시위원회의 구성과 운영에 관하여 필요한 사항은 거래소가 따로 정한다.",
+   "option": {
+    "alias": "listing-164-2"
+   }
+  },
+  {
+   "id": "listing-165",
+   "type": "heading2",
+   "content": "제165조",
+   "option": {
+    "alias": "listing-165"
+   }
+  },
+  {
+   "id": "listing-165-t0",
+   "type": "normal",
+   "content": "삭제 <small>&lt;2015. 11. 4.&gt;</small>"
+  },
+  {
+   "id": "listing-166",
+   "type": "heading2",
+   "content": "제166조(업종분류)",
+   "option": {
+    "alias": "listing-166"
+   }
+  },
+  {
+   "id": "listing-166-t0",
+   "type": "normal",
+   "content": "거래소는 시세정보 등의 공표를 위하여 세칙으로 정하는 바에 따라 주권상장법인의 업종을 분류할 수 있다."
+  },
+  {
+   "id": "listing-166_2",
+   "type": "heading2",
+   "content": "제166조의2(의견수렴)",
+   "option": {
+    "alias": "listing-166_2"
+   }
+  },
+  {
+   "id": "listing-166_2-t0",
+   "type": "normal",
+   "content": "이 규정(세칙을 포함한다)을 개정하려는 경우에는 세칙으로 정하는 바에 따라 이해관계자들의 의견수렴을 거쳐야 한다."
+  },
+  {
+   "id": "listing-166_2-t1",
+   "type": "normal",
+   "content": "[본조신설 2020. 4. 29.]"
+  },
+  {
+   "id": "listing-167",
+   "type": "heading2",
+   "content": "제167조(시행세칙)",
+   "option": {
+    "alias": "listing-167"
+   }
+  },
+  {
+   "id": "listing-167-t0",
+   "type": "normal",
+   "content": "이 규정의 시행에 필요한 사항은 세칙으로 정한다."
+  }
+ ]
+}

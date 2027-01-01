@@ -1,0 +1,49 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch19",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제5편 “파생결합증권 등”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch19"
+   }
+  },
+  {
+   "id": "listing-138",
+   "type": "heading2",
+   "content": "제138조(정의)",
+   "option": {
+    "alias": "listing-138"
+   }
+  },
+  {
+   "id": "listing-138-t0",
+   "type": "normal",
+   "content": "이 편에서 사용하는 용어의 뜻은 다음과 같다. <small>&lt;개정 2014. 8. 27.&gt;</small>"
+  },
+  {
+   "id": "listing-138-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. \"주식워런트증권\"이란 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제4조\">제4조</a>제7항에 따른 파생결합증권으로서 증권시장이나 해외증권시장에서 매매거래가 되는 지분증권(집합투자증권은 제외한다) 또는 증권예탁증권(지분증권과 관련된 것만 해당한다)의 가격이나 이를 기초로 하는 지수의 변동과 연계하여 미리 정하여진 방법에 따라 그 증권의 매매나 금전을 수수하는 거래를 성립시킬 수 있는 권리가 표시된 것을 말한다.</span>",
+   "option": {
+    "alias": "listing-138-0-1"
+   }
+  },
+  {
+   "id": "listing-138-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 삭제 <small>&lt;2014. 8. 27.&gt;</small></span>",
+   "option": {
+    "alias": "listing-138-0-2"
+   }
+  },
+  {
+   "id": "listing-138-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. \"상장지수증권\"이란 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제4조\">제4조</a>제7항에 따른 파생결합증권으로서 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제4조\">제4조</a>제10항에 따른 기초자산의 가격, 이자율, 지표, 단위 또는 이를 기초로 하는 지수의 변동과 연계하여 미리 정하여진 방법에 따라 이익을 얻거나 손실을 회피하기 위한 계약상의 권리를 나타내는 증권을 말한다.</span>",
+   "option": {
+    "alias": "listing-138-0-3"
+   }
+  }
+ ]
+}

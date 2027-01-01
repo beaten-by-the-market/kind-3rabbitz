@@ -1,0 +1,113 @@
+{
+ "elements": [
+  {
+   "id": "note-disc-sub-forms",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 공시규정 시행세칙(2026년 9월 14일 시행, 규정 제2504호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-disc-sub-forms"
+   }
+  },
+  {
+   "id": "disc-sub-forms-guide",
+   "type": "normal",
+   "content": "별표와 서식은 법무포털에 첨부파일로 있어 제목만 옮겼습니다. 내용은 법무포털에서 이 규정의 본문 맨 아래에 있는 목록을 눌러 확인하세요."
+  },
+  {
+   "id": "disc-sub-table-1",
+   "type": "normal",
+   "content": "[별표 1] 삭제 <small>&lt;2013.2.26&gt;</small>",
+   "option": {
+    "alias": "disc-sub-table-1"
+   }
+  },
+  {
+   "id": "disc-sub-table-2",
+   "type": "normal",
+   "content": "[별표2] 불성실공시 제재심의기준 <small>&lt;개정 2015.8.28, 2016.4.28, 2016.7.28, 2018.1.31, 2018.11.30, 2019.1.2, 2019.12.27, 2021.12.13., 2023.3.30., 2023.11.21, 2026. 2. 25.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-table-2"
+   }
+  },
+  {
+   "id": "disc-sub-table-3",
+   "type": "normal",
+   "content": "[별표 3] 공시내용 확인절차 대상법인 지정·해제 사유 및 시기 <small>&lt;개정 2019.12.27.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-table-3"
+   }
+  },
+  {
+   "id": "disc-sub-table-4",
+   "type": "normal",
+   "content": "[별표 4] 공시전문인 인증기준 <small>&lt;신설 2019.9.25.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-table-4"
+   }
+  },
+  {
+   "id": "disc-sub-form-1",
+   "type": "normal",
+   "content": "[별지 제1호 서식] 불성실공시예방을 위한 개선계획서 <small>&lt;개정 2012. 4. 19.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-1"
+   }
+  },
+  {
+   "id": "disc-sub-form-2",
+   "type": "normal",
+   "content": "[별지 제2호 서식] 불성실공시예방 개선계획에 대한 이행보고서 <small>&lt;신설 2015. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-2"
+   }
+  },
+  {
+   "id": "disc-sub-form-3",
+   "type": "normal",
+   "content": "[별지 제3호 서식] 공시권한 위임장",
+   "option": {
+    "alias": "disc-sub-form-3"
+   }
+  },
+  {
+   "id": "disc-sub-form-4",
+   "type": "normal",
+   "content": "[별지 제4호 서식] 공시대리인 선임신고서 <small>&lt;개정 2012. 4. 19.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-4"
+   }
+  },
+  {
+   "id": "disc-sub-form-5",
+   "type": "normal",
+   "content": "[별지 제5호 서식] 공시위반제재금 부과 통지서 <small>&lt;개정 2012. 4. 19.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-5"
+   }
+  },
+  {
+   "id": "disc-sub-form-6",
+   "type": "normal",
+   "content": "[별지 제6호 서식] 공시 유보 신청서 <small>&lt;개정 2012. 4. 19.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-6"
+   }
+  },
+  {
+   "id": "disc-sub-form-7",
+   "type": "normal",
+   "content": "[별지 제7호 서식] 지주회사의 상장자회사 주요경영사항 연계공시 신청서 <small>&lt;개정 2012. 4. 19., 2013. 2. 26.&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-7"
+   }
+  },
+  {
+   "id": "disc-sub-form-8",
+   "type": "normal",
+   "content": "[별지 제8호 서식] 기업지배구조 보고서 신고서 <small>&lt;신설 2019.1.2, 2023.11.21&gt;</small>",
+   "option": {
+    "alias": "disc-sub-form-8"
+   }
+  }
+ ]
+}

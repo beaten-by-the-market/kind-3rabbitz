@@ -1,0 +1,142 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch17",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제4편 “집합투자증권”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch17"
+   }
+  },
+  {
+   "id": "listing-ch17-amend",
+   "type": "normal",
+   "content": "<small>제5장의2 &lt;신설 2018. 12. 20.&gt;</small>"
+  },
+  {
+   "id": "listing-132_2",
+   "type": "heading2",
+   "content": "제132조의2(신규상장 신청)",
+   "option": {
+    "alias": "listing-132_2"
+   }
+  },
+  {
+   "id": "listing-132_2-t0",
+   "type": "normal",
+   "content": "종류주권의 신규상장과 관련하여 의무보유 및 신규상장 신청에 관한 제124조를 준용한다. <small>&lt;개정 2019. 8. 28.&gt;</small>"
+  },
+  {
+   "id": "listing-132_2-t1",
+   "type": "normal",
+   "content": "[본조신설 2018. 12. 20.]"
+  },
+  {
+   "id": "listing-132_3",
+   "type": "heading2",
+   "content": "제132조의3(신규상장 심사요건)",
+   "option": {
+    "alias": "listing-132_3"
+   }
+  },
+  {
+   "id": "listing-132_3-1",
+   "type": "normal",
+   "content": "① 부동산투자회사의 종류주권 신규상장에 관련하여 종류주권의 신규상장에 관한 제61조(제1항제2호 및 제4호의 규정은 제외한다)의 신규상장 심사요건을 준용한다. 다만, 그 적용 방법은 다음 각 호에 따른다.",
+   "option": {
+    "alias": "listing-132_3-1"
+   }
+  },
+  {
+   "id": "listing-132_3-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제61조제1항제1호의 신규상장신청인 요건: 주권비상장법인인 비개발 위탁관리 부동산투자회사로서 보통주권의 신규상장신청인일 것</span>",
+   "option": {
+    "alias": "listing-132_3-1-1"
+   }
+  },
+  {
+   "id": "listing-132_3-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제61조제1항제3호의 상장예정 주식 수 요건: 신규상장신청일 현재 100만주 이상일 것</span>",
+   "option": {
+    "alias": "listing-132_3-1-2"
+   }
+  },
+  {
+   "id": "listing-132_3-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제61조제1항제6호의 주주수 요건: 신규상장신청일 현재 200명 이상일 것</span>",
+   "option": {
+    "alias": "listing-132_3-1-3"
+   }
+  },
+  {
+   "id": "listing-132_3-2",
+   "type": "normal",
+   "content": "② 종류주권의 신규상장에는 증권의 상장 승인 및 유예에 관한 제24조를 준용한다.",
+   "option": {
+    "alias": "listing-132_3-2"
+   }
+  },
+  {
+   "id": "listing-132_3-t5",
+   "type": "normal",
+   "content": "[본조신설 2018. 12. 20.]"
+  },
+  {
+   "id": "listing-132_4",
+   "type": "heading2",
+   "content": "제132조의4(추가상장과 변경상장)",
+   "option": {
+    "alias": "listing-132_4"
+   }
+  },
+  {
+   "id": "listing-132_4-t0",
+   "type": "normal",
+   "content": "종류주권의 추가상장에는 제62조 및 제63조를 준용한다."
+  },
+  {
+   "id": "listing-132_4-t1",
+   "type": "normal",
+   "content": "[본조신설 2018. 12. 20.]"
+  },
+  {
+   "id": "listing-132_5",
+   "type": "heading2",
+   "content": "제132조의5(관리종목지정)",
+   "option": {
+    "alias": "listing-132_5"
+   }
+  },
+  {
+   "id": "listing-132_5-t0",
+   "type": "normal",
+   "content": "부동산투자회사 종류주권의 관리종목 지정 및 해제와 관련하여 제64조(제1항제2호부터 제4호까지의 규정은 제외한다)를 준용한다."
+  },
+  {
+   "id": "listing-132_5-t1",
+   "type": "normal",
+   "content": "[본조신설 2018. 12. 20.]"
+  },
+  {
+   "id": "listing-132_6",
+   "type": "heading2",
+   "content": "제132조의6(상장폐지)",
+   "option": {
+    "alias": "listing-132_6"
+   }
+  },
+  {
+   "id": "listing-132_6-t0",
+   "type": "normal",
+   "content": "부동산투자회사 종류주권의 상장폐지와 관련하여 제65조(제1항제2호부터 제4호까지의 규정은 제외한다)를 준용한다."
+  },
+  {
+   "id": "listing-132_6-t1",
+   "type": "normal",
+   "content": "[본조신설 2018. 12. 20.]"
+  }
+ ]
+}

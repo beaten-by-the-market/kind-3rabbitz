@@ -1,0 +1,149 @@
+{
+ "elements": [
+  {
+   "id": "note-ch8",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 공시규정(2026년 8월 3일 시행, 규정 제2481호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제4편 “집합투자업자등의 의결권행사에 관한 공시”에 속합니다.",
+   "option": {
+    "alias": "note-ch8"
+   }
+  },
+  {
+   "id": "ch8-amend",
+   "type": "normal",
+   "content": "<small>제4편 &lt;개정 2009. 1. 28.&gt;</small>"
+  },
+  {
+   "id": "78",
+   "type": "heading2",
+   "content": "제78조(목적)",
+   "option": {
+    "alias": "78"
+   }
+  },
+  {
+   "id": "78-t0",
+   "type": "normal",
+   "content": "이 편은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제87조\">제87조</a>제8항·제112조제7항·제186조제2항에 따라 집합투자업자, 신탁업자, 투자회사등(이하 \"집합투자업자등\"이라 한다)이 유가증권시장주권상장법인에 대한 의결권행사내용의 공시를 이행함에 있어 필요한 사항을 정함을 목적으로 한다. <small>&lt;개정 2013. 2. 22.&gt;</small>"
+  },
+  {
+   "id": "78-t1",
+   "type": "normal",
+   "content": "[전문개정 2009. 1. 28.]"
+  },
+  {
+   "id": "79",
+   "type": "heading2",
+   "content": "제79조(정의)",
+   "option": {
+    "alias": "79"
+   }
+  },
+  {
+   "id": "79-1",
+   "type": "normal",
+   "content": "① 이 편에서 \"집합투자업자\"라 함은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제8조\">제8조</a>제4항에 따른 집합투자업자를 말한다.",
+   "option": {
+    "alias": "79-1"
+   }
+  },
+  {
+   "id": "79-2",
+   "type": "normal",
+   "content": "② 이 편에서 \"투자회사등\"이라 함은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제182조\">제182조</a>제1항에 따른 투자회사등을 말한다.",
+   "option": {
+    "alias": "79-2"
+   }
+  },
+  {
+   "id": "79-3",
+   "type": "normal",
+   "content": "③ 이 편에서 \"신탁업자\"라 함은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제8조\">제8조</a>제7항에 따른 신탁업자를 말한다.",
+   "option": {
+    "alias": "79-3"
+   }
+  },
+  {
+   "id": "79-4",
+   "type": "normal",
+   "content": "④ 삭제 <small>&lt;2013. 2. 22.&gt;</small>",
+   "option": {
+    "alias": "79-4"
+   }
+  },
+  {
+   "id": "79-5",
+   "type": "normal",
+   "content": "⑤ 삭제 <small>&lt;2013. 2. 22.&gt;</small>",
+   "option": {
+    "alias": "79-5"
+   }
+  },
+  {
+   "id": "79-6",
+   "type": "normal",
+   "content": "⑥ 이 편에서 \"공시책임자\"라 함은 이사(투자회사등의 경우 법인이사·업무집행사원·업무집행조합원인 집합투자업자의 이사를 말한다) 또는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제401조의2\">제401조의2</a>제1항제3호에 해당되는 자로서 해당 집합투자업자등을 대표하여 신고업무를 수행할 수 있는 자를 말한다.",
+   "option": {
+    "alias": "79-6"
+   }
+  },
+  {
+   "id": "79-7",
+   "type": "normal",
+   "content": "⑦ 이 편에서 \"불성실공시\"란 집합투자업자등이 관련법규 및 이 편에 의한 공시의무를 성실하게 이행하지 아니한 경우를 말한다. <small>&lt;개정 2013. 2. 22.&gt;</small>",
+   "option": {
+    "alias": "79-7"
+   }
+  },
+  {
+   "id": "79-8",
+   "type": "normal",
+   "content": "⑧ 이 편에서 \"의결권공시대상법인\"이란 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제87조\">제87조</a>제8항 등에 따른 의결권공시대상법인 중 유가증권시장주권상장법인을 말한다. <small>&lt;개정 2013. 2. 22.&gt;</small>",
+   "option": {
+    "alias": "79-8"
+   }
+  },
+  {
+   "id": "79-t8",
+   "type": "normal",
+   "content": "[전문개정 2009. 1. 28.]"
+  },
+  {
+   "id": "80",
+   "type": "heading2",
+   "content": "제80조(공시의무의 성실이행 등)",
+   "option": {
+    "alias": "80"
+   }
+  },
+  {
+   "id": "80-1",
+   "type": "normal",
+   "content": "① 집합투자업자등은 관련법규 및 이 편에 따른 공시의무사항을 자발적으로 성실히 공시하여야 한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "80-1"
+   }
+  },
+  {
+   "id": "80-2",
+   "type": "normal",
+   "content": "② 집합투자업자등은 제1항에 따른 공시의무사항을 공시하기 전에는 그 내용이 증권시장에 풍문 및 보도등으로 누설 또는 유포되지 않도록 하여야 한다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "option": {
+    "alias": "80-2"
+   }
+  },
+  {
+   "id": "81",
+   "type": "heading2",
+   "content": "제81조(신고 및 서류제출방법)",
+   "option": {
+    "alias": "81"
+   }
+  },
+  {
+   "id": "81-t0",
+   "type": "normal",
+   "content": "집합투자업자등이 이 편에 따라 거래소에 공시하여야 할 사항은 문서로 작성하여 우편·인편 또는 모사전송의 방법으로 제출하여야 한다. 다만, 전자문서의 방법으로 제출하는 경우에는 이 규정 제3편에 따른다 <small>&lt;개정 2009. 1. 28., 2013. 2. 22.&gt;</small>"
+  }
+ ]
+}

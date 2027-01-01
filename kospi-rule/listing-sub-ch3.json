@@ -1,0 +1,601 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-sub-ch3",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정 시행세칙(2027년 1월 1일 시행, 규정 제2533호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-listing-sub-ch3"
+   }
+  },
+  {
+   "id": "listing-sub-ch3-jeol-1",
+   "type": "heading1",
+   "content": "제1절 채무증권"
+  },
+  {
+   "id": "listing-sub-73",
+   "type": "heading2",
+   "content": "제73조(신규상장 신청 서류 등)",
+   "option": {
+    "alias": "listing-sub-73"
+   }
+  },
+  {
+   "id": "listing-sub-73-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-86\">제86조</a>제1항 전단에 따른 채무증권의 신규상장신청서와 첨부서류는 별표 3에서 정한다.",
+   "option": {
+    "alias": "listing-sub-73-1"
+   }
+  },
+  {
+   "id": "listing-sub-73-2",
+   "type": "normal",
+   "content": "② 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-86\">제86조</a>제1항 후단에 따른 \"국채증권 상장의뢰서\"는 별지 제19호 서식과 같다.",
+   "option": {
+    "alias": "listing-sub-73-2"
+   }
+  },
+  {
+   "id": "listing-sub-73-3",
+   "type": "normal",
+   "content": "③ 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-86\">제86조</a>제2항 단서에서 \"세칙으로 정하는 때\"란 해당 채무증권의 발행일이 속하는 월의 다음 달 10일까지를 말한다.",
+   "option": {
+    "alias": "listing-sub-73-3"
+   }
+  },
+  {
+   "id": "listing-sub-73-4",
+   "type": "normal",
+   "content": "④ 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-86\">제86조</a>제3항에 따른 대표주관회사의 신규상장신청 대행은 인수 또는 매출계약에서 정하는 바에 따라야 한다.",
+   "option": {
+    "alias": "listing-sub-73-4"
+   }
+  },
+  {
+   "id": "listing-sub-74",
+   "type": "heading2",
+   "content": "제74조(일괄상장신청 등)",
+   "option": {
+    "alias": "listing-sub-74"
+   }
+  },
+  {
+   "id": "listing-sub-74-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-87\">제87조</a>제1항 후단에 따른 채무증권의 일괄상장신청서는 별지 제20호 서식과 같다.",
+   "option": {
+    "alias": "listing-sub-74-1"
+   }
+  },
+  {
+   "id": "listing-sub-74-2",
+   "type": "normal",
+   "content": "② 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-87\">제87조</a>제1항 후단에 따른 채무증권의 일괄상장신청서는 발행 계획이 확정된 연도의 직전년도 말일의 15일 전까지 제출해야 한다. 다만, 연중에 발행 계획이 확정되는 경우에는 매출이 최초 개시되는 날의 전월 15일까지 제출해야 한다.",
+   "option": {
+    "alias": "listing-sub-74-2"
+   }
+  },
+  {
+   "id": "listing-sub-74-3",
+   "type": "normal",
+   "content": "③ 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-87\">제87조</a>제2항에 따라 일괄상장신청서를 제출한 상장신청인은 매월의 발행 결과를 다음 달 20일까지 거래소에 알려야 한다. 이 경우 발행 결과의 통지는 상장신청인이 직접 하거나 대행기관을 통하여 할 수 있다.",
+   "option": {
+    "alias": "listing-sub-74-3"
+   }
+  },
+  {
+   "id": "listing-sub-74-4",
+   "type": "normal",
+   "content": "④ 거래소는 제3항의 통지내용에 따라 상장금액을 조정한다.",
+   "option": {
+    "alias": "listing-sub-74-4"
+   }
+  },
+  {
+   "id": "listing-sub-74_2",
+   "type": "heading2",
+   "content": "제74조의2(신규상장 심사요건)",
+   "option": {
+    "alias": "listing-sub-74_2"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-88\">제88조</a>제6호가목에서 \"세칙으로 정하는 자\"란 「자산유동화에 관한 법률」 제2조제2호에 따른 자산보유자로서 다음 각 호의 어느 하나에 해당하는 자를 말한다.",
+   "option": {
+    "alias": "listing-sub-74_2-1"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 한국산업은행</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-1"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 한국수출입은행</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-2"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 중소기업은행</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-3"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 은행(수산업협동조합중앙회의 신용사업 부문, 외국은행의 국내지점을 포함한다)</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-4"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 금융투자업자(투자매매업자, 투자중개업자 또는 집합투자업자에 한한다)</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-5"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 종합금융회사</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-6"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 보험사업자</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-7"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 여신전문금융회사</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-8"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 한국자산관리공사</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-9"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">10. 한국토지주택공사</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-10"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-11",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">11. 농협은행</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-11"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-12",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">12. 예금보험공사 및 정리금융기관</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-12"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-13",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">13. 중소기업진흥공단</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-13"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-14",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">14. 신용보증기금 및 기술신용보증기금</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-14"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-15",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">15. 주택도시보증공사</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-15"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-1-16",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">16. 한국주택금융공사</span>",
+   "option": {
+    "alias": "listing-sub-74_2-1-16"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-2",
+   "type": "normal",
+   "content": "② 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-88\">제88조</a>제6호나목에서 \"세칙에서 정한 등급\"이란 투자적격등급 중 AAA를 말한다.",
+   "option": {
+    "alias": "listing-sub-74_2-2"
+   }
+  },
+  {
+   "id": "listing-sub-74_2-t18",
+   "type": "normal",
+   "content": "[본조신설 2015. 11. 4.]"
+  },
+  {
+   "id": "listing-sub-75",
+   "type": "heading2",
+   "content": "제75조(재상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-75"
+   }
+  },
+  {
+   "id": "listing-sub-75-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-89\">제89조</a>제1항 본문에 따른 재상장신청서와 첨부서류는 별표 4에서 정한다."
+  },
+  {
+   "id": "listing-sub-76",
+   "type": "heading2",
+   "content": "제76조(추가상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-76"
+   }
+  },
+  {
+   "id": "listing-sub-76-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-90\">제90조</a>에 따른 채무증권의 추가상장신청서와 첨부서류는 별표 5에서 정한다."
+  },
+  {
+   "id": "listing-sub-77",
+   "type": "heading2",
+   "content": "제77조(변경상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-77"
+   }
+  },
+  {
+   "id": "listing-sub-77-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-91\">제91조</a>에 따른 채무증권의 변경상장신청서와 첨부서류는 별표 6에서 정한다."
+  },
+  {
+   "id": "listing-sub-78",
+   "type": "heading2",
+   "content": "제78조(상장폐지 사유의 적용방법)",
+   "option": {
+    "alias": "listing-sub-78"
+   }
+  },
+  {
+   "id": "listing-sub-78-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-92\">제92조</a>제1항제1호나목의 정기보고서 미제출 사유에 관하여는 제48조제1항의 보통주권에 대한 상장폐지 사유의 적용방법을 준용한다. <small>&lt;신설 2017. 3. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-78-1"
+   }
+  },
+  {
+   "id": "listing-sub-78-2",
+   "type": "normal",
+   "content": "② 삭제 <small>&lt;2023. 2. 6.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-78-2"
+   }
+  },
+  {
+   "id": "listing-sub-78-3",
+   "type": "normal",
+   "content": "③ 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-92\">제92조</a>제1항제1호바목 단서에서 \"세칙으로 정하는 경우\"란 제47조의 금융기관협약 대상기업에 해당하는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-78-3"
+   }
+  },
+  {
+   "id": "listing-sub-78-4",
+   "type": "normal",
+   "content": "④ 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-92\">제92조</a>제1항제1호사목(1)부터 (4)까지의 영업활동 상태는 잔여 사업부문의 매출액이 거래소가 정하는 최소규모에 미달하는지 여부를 기준으로 판단한다. 다만, 자본잠식(종속회사가 있는 법인은 별도재무제표상의 자본금과 자본총계를 기준으로 한다)이 없는 경우에는 예외로 할 수 있다. <small>&lt;신설 2022. 3. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-78-4"
+   }
+  },
+  {
+   "id": "listing-sub-78-5",
+   "type": "normal",
+   "content": "⑤ 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-92\">제92조</a>제1항제1호차목의 국내회계기준의 중대한 위반은 다음 각 호의 어느 하나에 해당하는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-78-5"
+   }
+  },
+  {
+   "id": "listing-sub-78-5-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 사업보고서, 사업보고서의 정정 및 증권선물위원회의 감리결과 등을 통하여 회계처리기준 위반사실이 확인되고, 해당 위반내용을 반영할 경우 상장폐지 사유에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-78-5-1"
+   }
+  },
+  {
+   "id": "listing-sub-78-5-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 회계처리기준 위반으로 해당 상장법인에 대하여 금융위원회 또는 증권선물위원회가 수사기관에 대한 고발·통보의 조치를 의결하거나 검사가 직접 공소를 제기한 사실이 확인되고, 해당 위반내용을 반영할 경우 상장폐지 사유에 해당하는 경우 <small>&lt;개정 2026. 12. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-78-5-2"
+   }
+  },
+  {
+   "id": "listing-sub-78_2",
+   "type": "heading2",
+   "content": "제78조의2(자본잠식 사유의 상장폐지 적용방법)",
+   "option": {
+    "alias": "listing-sub-78_2"
+   }
+  },
+  {
+   "id": "listing-sub-78_2-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-92\">제92조</a>제1항제1호라목의 자본잠식 사유의 경우 종속회사가 있는 법인이 <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률/제5조\">제5조</a>제1항제1호의 한국채택 국제회계기준을 적용한 때에는 연결재무제표상의 자본금과 자본총계(비지배지분을 제외한다)를 기준으로 적용한다.",
+   "option": {
+    "alias": "listing-sub-78_2-1"
+   }
+  },
+  {
+   "id": "listing-sub-78_2-2",
+   "type": "normal",
+   "content": "② 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-92\">제92조</a>제1항제1호라목의 자본잠식 사유의 경우 채무증권 상장법인이 사업보고서의 법정 제출기한까지 해당 상장폐지 사유의 해소를 입증하는 재무상태표와 제41조 각 호에 해당하는 자의 감사보고서(감사의견이 적정인 경우로 한정한다)를 제출하는 때에는 그 입증자료를 기준으로 상장폐지 사유의 해당 여부를 심사(심사 시기는 해당 입증자료의 제출기일로 한다)할 수 있다. 다만, 다음 각 호의 어느 하나에 해당하는 경우 입증자료의 제출기한은 해당 호에서 정하는 날로 한다.",
+   "option": {
+    "alias": "listing-sub-78_2-2"
+   }
+  },
+  {
+   "id": "listing-sub-78_2-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 채무증권 상장법인이 제40조의2제1항 각 호의 어느 하나에 해당하여 법정 제출기한까지 사업보고서를 제출하지 못하는 경우 : 해당 각 호에서 정하는 날</span>",
+   "option": {
+    "alias": "listing-sub-78_2-2-1"
+   }
+  },
+  {
+   "id": "listing-sub-78_2-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 채무증권 상장법인이 사업보고서를 법정 제출기한부터 10일 이내에 제출하는 경우 : 해당 사업보고서를 제출한 날</span>",
+   "option": {
+    "alias": "listing-sub-78_2-2-2"
+   }
+  },
+  {
+   "id": "listing-sub-78_2-t4",
+   "type": "normal",
+   "content": "[본조신설 2023. 2. 6.]"
+  },
+  {
+   "id": "listing-sub-79",
+   "type": "heading2",
+   "content": "제79조(신고의무)",
+   "option": {
+    "alias": "listing-sub-79"
+   }
+  },
+  {
+   "id": "listing-sub-79-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-93\">제93조</a>제1항에서 \"세칙으로 정하는 사유\"란 다음 각 호의 어느 하나를 말한다. <small>&lt;개정 2014. 10. 2., 2015. 11. 4.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-79-1"
+   }
+  },
+  {
+   "id": "listing-sub-79-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 이미 발행된 채무증권의 중도 상환의 결정이 있을 때</span>",
+   "option": {
+    "alias": "listing-sub-79-1-1"
+   }
+  },
+  {
+   "id": "listing-sub-79-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 변동금리부 채무증권의 표면이자율이 변경된 때</span>",
+   "option": {
+    "alias": "listing-sub-79-1-2"
+   }
+  },
+  {
+   "id": "listing-sub-79-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 신주인수권증권, 신주인수권부사채권, 전환사채권 또는 교환사채권이 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-79-1-3"
+   }
+  },
+  {
+   "id": "listing-sub-79-1-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 해당 증권의 신주인수권의 행사, 전환청구권의 행사 또는 교환청구권의 행사가 있을 경우</span>",
+   "option": {
+    "alias": "listing-sub-79-1-3-ga"
+   }
+  },
+  {
+   "id": "listing-sub-79-1-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 해당 증권의 신주인수권행사가격, 전환가격 또는 교환가격 등의 변경이 있을 경우. 이 경우 그에 관한 이사회 의사록 사본을 제출한다.</span>",
+   "option": {
+    "alias": "listing-sub-79-1-3-na"
+   }
+  },
+  {
+   "id": "listing-sub-79-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 조건부자본증권이 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-79-1-4"
+   }
+  },
+  {
+   "id": "listing-sub-79-1-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 조건부자본증권이 주식전환 사유가 발생하거나 채무재조정 사유가 발생하여 상장금액의 일부 변경이 있을 경우</span>",
+   "option": {
+    "alias": "listing-sub-79-1-4-ga"
+   }
+  },
+  {
+   "id": "listing-sub-79-1-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 전환형 조건부자본증권의 전환가격의 변경이 있을 경우. 이 경우 그에 관한 이사회 의사록 사본을 제출한다.</span>",
+   "option": {
+    "alias": "listing-sub-79-1-4-na"
+   }
+  },
+  {
+   "id": "listing-sub-79-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 그 밖에 채무증권에 관한 권리, 이익 또는 취급에 관련된 중요한 사실이 발생한 때</span>",
+   "option": {
+    "alias": "listing-sub-79-1-5"
+   }
+  },
+  {
+   "id": "listing-sub-79-2",
+   "type": "normal",
+   "content": "② 제1항제3호가목에 따른 신주인수권행사보고서, 전환청구권행사보고서 또는 교환청구권행사보고서는 매월 말일을 기준으로 별지 제21호 서식으로 작성한다. <small>&lt;개정 2014. 10. 2.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-79-2"
+   }
+  },
+  {
+   "id": "listing-sub-ch3-jeol-2",
+   "type": "heading1",
+   "content": "제2절 외국채무증권"
+  },
+  {
+   "id": "listing-sub-80",
+   "type": "heading2",
+   "content": "제80조(신규상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-80"
+   }
+  },
+  {
+   "id": "listing-sub-80-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-94\">제94조</a>제1항에 따른 외국채무증권의 신규상장신청서와 첨부서류는 별표 3에서 정한다."
+  },
+  {
+   "id": "listing-sub-81",
+   "type": "heading2",
+   "content": "제81조(추가상장 및 변경상장 신청 서류)",
+   "option": {
+    "alias": "listing-sub-81"
+   }
+  },
+  {
+   "id": "listing-sub-81-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-96\">제96조</a>에 따른 외국채무증권의 추가상장신청서와 첨부서류는 별표 5에서 정한다.",
+   "option": {
+    "alias": "listing-sub-81-1"
+   }
+  },
+  {
+   "id": "listing-sub-81-2",
+   "type": "normal",
+   "content": "② 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-96\">제96조</a>에 따른 외국채무증권의 변경상장신청서와 첨부서류는 별표 6에서 정한다.",
+   "option": {
+    "alias": "listing-sub-81-2"
+   }
+  },
+  {
+   "id": "listing-sub-82",
+   "type": "heading2",
+   "content": "제82조(신고의무)",
+   "option": {
+    "alias": "listing-sub-82"
+   }
+  },
+  {
+   "id": "listing-sub-82-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-98\">제98조</a>에서 \"세칙으로 정하는 사유\"란 다음 각 호의 어느 하나를 말한다."
+  },
+  {
+   "id": "listing-sub-82-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 국내에서의 외국채무증권의 발행</span>",
+   "option": {
+    "alias": "listing-sub-82-0-1"
+   }
+  },
+  {
+   "id": "listing-sub-82-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 상장 외국채무증권의 상환 및 매입소각</span>",
+   "option": {
+    "alias": "listing-sub-82-0-2"
+   }
+  },
+  {
+   "id": "listing-sub-82-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 상장 외국채무증권에 관한 신탁계약, 발행계약 또는 모집위탁계약의 변경</span>",
+   "option": {
+    "alias": "listing-sub-82-0-3"
+   }
+  },
+  {
+   "id": "listing-sub-82-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 상장대리인의 변경 또는 상장대리인 선임계약의 내용이 변경되었을 때</span>",
+   "option": {
+    "alias": "listing-sub-82-0-4"
+   }
+  },
+  {
+   "id": "listing-sub-82-0-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 해외증권시장으로부터의 상장폐지, 매매거래정지 등 상장관리상 필요한 조치가 있을 때</span>",
+   "option": {
+    "alias": "listing-sub-82-0-5"
+   }
+  },
+  {
+   "id": "listing-sub-82-0-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 그 밖에 외국채무증권에 관한 권리, 이익 또는 취급에 관련된 중요한 사실이 발생한 때</span>",
+   "option": {
+    "alias": "listing-sub-82-0-6"
+   }
+  }
+ ]
+}

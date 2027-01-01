@@ -1,0 +1,657 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch20",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제5편 “파생결합증권 등”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch20"
+   }
+  },
+  {
+   "id": "listing-139",
+   "type": "heading2",
+   "content": "제139조(상장예비심사)",
+   "option": {
+    "alias": "listing-139"
+   }
+  },
+  {
+   "id": "listing-139-1",
+   "type": "normal",
+   "content": "① 주식워런트증권의 신규상장신청인은 제140조에 따라 신규상장을 신청하기 전에 세칙으로 정하는 상장예비심사신청서와 첨부서류를 거래소에 제출하여 상장예비심사를 받아야 한다.",
+   "option": {
+    "alias": "listing-139-1"
+   }
+  },
+  {
+   "id": "listing-139-2",
+   "type": "normal",
+   "content": "② 거래소는 신규상장신청인이 상장예비심사를 위해 제1항에 따라 제출한 상장예비심사신청서와 첨부서류에 대하여 제140조제2항 및 제3항에 따라 심사한다. <small>&lt;신설 2022. 12. 7.&gt;&lt;종전 제2항은 제3항으로 이동 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-139-2"
+   }
+  },
+  {
+   "id": "listing-139-3",
+   "type": "normal",
+   "content": "③ 거래소는 상장예비심사신청서를 접수한 날부터 1주일 이내에 상장예비심사 결과를 해당 주식워런트증권의 신규상장신청인과 금융위원회에 서면으로 알린다.",
+   "option": {
+    "alias": "listing-139-3"
+   }
+  },
+  {
+   "id": "listing-139-4",
+   "type": "normal",
+   "content": "④ 제2항에도 불구하고 상장예비심사신청서와 첨부서류의 정정·보완, 그 밖의 불가피한 사유가 있을 때에는 상장예비심사와 결과 통지를 연기할 수 있다. 이 경우 거래소는 그 사유와 예상처리기간을 명시하여 해당 주식워런트증권의 신규상장신청인에게 서면으로 알린다.",
+   "option": {
+    "alias": "listing-139-4"
+   }
+  },
+  {
+   "id": "listing-139-5",
+   "type": "normal",
+   "content": "⑤ 제2항의 상장예비심사 결과를 통지한 후에 다음 각 호의 어느 하나에 해당되어 상장예비심사 결과에 중대한 영향을 미친다고 거래소가 인정하는 경우에는 해당 상장예비심사 결과의 효력을 인정하지 않을 수 있다.",
+   "option": {
+    "alias": "listing-139-5"
+   }
+  },
+  {
+   "id": "listing-139-5-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 경영상 중대한 사실이 생긴 경우</span>",
+   "option": {
+    "alias": "listing-139-5-1"
+   }
+  },
+  {
+   "id": "listing-139-5-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 투자자 보호에 중요한 사항이 상장예비심사신청서에 거짓으로 적혀있거나 빠져있는 사실이 발견된 경우</span>",
+   "option": {
+    "alias": "listing-139-5-2"
+   }
+  },
+  {
+   "id": "listing-139-5-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 상장예비심사 결과를 통지받은 날부터 3개월 이내에 주식워런트증권 신규상장신청서를 제출하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-139-5-3"
+   }
+  },
+  {
+   "id": "listing-139-6",
+   "type": "normal",
+   "content": "⑥ 거래소는 제5항에 따라 상장예비심사 결과의 효력을 인정하지 않는 결정을 한 경우에는 그 사실을 공표하고, 상장예비심사신청인과 금융위원회에 알려야 한다. <small>&lt;개정 2022. 12. 7.&gt;&lt;제5항에서 이동, 종전 제6항은 제7항으로 이동 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-139-6"
+   }
+  },
+  {
+   "id": "listing-139-7",
+   "type": "normal",
+   "content": "⑦ 주식워런트증권의 신규상장신청인은 상장예비심사를 신청한 후에 해당 주식워런트증권의 상장일 전일까지 세칙으로 정하는 서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-139-7"
+   }
+  },
+  {
+   "id": "listing-140",
+   "type": "heading2",
+   "content": "제140조(신규상장)",
+   "option": {
+    "alias": "listing-140"
+   }
+  },
+  {
+   "id": "listing-140-1",
+   "type": "normal",
+   "content": "① 주식워런트증권 신규상장신청인이 거래소의 상장예비심사를 통과한 후에 주식워런트증권을 신규상장하려면 상장예비심사 결과를 통지받은 날부터 3개월 이내에 세칙으로 정하는 신규상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-140-1"
+   }
+  },
+  {
+   "id": "listing-140-2",
+   "type": "normal",
+   "content": "② 주식워런트증권의 신규상장은 다음 각 호의 요건을 모두 충족해야 한다. <small>&lt;개정 2014. 6. 18., 2015. 2. 11., 2015. 12. 16., 2018. 1. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-140-2"
+   }
+  },
+  {
+   "id": "listing-140-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 인가: 신규상장신청인이 증권과 장외파생상품을 대상으로 하는 투자매매업 인가를 받은 금융투자회사일 것</span>",
+   "option": {
+    "alias": "listing-140-2-1"
+   }
+  },
+  {
+   "id": "listing-140-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 순자본비율: 신규상장신청인의 순자본비율이 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제166조의2\">제166조의2</a>제1항제3호에서 정하는 비율 이상일 것</span>",
+   "option": {
+    "alias": "listing-140-2-2"
+   }
+  },
+  {
+   "id": "listing-140-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 기초자산: 기초자산이 다음 각 목의 어느 하나에 해당할 것</span>",
+   "option": {
+    "alias": "listing-140-2-3"
+   }
+  },
+  {
+   "id": "listing-140-2-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 코스피200지수를 구성하는 종목 중 거래대금 상위 100위 이내의 종목으로서 세칙으로 정하는 종목 또는 해당 복수종목의 바스켓</span>",
+   "option": {
+    "alias": "listing-140-2-3-ga"
+   }
+  },
+  {
+   "id": "listing-140-2-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 코스닥150지수를 구성하는 종목 중 시가총액을 감안하여 세칙으로 정하는 종목 또는 해당 복수종목의 바스켓</span>",
+   "option": {
+    "alias": "listing-140-2-3-na"
+   }
+  },
+  {
+   "id": "listing-140-2-3-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 다음의 요건을 모두 충족하는 것으로서 세칙으로 정하는 주가지수. 이 경우 해당 주가지수에 관한 법적 권한을 가진 자와 사전에 그 주가지수의 사용 등에 관하여 계약을 체결해야 한다.</span>",
+   "option": {
+    "alias": "listing-140-2-3-da"
+   }
+  },
+  {
+   "id": "listing-140-2-3-da-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 거래소 또는 지수산출전문기관이 산출할 것</span>",
+   "option": {
+    "alias": "listing-140-2-3-da-1"
+   }
+  },
+  {
+   "id": "listing-140-2-3-da-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 유가증권시장, 코스닥시장, 유가증권시장과 코스닥시장 또는 적격 해외증권시장을 대상으로 산출할 것</span>",
+   "option": {
+    "alias": "listing-140-2-3-da-2"
+   }
+  },
+  {
+   "id": "listing-140-2-3-da-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 해당 주가지수를 거래대상으로 하는 주가지수선물 또는 주가지수옵션시장이 있을 것</span>",
+   "option": {
+    "alias": "listing-140-2-3-da-3"
+   }
+  },
+  {
+   "id": "listing-140-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 공모: 주식워런트증권이 모집·매출로 발행되었을 것</span>",
+   "option": {
+    "alias": "listing-140-2-4"
+   }
+  },
+  {
+   "id": "listing-140-2-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 발행총액: 주식워런트증권의 발행총액이 10억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-140-2-5"
+   }
+  },
+  {
+   "id": "listing-140-2-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 잔존권리행사기간: 주식워런트증권의 잔존권리행사기간이 상장 신청일 현재 3개월 이상 3년 이내일 것</span>",
+   "option": {
+    "alias": "listing-140-2-6"
+   }
+  },
+  {
+   "id": "listing-140-2-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 유동성공급: 신규상장신청인이 유동성공급자로서 직접 유동성공급계획을 제출할 것. 다만, 유동성공급자 중 1사 이상과 유동성공급계약을 체결할 경우에는 세칙으로 정하는 사항을 포함하는 유동성공급계약을 체결할 것</span>",
+   "option": {
+    "alias": "listing-140-2-7"
+   }
+  },
+  {
+   "id": "listing-140-3",
+   "type": "normal",
+   "content": "③ 거래소는 제2항의 요건을 충족하는 주식워런트증권을 상장하는 것이 적합한지에 대하여 다음 각 호를 종합적으로 고려하여 심사한다. <small>&lt;신설 2022. 12. 7.&gt;&lt;종전 제3항은 제4항으로 이동 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-140-3"
+   }
+  },
+  {
+   "id": "listing-140-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 기초자산요건과 발행요건 등에 비추어 상품 적합성이 인정될 것</span>",
+   "option": {
+    "alias": "listing-140-3-1"
+   }
+  },
+  {
+   "id": "listing-140-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 주식워런트증권 발행, 상장, 유동성공급 및 신고(공시) 등 업무수행과 관련하여 상장신청인 등의 적격성이 인정될 것</span>",
+   "option": {
+    "alias": "listing-140-3-2"
+   }
+  },
+  {
+   "id": "listing-140-4",
+   "type": "normal",
+   "content": "④ 거래소는 제1항에 따른 신규상장신청일부터 지체 없이 해당 신규상장신청인에게 신규상장 승인 여부를 알려야 한다.",
+   "option": {
+    "alias": "listing-140-4"
+   }
+  },
+  {
+   "id": "listing-140-5",
+   "type": "normal",
+   "content": "⑤ 거래소는 제2항과 제3항에 따라 심사한 결과 해당 주식워런트증권의 상장이 공익 실현과 투자자 보호에 적합하지 않다고 인정하는 경우에는 상장을 거부할 수 있다. <small>&lt;개정 2022. 12. 7.&gt;&lt;제4항에서 이동 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-140-5"
+   }
+  },
+  {
+   "id": "listing-141",
+   "type": "heading2",
+   "content": "제141조(추가상장)",
+   "option": {
+    "alias": "listing-141"
+   }
+  },
+  {
+   "id": "listing-141-1",
+   "type": "normal",
+   "content": "① 주식워런트증권 상장법인이 이미 상장되어 있는 주식워런트증권과 권리의 내용이 같은 종목을 새로이 발행하여 이를 상장하려면 세칙으로 정하는 추가상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-141-1"
+   }
+  },
+  {
+   "id": "listing-141-2",
+   "type": "normal",
+   "content": "② 제1항에 따라 추가로 상장하는 종목은 추가상장신청일을 기준으로 다음 각 호의 요건을 모두 충족해야 한다. 다만, 제1호의 경우에는 추가상장에 관한 상장예비심사 신청일을 기준으로 판단한다. <small>&lt;개정 2015. 2. 11., 2018. 1. 31., 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-141-2"
+   }
+  },
+  {
+   "id": "listing-141-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 주식워런트증권 상장법인 또는 유동성공급자가 상장수량의 100분의 20 미만의 수량을 보유하고 있을 것</span>",
+   "option": {
+    "alias": "listing-141-2-1"
+   }
+  },
+  {
+   "id": "listing-141-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 추가로 발행하는 주식워런트증권의 발행총액이 신규상장 발행총액 이내일 것</span>",
+   "option": {
+    "alias": "listing-141-2-2"
+   }
+  },
+  {
+   "id": "listing-141-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 주식워런트증권의 잔존권리행사기간이 1개월 이상일 것</span>",
+   "option": {
+    "alias": "listing-141-2-3"
+   }
+  },
+  {
+   "id": "listing-141-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제140조제2항제1호의 인가 요건, 같은 항 제2호의 순자본비율 요건, 같은 항 제3호의 기초자산 요건, 같은 항 제4호의 공모 요건과 같은 항 제7호의 유동성공급 요건을 충족할 것</span>",
+   "option": {
+    "alias": "listing-141-2-4"
+   }
+  },
+  {
+   "id": "listing-141-2-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 제140조제3항의 요건을 충족할 것</span>",
+   "option": {
+    "alias": "listing-141-2-5"
+   }
+  },
+  {
+   "id": "listing-141-3",
+   "type": "normal",
+   "content": "③ 주식워런트증권의 추가상장에는 상장예비심사에 관한 제139조의 규정(제2항은 제외한다)과 신규상장에 관한 제140조제1항·제4항·제5항의 규정을 준용한다. <small>&lt;개정 2014. 8. 27., 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-141-3"
+   }
+  },
+  {
+   "id": "listing-142",
+   "type": "heading2",
+   "content": "제142조(변경상장)",
+   "option": {
+    "alias": "listing-142"
+   }
+  },
+  {
+   "id": "listing-142-1",
+   "type": "normal",
+   "content": "① 주식워런트증권 상장법인이 해당 증권의 종목명 또는 수량을 변경하였을 경우에는 세칙으로 정하는 변경상장신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-142-1"
+   }
+  },
+  {
+   "id": "listing-142-2",
+   "type": "normal",
+   "content": "② 제1항의 변경상장 신청은 해당 변경사유의 효력이 생긴 후에 지체 없이 해야 한다.",
+   "option": {
+    "alias": "listing-142-2"
+   }
+  },
+  {
+   "id": "listing-143",
+   "type": "heading2",
+   "content": "제143조(상장폐지)",
+   "option": {
+    "alias": "listing-143"
+   }
+  },
+  {
+   "id": "listing-143-1",
+   "type": "normal",
+   "content": "① 거래소는 다음 각 호의 어느 하나에 해당하는 경우에는 해당 주식워런트증권을 상장폐지한다. <small>&lt;개정 2014. 6. 18., 2014. 8. 27., 2015. 2. 11.&gt;</small>",
+   "option": {
+    "alias": "listing-143-1"
+   }
+  },
+  {
+   "id": "listing-143-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 상장법인 부적격: 주식워런트증권 상장법인이 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-1"
+   }
+  },
+  {
+   "id": "listing-143-1-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 제140조제2항제1호에 따른 인가가 취소되거나, 영업이 정지되어 주식워런트증권 관련 업무 수행이 불가능한 경우</span>",
+   "option": {
+    "alias": "listing-143-1-1-ga"
+   }
+  },
+  {
+   "id": "listing-143-1-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 제140조제2항제2호의 순자본비율이 「금융투자업규정」 별표10의2제1호가목에서 정하는 비율에 미달한 경우</span>",
+   "option": {
+    "alias": "listing-143-1-1-na"
+   }
+  },
+  {
+   "id": "listing-143-1-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 최근 사업연도의 재무제표에 대한 감사인의 감사의견이 부적정 또는 의견거절인 경우</span>",
+   "option": {
+    "alias": "listing-143-1-1-da"
+   }
+  },
+  {
+   "id": "listing-143-1-1-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 법률에 따른 해산 사유(합병, 분할, 분할합병에 따른 해산 사유는 제외한다)가 발생한 경우</span>",
+   "option": {
+    "alias": "listing-143-1-1-ra"
+   }
+  },
+  {
+   "id": "listing-143-1-1-ma",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 주식워런트증권 상장법인이 발행한 어음이나 수표가 최종부도로 처리되거나 은행과의 거래가 정지된 경우</span>",
+   "option": {
+    "alias": "listing-143-1-1-ma"
+   }
+  },
+  {
+   "id": "listing-143-1-1-ba",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">바. 회생절차개시신청 또는 파산신청과 관련하여 다음의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-1-ba"
+   }
+  },
+  {
+   "id": "listing-143-1-1-ba-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 주식워런트증권 상장법인이 「<a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">채무자 회생 및 파산에 관한 법률</a>」에 따른 회생절차개시신청 또는 파산신청을 하는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-1-ba-1"
+   }
+  },
+  {
+   "id": "listing-143-1-1-ba-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">채무자 회생 및 파산에 관한 법률</a>」에 따라 주식워런트증권 상장법인 이외의 자가 주식워런트증권 상장법인에 대한 회생절차개시신청 또는 파산신청을 하고 1개월 이내에 그 사유가 해소되지 아니하거나, 법원의 회생절차개시결정 또는 파산선고가 있는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-1-ba-2"
+   }
+  },
+  {
+   "id": "listing-143-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 기초자산 상장폐지 등: 기초자산이 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-2"
+   }
+  },
+  {
+   "id": "listing-143-1-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 주식워런트증권의 기초자산인 주권이 상장폐지 되는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-2-ga"
+   }
+  },
+  {
+   "id": "listing-143-1-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 주식워런트증권의 기초자산인 주가지수가 다음의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-2-na"
+   }
+  },
+  {
+   "id": "listing-143-1-2-na-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 주가지수를 산출할 수 없거나 이용할 수 없게 되는 경우. 다만, 주가지수 산출의 단절 등 일시적인 중단은 제외한다.</span>",
+   "option": {
+    "alias": "listing-143-1-2-na-1"
+   }
+  },
+  {
+   "id": "listing-143-1-2-na-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 주가지수의 산출기준이 변경된 경우. 다만, 관련 법령의 변경 등 불가피한 사유가 존재하고 투자자 보호에 문제가 없다고 거래소가 인정하는 경우는 제외한다.</span>",
+   "option": {
+    "alias": "listing-143-1-2-na-2"
+   }
+  },
+  {
+   "id": "listing-143-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 권리행사 완료 등: 주식워런트증권의 권리행사기간만료, 권리행사완료, 권리행사조건의 달성으로 권리행사내용이 확정된 경우 또는 최종거래일이 도래한 경우</span>",
+   "option": {
+    "alias": "listing-143-1-3"
+   }
+  },
+  {
+   "id": "listing-143-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 유동성공급: 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-4"
+   }
+  },
+  {
+   "id": "listing-143-1-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 주식워런트증권 상장법인이 직접 유동성을 제공하는 경우로서 유동성공급을 할 수 없게 된 날부터 1개월 이내에 다른 유동성공급자와 유동성공급계약을 체결하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-143-1-4-ga"
+   }
+  },
+  {
+   "id": "listing-143-1-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 제140조제2항제7호에 따른 유동성공급계약을 체결한 유동성공급자가 없게 되고, 그날부터 1개월 이내에 다른 유동성공급자와 유동성공급계약을 체결하지 않거나 유동성공급계획(주식워런트증권 상장법인이 직접 유동성을 제공하는 경우로 한정한다. 이하 이 조에서 같다)을 제출하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-143-1-4-na"
+   }
+  },
+  {
+   "id": "listing-143-1-4-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 유동성공급회원 교체기준에 해당하게 된 경우로서 그로부터 1개월 이내에 다른 유동성공급자와 유동성공급계약을 체결하지 않거나 유동성공급계획을 제출하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-143-1-4-da"
+   }
+  },
+  {
+   "id": "listing-143-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 전부보유: 주식워런트증권 상장법인 또는 유동성공급자가 상장된 주식워런트증권을 전부 보유한 사실이 세칙으로 정하는 바에 따라 확인되고 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-5"
+   }
+  },
+  {
+   "id": "listing-143-1-5-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 전부보유일부터 직전 1개월 동안의 누적거래량이 상장증권수의 100분의 1에 미달하는 경우. 다만, 상장 후 2개월이 경과되지 않은 종목은 제외한다.</span>",
+   "option": {
+    "alias": "listing-143-1-5-ga"
+   }
+  },
+  {
+   "id": "listing-143-1-5-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 전부보유일부터 1개월 동안 거래가 없는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-5-na"
+   }
+  },
+  {
+   "id": "listing-143-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 신고의무 위반: 주식워런트증권 상장법인이 고의, 중과실 또는 상습적으로 신고의무를 위반한 경우</span>",
+   "option": {
+    "alias": "listing-143-1-6"
+   }
+  },
+  {
+   "id": "listing-143-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 그 밖에 공익 실현과 투자자 보호를 위하여 주식워런트증권의 상장폐지가 필요하다고 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-143-1-7"
+   }
+  },
+  {
+   "id": "listing-143-2",
+   "type": "normal",
+   "content": "② 제1항제1호나목에도 불구하고 거래소는 주식워런트증권 상장법인이 순자본비율 미달 사유에 해당한 경우라도 해당 상장법인이 제출한 주식워런트증권 매수계획이 적정하고 투자자 보호를 위하여 필요하다고 인정하는 경우에는 3개월 이내에서 거래소가 정하는 기간 동안 상장폐지를 유예할 수 있다. <small>&lt;개정 2015. 2. 11., 2015. 12. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-143-2"
+   }
+  },
+  {
+   "id": "listing-144",
+   "type": "heading2",
+   "content": "제144조(최종거래일)",
+   "option": {
+    "alias": "listing-144"
+   }
+  },
+  {
+   "id": "listing-144-t0",
+   "type": "normal",
+   "content": "주식워런트증권의 최종거래일은 다음 각 호의 구분과 같다."
+  },
+  {
+   "id": "listing-144-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 현금결제인 경우: 권리행사기간 만료일(권리행사가 일정기간 수회에 이르는 경우에는 최종만료일을 기준으로 한다. 이하 같다) 2일(매매거래일을 기준으로 한다) 전. 다만, 만기평가가격 기준일이 최종거래일 전인 경우에는 만기평가가격 기준일로 한다.</span>",
+   "option": {
+    "alias": "listing-144-0-1"
+   }
+  },
+  {
+   "id": "listing-144-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 실물인수도결제가 포함된 경우: 권리행사기간 만료일 5일(매매거래일을 기준으로 한다) 전</span>",
+   "option": {
+    "alias": "listing-144-0-2"
+   }
+  },
+  {
+   "id": "listing-145",
+   "type": "heading2",
+   "content": "제145조(신고의무 등)",
+   "option": {
+    "alias": "listing-145"
+   }
+  },
+  {
+   "id": "listing-145-1",
+   "type": "normal",
+   "content": "① 주식워런트증권 상장법인은 거래소가 상장관리에 필요하다고 인정하여 세칙으로 정하는 사유가 발생한 경우에는 그 내용을 세칙으로 정하는 기한까지 거래소에 신고해야 한다.",
+   "option": {
+    "alias": "listing-145-1"
+   }
+  },
+  {
+   "id": "listing-145-2",
+   "type": "normal",
+   "content": "② 거래소는 주식워런트증권과 관련하여 제143조의 상장폐지 사유에 해당하거나 그에 준하는 사항에 관한 풍문과 보도의 사실확인을 위하여 주식워런트증권 상장법인에 해명을 요구할 수 있다.",
+   "option": {
+    "alias": "listing-145-2"
+   }
+  },
+  {
+   "id": "listing-145-3",
+   "type": "normal",
+   "content": "③ 주식워런트증권 상장법인은 기초자산인 주권의 권리내용이 변경되거나 주식워런트증권이 상장폐지 사유에 해당되는 경우 등에는 세칙으로 정하는 바에 따라 주식워런트증권의 발행조건을 변경할 수 있다.",
+   "option": {
+    "alias": "listing-145-3"
+   }
+  },
+  {
+   "id": "listing-145-4",
+   "type": "normal",
+   "content": "④ 주식워런트증권의 상장법인은 제1항에 따른 신고업무를 담당하는 직원을 정하고 그 직원 중 책임자를 지정해야 한다. 이 경우 담당직원과 책임자를 지정하거나 변경하는 경우에는 그 내용을 거래소에 알려야 한다.",
+   "option": {
+    "alias": "listing-145-4"
+   }
+  },
+  {
+   "id": "listing-145-5",
+   "type": "normal",
+   "content": "⑤ 주식워런트증권 상장법인이 다른 유동성공급자를 통해 유동성공급을 하는 경우에는 세칙으로 정하는 사항을 준수해야 한다.",
+   "option": {
+    "alias": "listing-145-5"
+   }
+  }
+ ]
+}

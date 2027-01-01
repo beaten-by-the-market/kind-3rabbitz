@@ -1,0 +1,371 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-sub-ch6",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정 시행세칙(2027년 1월 1일 시행, 규정 제2533호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "option": {
+    "alias": "note-listing-sub-ch6"
+   }
+  },
+  {
+   "id": "listing-sub-126",
+   "type": "heading2",
+   "content": "제126조(매매거래정지 및 해제)",
+   "option": {
+    "alias": "listing-sub-126"
+   }
+  },
+  {
+   "id": "listing-sub-126-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-153\">제153조</a>제1항제9호나목 단서에서 \"세칙으로 정하는 최대주주 변경\"이란 제27조에 따라 보통주권 또는 외국주권등 상장법인의 경영권이 변동되는 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-126-1"
+   }
+  },
+  {
+   "id": "listing-sub-126-2",
+   "type": "normal",
+   "content": "② 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-153\">제153조</a>제1항제16호에서 \"세칙으로 정하는 경우\"란 다음 각 호의 경우를 말한다.",
+   "option": {
+    "alias": "listing-sub-126-2"
+   }
+  },
+  {
+   "id": "listing-sub-126-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 자본감소·주식병합 등의 사유로 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-46\">제46조</a>에 따른 변경상장시 유통주식수(규정 제18조제7호에 따른 유동주식수에서 유동주식수 중 최대주주등이 소유한 주식을 제외한 주식수를 말한다. 이하 같다)가 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-126-2-1"
+   }
+  },
+  {
+   "id": "listing-sub-126-2-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 해당 법인의 발행주식총수 대비 100분의 1 미만인 경우</span>",
+   "option": {
+    "alias": "listing-sub-126-2-1-ga"
+   }
+  },
+  {
+   "id": "listing-sub-126-2-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 10만주 미만인 경우</span>",
+   "option": {
+    "alias": "listing-sub-126-2-1-na"
+   }
+  },
+  {
+   "id": "listing-sub-126-2-1_2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1의2. 주식워런트증권의 기초자산인 주권이 자본감소 등의 사유로 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-46\">제46조</a>에 따라 변경상장하는 경우로서 업무규정 제37조제1항에 따라 결정된 가격을 기준가격으로 하는 경우</span>",
+   "option": {
+    "alias": "listing-sub-126-2-1_2"
+   }
+  },
+  {
+   "id": "listing-sub-126-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 주권상장법인이 제19조제1항제1호가목에 따른 개선계획을 포함한 개선계획서를 제출하여 같은 조 제3항 및 제7항제1호에 따라 개선기간을 부여 받은 경우로서 당해 사업연도 감사의견 변경을 통한 감사의견이 감사범위 제한에 따른 한정인 경우</span>",
+   "option": {
+    "alias": "listing-sub-126-2-2"
+   }
+  },
+  {
+   "id": "listing-sub-126-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 주권상장법인이 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-78_2\">제78조의2</a>의 의무를 위반하여 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-157_3\">제157조의3</a>에 따라 위약금을 부과받는 경우 <small>&lt;개정 2026. 7. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-126-2-3"
+   }
+  },
+  {
+   "id": "listing-sub-126-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 그 밖에 공익 실현과 투자자 보호를 위하여 거래소가 필요하다고 인정하는 경우 <small>&lt;신설 2026. 7. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-126-2-4"
+   }
+  },
+  {
+   "id": "listing-sub-126-3",
+   "type": "normal",
+   "content": "③ 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-153\">제153조</a>제2항제10호에서 \"세칙으로 정하는 날\"이란 다음 각 호의 구분에 따른 날을 말한다. <small>&lt;개정 2019. 4. 29., 2020. 4. 14.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-126-3"
+   }
+  },
+  {
+   "id": "listing-sub-126-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제2항제1호에 해당하는 경우: 다음 각 목의 어느 하나에 해당하는 날</span>",
+   "option": {
+    "alias": "listing-sub-126-3-1"
+   }
+  },
+  {
+   "id": "listing-sub-126-3-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 제2항제1호가목에 해당하는 경우: 유통주식수가 보통주식총수 대비 100분의 3이상이 된 경우</span>",
+   "option": {
+    "alias": "listing-sub-126-3-1-ga"
+   }
+  },
+  {
+   "id": "listing-sub-126-3-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 제2항제1호나목에 해당하는 경우: 유통주식수가 30만주 이상이 된 경우</span>",
+   "option": {
+    "alias": "listing-sub-126-3-1-na"
+   }
+  },
+  {
+   "id": "listing-sub-126-3-1-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 제2항제1호가목 및 나목에 해당하는 경우: 유통주식수가 보통주식총수 대비 100분의 3이상이면서 30만주 이상이 된 경우</span>",
+   "option": {
+    "alias": "listing-sub-126-3-1-da"
+   }
+  },
+  {
+   "id": "listing-sub-126-3-1_2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1의2. 제2항제1호의2에 해당하는 경우: 기초자산인 주권의 변경상장일</span>",
+   "option": {
+    "alias": "listing-sub-126-3-1_2"
+   }
+  },
+  {
+   "id": "listing-sub-126-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제2항제2호에 해당하는 경우: 당해 사업연도 감사보고서상 감사의견이 적정 또는 한정(감사범위 제한에 따른 한정은 제외한다)인 것을 확인한 날 또는 차기 사업연도 감사보고서상 감사의견을 확인한 날</span>",
+   "option": {
+    "alias": "listing-sub-126-3-2"
+   }
+  },
+  {
+   "id": "listing-sub-126-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제2항제3호에 해당하는 경우: 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-157_3\">제157조의3</a>제3항에 따라 상장계약위약금 부과 사실 등을 공표한 다음 날 <small>&lt;개정 2026. 7. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-126-3-3"
+   }
+  },
+  {
+   "id": "listing-sub-126-3-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제2항제4호에 해당하는 경우: 해당 매매거래정지 사유가 해소되었다고 인정되는 날 <small>&lt;신설 2026. 7. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-126-3-4"
+   }
+  },
+  {
+   "id": "listing-sub-126-4",
+   "type": "normal",
+   "content": "④ 거래소는 투자자 보호 및 시장관리를 위해 필요한 경우에는 다자간매매체결회사에 매매거래정지에 관한 정보를 제공할 수 있다. <small>&lt;신설 2025. 2. 27.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-126-4"
+   }
+  },
+  {
+   "id": "listing-sub-126-5",
+   "type": "normal",
+   "content": "⑤ 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-153\">제153조</a>제4항제2호에서 \"세칙에서 정하는 날\"이란 다음 각 호의 어느 하나에 해당하는 날을 말한다. <small>&lt;신설 2026. 12. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-126-5"
+   }
+  },
+  {
+   "id": "listing-sub-126-5-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-48\">제48조</a>제1항제9호 각 목의 요건 중 어느 하나라도 충족하지 못하는 것이 확정된 날 <small>&lt;신설 2026. 12. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-126-5-1"
+   }
+  },
+  {
+   "id": "listing-sub-126-5-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제48조제8항 각 호의 어느 하나에 해당하는 날 <small>&lt;신설 2026. 12. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-126-5-2"
+   }
+  },
+  {
+   "id": "listing-sub-127",
+   "type": "heading2",
+   "content": "제127조(우회상장 공표기준 및 공표기간)",
+   "option": {
+    "alias": "listing-sub-127"
+   }
+  },
+  {
+   "id": "listing-sub-127-t0",
+   "type": "normal",
+   "content": "규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-156\">제156조</a>에서 \"세칙으로 정하는 바\"란 제31조제2항 각 호에서 정하는 날이 속하는 사업연도의 다음 사업연도에 대한 사업보고서의 법정제출기한까지 증권정보단말기 등의 시세표상에 \"우회상장\" 표시를 하는 것을 말한다."
+  },
+  {
+   "id": "listing-sub-127_2",
+   "type": "heading2",
+   "content": "제127조의2(주가순자산비율 하위기업 선정 및 공표)",
+   "option": {
+    "alias": "listing-sub-127_2"
+   }
+  },
+  {
+   "id": "listing-sub-127_2-1",
+   "type": "normal",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-157_2\">제157조의2</a>제1항에서 \"세칙으로 정하는 정기보고서\"란 최근 6개의 정기보고서(분기보고서를 제외한다. 이하 같다) 및 그 직전 정기보고서를 말한다. <small>&lt;신설 2026. 9. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-127_2-1"
+   }
+  },
+  {
+   "id": "listing-sub-127_2-2",
+   "type": "normal",
+   "content": "② 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-157_2\">제157조의2</a>제1항에서 \"세칙으로 정하는 요건\"이란 다음 각 호의 어느 하나를 말한다. <small>&lt;개정 2026. 9. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-127_2-2"
+   }
+  },
+  {
+   "id": "listing-sub-127_2-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 최근 6개의 정기보고서상 주가순자산비율이 모두 업종별 하위 100분의 25 이내일 것 <small>&lt;신설 2026. 9. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-127_2-2-1"
+   }
+  },
+  {
+   "id": "listing-sub-127_2-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 최근 6개의 정기보고서 중 5개의 정기보고서상 주가순자산비율 및 최근 6개 정기보고서의 직전 정기보고서상 주가순자산비율이 모두 업종별 하위 100분의 25 이내일 것 <small>&lt;신설 2026. 9. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-127_2-2-2"
+   }
+  },
+  {
+   "id": "listing-sub-127_2-t4",
+   "type": "normal",
+   "content": "[신설 2026. 7. 1.]"
+  },
+  {
+   "id": "listing-sub-127_3",
+   "type": "heading2",
+   "content": "제127조의3(상장계약위약금의 부과절차 등)",
+   "option": {
+    "alias": "listing-sub-127_3"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-1",
+   "type": "normal",
+   "content": "① 거래소는 규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#listing-157_3\">제157조의3</a>의 위약금 부과 사유가 발생한 것을 확인한 경우 주권상장법인에 다음 각 호의 사항을 통지하여야 한다.",
+   "option": {
+    "alias": "listing-sub-127_3-1"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 상장계약위약금(이하 \"위약금\"이라 한다) 부과 사유의 발생 사실</span>",
+   "option": {
+    "alias": "listing-sub-127_3-1-1"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 위약금 부과 절차 및 이의신청에 관한 사항</span>",
+   "option": {
+    "alias": "listing-sub-127_3-1-2"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 그 밖에 위약금 부과와 관련하여 필요한 사항</span>",
+   "option": {
+    "alias": "listing-sub-127_3-1-3"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-2",
+   "type": "normal",
+   "content": "② 주권상장법인은 제1항에 따른 통지를 받은 날로부터 15일 이내에 다음 각 호의 서류를 첨부하여 위약금 부과 사유 발생에 대한 이의신청을 할 수 있다.",
+   "option": {
+    "alias": "listing-sub-127_3-2"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 별지 제4호의2 서식의 상장계약위약금 부과 사유 발생에 대한 이의신청서</span>",
+   "option": {
+    "alias": "listing-sub-127_3-2-1"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 투자자 보호를 위한 조치와 관련하여 거래소가 필요하다고 인정하는 서류</span>",
+   "option": {
+    "alias": "listing-sub-127_3-2-2"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 그 밖에 이의신청과 관련하여 거래소가 필요하다고 인정하는 서류</span>",
+   "option": {
+    "alias": "listing-sub-127_3-2-3"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-3",
+   "type": "normal",
+   "content": "③ 거래소는 제2항에 따른 이의신청을 받은 날로부터 20일 이내(주권상장법인이 이의신청을 하지 않은 경우 제1항에 따라 통지한 날로부터 30일 이내)에 상장공시위원회를 개최하여 위약금 부과 여부를 심의하여야 한다. 이 경우 거래소는 상장신청인의 대표자에게 의견진술의 기회를 주어야 한다.",
+   "option": {
+    "alias": "listing-sub-127_3-3"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-4",
+   "type": "normal",
+   "content": "④ 위약금의 부과금액은 주권상장법인의 시가총액 및 위반사항의 중요성 등을 고려하여 별표 12에서 정한다.",
+   "option": {
+    "alias": "listing-sub-127_3-4"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-5",
+   "type": "normal",
+   "content": "⑤ 거래소는 주권상장법인에 위약금을 부과하는 경우에는 별지 제37호의 서식에 따라 상장계약위약금 부과 통지서(이하 이 조에서 \"통지서\"라고 한다)를 해당 법인에게 통보해야 한다.",
+   "option": {
+    "alias": "listing-sub-127_3-5"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-6",
+   "type": "normal",
+   "content": "⑥ 제5항에 따라 통지서를 받은 주권상장법인은 해당 통지서를 받은 날로부터 1개월 이내에 위약금을 납부하여야 한다.",
+   "option": {
+    "alias": "listing-sub-127_3-6"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-7",
+   "type": "normal",
+   "content": "⑦ 그 밖에 위약금의 사용 및 관리에 관한 사항은 거래소가 따로 정한다.",
+   "option": {
+    "alias": "listing-sub-127_3-7"
+   }
+  },
+  {
+   "id": "listing-sub-127_3-t13",
+   "type": "normal",
+   "content": "[신설 2026. 7. 31.]"
+  }
+ ]
+}

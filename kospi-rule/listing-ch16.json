@@ -1,0 +1,1150 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch16",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제4편 “집합투자증권”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch16"
+   }
+  },
+  {
+   "id": "listing-124",
+   "type": "heading2",
+   "content": "제124조(상장예비심사)",
+   "option": {
+    "alias": "listing-124"
+   }
+  },
+  {
+   "id": "listing-124-1",
+   "type": "normal",
+   "content": "① 부동산투자회사주권의 신규상장신청인은 제127조에 따라 신규상장을 신청하기 전에 세칙으로 정하는 상장예비심사신청서와 첨부서류를 거래소에 제출하여 상장예비심사를 받아야 한다. 다만, 신규상장신청인이 「부동산투자회사법」 제2조제1호나목 및 다목에 따른 부동산투자회사(이하 \"위탁관리 부동산투자회사\"라 한다) 중 부동산개발사업에 대한 투자비율이 총자산의 100분의 30을 초과하지 않는 부동산투자회사(이하 \"비개발 위탁관리 부동산투자회사\"라 한다)에 해당하지 않는 경우에 한한다. <small>&lt;개정 2018. 12. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-124-1"
+   }
+  },
+  {
+   "id": "listing-124-2",
+   "type": "normal",
+   "content": "② 부동산투자회사주권의 신규상장과 관련하여 신규상장신청인이 상장예정일 전 1년 이내에 사모로 발행한 주식등을 소유한 주주(그로부터 취득한 자를 포함한다)는 그 주식등을 발행일부터 1년간 의무보유해야 한다. 다만, 그 날이 상장일부터 6개월 이내인 경우에는 상장일부터 6개월이 되는 날까지 의무보유 기간을 연장한다. <small>&lt;개정 2019. 8. 28., 2022. 3. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-124-2"
+   }
+  },
+  {
+   "id": "listing-124-3",
+   "type": "normal",
+   "content": "③ 신규상장신청인은 제2항의 의무보유와 관련하여 세칙으로 정하는 첨부서류를 세칙으로 정하는 기한까지 거래소에 제출해야 한다. <small>&lt;개정 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-124-3"
+   }
+  },
+  {
+   "id": "listing-124-4",
+   "type": "normal",
+   "content": "④ 제1항에 따른 신규상장신청인은 상장예비심사를 신청하기 전에 상장 절차, 상장 시기 등을 미리 거래소와 협의해야 한다. <small>&lt;개정 2018. 12. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-124-4"
+   }
+  },
+  {
+   "id": "listing-124-5",
+   "type": "normal",
+   "content": "⑤ 제1항에 따른 신규상장신청인은 다음 각 호의 형식적 심사요건을 모두 충족해야 한다. <small>&lt;신설 2018. 12. 20., 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-124-5"
+   }
+  },
+  {
+   "id": "listing-124-5-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 인가 및 등록: 부동산투자회사가 「부동산투자회사법」 제9조에 따라 영업인가를 받았거나 같은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제9조의2\">제9조의2</a>에 따라 등록하였을 것</span>",
+   "option": {
+    "alias": "listing-124-5-1"
+   }
+  },
+  {
+   "id": "listing-124-5-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 기업규모: 상장예비심사 신청일 현재 다음 각 목의 요건을 모두 충족할 것. 다만, 상장예비심사를 신청한 후에 모집·매출을 하는 법인은 제127조제1항에 따른 신규상장신청일을 기준으로 판단한다.</span>",
+   "option": {
+    "alias": "listing-124-5-2"
+   }
+  },
+  {
+   "id": "listing-124-5-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 상장예정인 보통주식총수가 100만주 이상일 것</span>",
+   "option": {
+    "alias": "listing-124-5-2-ga"
+   }
+  },
+  {
+   "id": "listing-124-5-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 자기자본이 100억원 이상일 것. 이 경우 종속회사가 있는 법인의 자기자본은 연결재무제표상 자본총계에서 비지배지분을 제외한 금액을 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-124-5-2-na"
+   }
+  },
+  {
+   "id": "listing-124-5-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 주식분산: 상장예비심사 신청일 현재 다음 각 목의 요건을 모두 충족할 것. 다만, 상장예비심사를 신청한 후에 모집·매출을 하는 법인은 제127조제1항에 따른 신규상장신청일을 기준으로 판단한다.</span>",
+   "option": {
+    "alias": "listing-124-5-3"
+   }
+  },
+  {
+   "id": "listing-124-5-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 모집·매출로 발행하거나 매각한 주식의 총수가 보통주식총수의 100분의 25 이상일 것</span>",
+   "option": {
+    "alias": "listing-124-5-3-ga"
+   }
+  },
+  {
+   "id": "listing-124-5-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 주주 수가 200명 이상일 것</span>",
+   "option": {
+    "alias": "listing-124-5-3-na"
+   }
+  },
+  {
+   "id": "listing-124-5-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 감사의견: 최근 3사업연도(1사업연도가 1년 미만인 경우에는 3년으로 한다)의 개별재무제표(종속회사가 있는 경우에는 연결재무제표를 말한다. 이하 이 장에서 같다)에 대한 감사인의 감사의견이 모두 적정일 것. 다만, 설립 후 3사업연도가 경과되지 않은 경우에는 경과된 사업연도의 개별재무제표로 하고, 설립 후 1사업연도가 경과되지 않은 경우에는 경과월분의 개별재무제표로 한다.</span>",
+   "option": {
+    "alias": "listing-124-5-4"
+   }
+  },
+  {
+   "id": "listing-124-5-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 자본잠식: 상장예비심사 신청일 현재(상장예비심사를 신청한 후에 모집·매출을 하는 법인은 신규상장신청일을 기준으로 판단한다) 자본잠식이 없을 것(제1호에 따른 인가 또는 등록 후 3년이 경과하지 아니한 부동산투자회사인 경우에는 자본금의 100분의 5를 초과하는 자본잠식이 없을 것). 이 경우 종속회사가 있는 법인은 연결재무제표상의 자본금과 자본총계(비지배지분을 제외한다)를 기준으로 해당 요건을 적용한다.</span>",
+   "option": {
+    "alias": "listing-124-5-5"
+   }
+  },
+  {
+   "id": "listing-124-5-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 경영성과: 제1호의 영업인가를 받거나 등록을 한 후에 3년이 경과된 부동산투자회사의 경우에는 다음 각 목의 요건을 모두 충족할 것. 다만, 최근 사업연도가 1년 미만인 경우에는 1년을 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-124-5-6"
+   }
+  },
+  {
+   "id": "listing-124-5-6-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 최근 사업연도의 매출액(종속회사가 있는 부동산투자회사의 경우 부동산투자회사의 별도재무제표상 매출액과 종속회사의 매출액에 지분율을 곱하여 산정한 매출액을 합산한 것을 말한다. 이하 이 장에서 같다)이 다음의 어느 하나에 해당할 것</span>",
+   "option": {
+    "alias": "listing-124-5-6-ga"
+   }
+  },
+  {
+   "id": "listing-124-5-6-ga-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 매출액이 300억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-124-5-6-ga-1"
+   }
+  },
+  {
+   "id": "listing-124-5-6-ga-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 부동산개발사업이 총자산의 100분의 30을 초과하지 않는 부동산투자회사인 경우에는 매출액이 100억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-124-5-6-ga-2"
+   }
+  },
+  {
+   "id": "listing-124-5-6-ga-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 부동산개발사업이 총자산의 100분의 30을 초과하는 부동산투자회사가 「민간임대주택에 관한 특별법」 제2조의 기업형임대사업자로서 같은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령/제3조\">제3조</a>제1호의 임대주택을 건설하는 경우 세칙으로 정하는 요건을 모두 충족하는 경우에는 매출액이 200억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-124-5-6-ga-3"
+   }
+  },
+  {
+   "id": "listing-124-5-6-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 최근 사업연도에 영업이익, 법인세비용차감전계속사업이익과 당기순이익이 있고, 그중 적은 금액을 기준으로 다음의 어느 하나에 해당할 것. 이 경우 종속회사가 있는 법인은 연결재무제표상 각각의 이익액을 기준으로 하되, (1) 및 (2)의 이익액은 연결당기순이익에서 비지배지분을 제외한 금액을 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-124-5-6-na"
+   }
+  },
+  {
+   "id": "listing-124-5-6-na-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 최근 사업연도의 이익액이 25억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-124-5-6-na-1"
+   }
+  },
+  {
+   "id": "listing-124-5-6-na-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 최근 사업연도의 자기자본이익률이 100분의 5 이상일 것</span>",
+   "option": {
+    "alias": "listing-124-5-6-na-2"
+   }
+  },
+  {
+   "id": "listing-124-5-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 자산구성: 상장예비심사신청일 현재 총자산 중 부동산의 비중이 100분의 70 이상일 것. 다만, 상장예비심사를 신청한 후에 모집·매출을 하는 법인은 제127조제1항에 따른 신규상장신청일을 기준으로 판단한다.</span>",
+   "option": {
+    "alias": "listing-124-5-7"
+   }
+  },
+  {
+   "id": "listing-124-5-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 주식양도 제한: 주식의 양도에 제한이 없을 것. 다만, 법령·정관 등에 따라 주식의 양도가 제한되는 경우로서 그 제한이 유가증권시장의 매매거래를 해치지 않는다고 거래소가 인정하는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-124-5-8"
+   }
+  },
+  {
+   "id": "listing-124-5-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 소송 등: 회사경영에 중대한 영향을 미칠 수 있는 소송 등의 분쟁사건이 없을 것</span>",
+   "option": {
+    "alias": "listing-124-5-9"
+   }
+  },
+  {
+   "id": "listing-124-6",
+   "type": "normal",
+   "content": "⑥ 거래소는 제5항의 형식적 심사요건을 충족한 법인의 부동산투자회사주권을 신규상장 하는 것이 적합한지에 대하여 다음 각 호의 사항을 종합적으로 고려하여 심사한다. <small>&lt;신설 2018. 12. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-124-6"
+   }
+  },
+  {
+   "id": "listing-124-6-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 영업, 재무상황과 경영 환경 등에 비추어 기업의 계속성이 인정될 것</span>",
+   "option": {
+    "alias": "listing-124-6-1"
+   }
+  },
+  {
+   "id": "listing-124-6-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 기업지배구조, 내부통제제도, 공시체제와 특수관계인과의 거래 등에 비추어 경영투명성이 인정될 것</span>",
+   "option": {
+    "alias": "listing-124-6-2"
+   }
+  },
+  {
+   "id": "listing-124-6-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 법적 성격과 운영방식 측면에서 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」상 주식회사로 인정될 것</span>",
+   "option": {
+    "alias": "listing-124-6-3"
+   }
+  },
+  {
+   "id": "listing-124-6-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 그 밖에 투자자를 보호하고 유가증권시장의 건전한 발전을 해치지 않는다고 인정될 것</span>",
+   "option": {
+    "alias": "listing-124-6-4"
+   }
+  },
+  {
+   "id": "listing-125",
+   "type": "heading2",
+   "content": "제125조(상장예비심사 결과의 통지 등)",
+   "option": {
+    "alias": "listing-125"
+   }
+  },
+  {
+   "id": "listing-125-1",
+   "type": "normal",
+   "content": "① 거래소는 부동산투자회사주권의 상장예비심사신청서를 접수한 날부터 45일(영업일을 기준으로 한다) 이내에 상장예비심사 결과를 해당 상장예비심사신청인과 금융위원회에 서면으로 알린다.",
+   "option": {
+    "alias": "listing-125-1"
+   }
+  },
+  {
+   "id": "listing-125-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 거래소는 상장예비심사신청서 또는 첨부서류의 정정·보완이 필요하거나 그 밖에 추가적인 심사가 필요한 경우에는 통지기한을 연장할 수 있다. 이 경우 거래소는 그 사유와 예상처리기한을 명시하여 상장예비심사신청인에게 서면으로 알린다.",
+   "option": {
+    "alias": "listing-125-2"
+   }
+  },
+  {
+   "id": "listing-125-3",
+   "type": "normal",
+   "content": "③ 거래소가 제1항에 따라 상장예비심사 결과를 알리기 전에 상장예비심사신청인이 세칙으로 정하는 재무서류와 관련하여 국내회계기준 위반으로 증권선물위원회로부터 수사기관에 대한 고발·통보, 증권발행제한 또는 과징금 부과 조치를 받은 경우에는 해당 상장예비심사의 신청을 기각할 수 있다. <small>&lt;개정 2026. 12. 16.&gt;</small>",
+   "option": {
+    "alias": "listing-125-3"
+   }
+  },
+  {
+   "id": "listing-125-4",
+   "type": "normal",
+   "content": "④ 거래소는 상장공시위원회의 심의를 거쳐 상장예비심사 결과를 확정한다. 다만, 제3항에 따라 상장예비심사의 신청을 기각하는 경우에는 상장공시위원회의 심의를 거치지 않을 수 있다. <small>&lt;개정 2018. 12. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-125-4"
+   }
+  },
+  {
+   "id": "listing-125-4-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 삭제 <small>&lt;2018. 12. 20.&gt;</small></span>",
+   "option": {
+    "alias": "listing-125-4-1"
+   }
+  },
+  {
+   "id": "listing-125-4-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 삭제 <small>&lt;2018. 12. 20.&gt;</small></span>",
+   "option": {
+    "alias": "listing-125-4-2"
+   }
+  },
+  {
+   "id": "listing-126",
+   "type": "heading2",
+   "content": "제126조(상장예비심사 결과의 효력 상실)",
+   "option": {
+    "alias": "listing-126"
+   }
+  },
+  {
+   "id": "listing-126-1",
+   "type": "normal",
+   "content": "① 거래소는 제125조에 따라 상장예비심사 결과를 통지한 후에 부동산투자회사주권의 상장예비심사신청인에게 다음 각 호의 어느 하나에 해당하는 사유가 생겨 상장예비심사 결과에 중대한 영향을 미친다고 판단하는 경우에는 그 상장예비심사 결과의 효력을 인정하지 않을 수 있다.",
+   "option": {
+    "alias": "listing-126-1"
+   }
+  },
+  {
+   "id": "listing-126-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 경영상 중대한 사실이 생긴 경우</span>",
+   "option": {
+    "alias": "listing-126-1-1"
+   }
+  },
+  {
+   "id": "listing-126-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 투자자 보호에 중요한 사항이 상장예비심사신청서에 거짓으로 적혀있거나 빠져있는 사실이 발견된 경우</span>",
+   "option": {
+    "alias": "listing-126-1-2"
+   }
+  },
+  {
+   "id": "listing-126-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 세칙으로 정하는 재무서류와 관련하여 국내회계기준 위반으로 증권선물위원회로부터 수사기관에 대한 고발·통보, 증권발행제한 또는 과징금 부과 조치를 받은 경우 <small>&lt;개정 2026. 12. 16.&gt;</small></span>",
+   "option": {
+    "alias": "listing-126-1-3"
+   }
+  },
+  {
+   "id": "listing-126-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 투자설명서, 예비투자설명서, 간이투자설명서의 내용이 정정된 경우</span>",
+   "option": {
+    "alias": "listing-126-1-4"
+   }
+  },
+  {
+   "id": "listing-126-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 상장예비심사 결과를 통지받은 날부터 6개월 이내에 신규상장신청서를 제출하지 않은 경우. 다만, 해당 신규상장신청인이 유가증권시장의 상황 급변 등 불가피한 사유로 제출기한의 연장을 요청하여 거래소가 승인하는 경우에는 6개월 이내에서 제출기한을 연장할 수 있다.</span>",
+   "option": {
+    "alias": "listing-126-1-5"
+   }
+  },
+  {
+   "id": "listing-126-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 그 밖에 상장심사결과에 중대한 영향을 미친다고 거래소가 인정하여 세칙으로 정하는 경우</span>",
+   "option": {
+    "alias": "listing-126-1-6"
+   }
+  },
+  {
+   "id": "listing-126-2",
+   "type": "normal",
+   "content": "② 제1항에 따라 상장예비심사 결과의 효력이 상실된 후에 상장신청인이 해당 증권의 상장을 다시 신청하려면 상장예비심사신청서를 거래소에 제출하여 상장예비심사를 받아야 한다.",
+   "option": {
+    "alias": "listing-126-2"
+   }
+  },
+  {
+   "id": "listing-126-3",
+   "type": "normal",
+   "content": "③ 거래소는 제1항에 따라 상장예비심사 결과의 효력을 인정하지 않는 결정을 한 경우에는 그 사실을 공표하고 상장예비심사신청인과 금융위원회에 문서로 알려야 한다.",
+   "option": {
+    "alias": "listing-126-3"
+   }
+  },
+  {
+   "id": "listing-127",
+   "type": "heading2",
+   "content": "제127조(신규상장)",
+   "option": {
+    "alias": "listing-127"
+   }
+  },
+  {
+   "id": "listing-127-1",
+   "type": "normal",
+   "content": "① 부동산투자회사주권의 신규상장신청인은 세칙으로 정하는 신규상장신청서와 첨부서류를 거래소에 제출해야 한다. 다만, 제124조제1항에 따른 상장예비심사를 통과한 경우에는 결과를 통지받은 날부터 6개월 이내(제126조제1항제5호 단서의 사유로 제출기한이 연장된 경우에는 연장된 날까지로 한다)에 신규상장을 신청하고, 상장예비심사를 신청한 때에 제출한 서류에서 바뀐 사항이 없는 경우에는 해당 첨부서류의 제출을 생략할 수 있다. <small>&lt;개정 2018. 12. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-127-1"
+   }
+  },
+  {
+   "id": "listing-127-2",
+   "type": "normal",
+   "content": "② 부동산투자회사주권의 신규상장신청인은 신규상장신청일을 기준으로 다음 각 호의 형식적 심사요건을 모두 충족해야 한다. <small>&lt;개정 2014. 6. 18., 2015. 4. 29., 2015. 11. 4., 2016. 10. 5., 2018. 12. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-127-2"
+   }
+  },
+  {
+   "id": "listing-127-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 인가 및 등록: 부동산투자회사가 「부동산투자회사법」 제9조에 따라 주무부처 장관의 영업인가를 받았거나 같은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제9조의2\">제9조의2</a>에 따라 주무부처 장관에게 등록하였을 것</span>",
+   "option": {
+    "alias": "listing-127-2-1"
+   }
+  },
+  {
+   "id": "listing-127-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 기업규모: 다음 각 목의 요건을 모두 충족할 것</span>",
+   "option": {
+    "alias": "listing-127-2-2"
+   }
+  },
+  {
+   "id": "listing-127-2-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 상장예정인 보통주식총수가 100만주 이상일 것</span>",
+   "option": {
+    "alias": "listing-127-2-2-ga"
+   }
+  },
+  {
+   "id": "listing-127-2-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 자기자본이 100억원 이상일 것. 이 경우 종속회사가 있는 법인의 자기자본은 연결재무제표상 자본총계에서 비지배지분을 제외한 금액을 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-127-2-2-na"
+   }
+  },
+  {
+   "id": "listing-127-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 주식분산: 다음 각 목의 요건을 모두 충족할 것</span>",
+   "option": {
+    "alias": "listing-127-2-3"
+   }
+  },
+  {
+   "id": "listing-127-2-3-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 모집·매출로 발행하거나 매각한 주식의 총수가 보통주식총수의 100분의 25 이상일 것</span>",
+   "option": {
+    "alias": "listing-127-2-3-ga"
+   }
+  },
+  {
+   "id": "listing-127-2-3-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 주주 수가 200명 이상일 것</span>",
+   "option": {
+    "alias": "listing-127-2-3-na"
+   }
+  },
+  {
+   "id": "listing-127-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 감사의견: 최근 3사업연도(1사업연도가 1년 미만인 경우에는 3년으로 한다)의 개별재무제표에 대한 감사인의 감사의견이 모두 적정일 것. 다만, 설립 후 3사업연도가 경과되지 않은 경우에는 경과된 사업연도의 개별재무제표로 하고, 설립 후 1사업연도가 경과되지 않은 경우에는 경과월분의 개별재무제표로 한다.</span>",
+   "option": {
+    "alias": "listing-127-2-4"
+   }
+  },
+  {
+   "id": "listing-127-2-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 자본잠식: 자본잠식이 없을 것(제1호에 따른 인가 또는 등록 후 3년이 경과하지 아니한 부동산투자회사인 경우에는 자본금의 100분의 5를 초과하는 자본잠식이 없을 것). 이 경우 종속회사가 있는 법인은 연결재무제표상의 자본금과 자본총계(비지배지분을 제외한다)를 기준으로 해당 요건을 적용한다.</span>",
+   "option": {
+    "alias": "listing-127-2-5"
+   }
+  },
+  {
+   "id": "listing-127-2-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 경영성과: 제1호의 영업인가를 받거나 등록을 한 후에 3년이 경과된 비개발 위탁관리 부동산투자회사의 경우에는 다음 각 목의 요건을 모두 충족할 것. 다만, 최근 사업연도가 1년 미만인 경우에는 1년을 기준으로 한다.</span>",
+   "option": {
+    "alias": "listing-127-2-6"
+   }
+  },
+  {
+   "id": "listing-127-2-6-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 최근 사업연도의 매출액이 70억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-127-2-6-ga"
+   }
+  },
+  {
+   "id": "listing-127-2-6-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 최근 사업연도에 영업이익, 법인세비용차감전계속사업이익과 당기순이익이 있고, 그중 적은 금액을 기준으로 다음의 어느 하나에 해당할 것</span>",
+   "option": {
+    "alias": "listing-127-2-6-na"
+   }
+  },
+  {
+   "id": "listing-127-2-6-na-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(1) 최근 사업연도의 이익액이 25억원 이상일 것</span>",
+   "option": {
+    "alias": "listing-127-2-6-na-1"
+   }
+  },
+  {
+   "id": "listing-127-2-6-na-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(2) 최근 사업연도의 자기자본이익률이 100분의 5 이상일 것</span>",
+   "option": {
+    "alias": "listing-127-2-6-na-2"
+   }
+  },
+  {
+   "id": "listing-127-2-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 자산구성: 총자산 중 부동산의 비중이 100분의 70 이상일 것</span>",
+   "option": {
+    "alias": "listing-127-2-7"
+   }
+  },
+  {
+   "id": "listing-127-2-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 주식양도 제한: 주식의 양도에 제한이 없을 것. 다만, 법령·정관 등에 따라 주식의 양도가 제한되는 경우로서 그 제한이 유가증권시장의 매매거래를 해치지 않는다고 거래소가 인정하는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-127-2-8"
+   }
+  },
+  {
+   "id": "listing-127-2-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 소송 등: 회사경영에 중대한 영향을 미칠 수 있는 소송 등의 분쟁사건이 없을 것</span>",
+   "option": {
+    "alias": "listing-127-2-9"
+   }
+  },
+  {
+   "id": "listing-127-3",
+   "type": "normal",
+   "content": "③ 제2항에도 불구하고 거래소는 부동산투자회사주권의 상장이 공익 실현과 투자자 보호에 적합하지 않는다고 인정하는 경우에는 상장을 거부할 수 있다. <small>&lt;개정 2018. 12. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-127-3"
+   }
+  },
+  {
+   "id": "listing-127-4",
+   "type": "normal",
+   "content": "④ 부동산투자회사주권의 신규상장에는 증권의 상장 승인 및 유예에 관한 제24조를 준용한다.",
+   "option": {
+    "alias": "listing-127-4"
+   }
+  },
+  {
+   "id": "listing-128",
+   "type": "heading2",
+   "content": "제128조(추가상장과 변경상장)",
+   "option": {
+    "alias": "listing-128"
+   }
+  },
+  {
+   "id": "listing-128-t0",
+   "type": "normal",
+   "content": "부동산투자회사주권의 추가상장과 변경상장에 관하여는 투자회사주권의 추가상장에 관한 제102조의 규정과 변경상장에 관한 제103조의 규정을 준용한다. 이 경우 액면금액의 변경과 액면주식을 무액면주식으로 전환하거나 무액면주식을 액면주식으로 전환한 경우에도 변경상장의 대상으로 한다."
+  },
+  {
+   "id": "listing-129",
+   "type": "heading2",
+   "content": "제129조(관리종목지정)",
+   "option": {
+    "alias": "listing-129"
+   }
+  },
+  {
+   "id": "listing-129-1",
+   "type": "normal",
+   "content": "① 거래소는 부동산투자회사주권 상장법인이 다음 각 호의 어느 하나에 해당하는 경우에는 해당 부동산투자회사주권을 관리종목으로 지정한다. <small>&lt;개정 2014. 6. 18., 2015. 4. 29., 2016. 10. 5., 2018. 12. 20., 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-129-1"
+   }
+  },
+  {
+   "id": "listing-129-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 정기보고서 미제출: 사업보고서, 반기보고서 또는 분기보고서를 법정 제출기한까지 제출하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-129-1-1"
+   }
+  },
+  {
+   "id": "listing-129-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 감사인 의견 미달: 감사인의 감사의견 또는 검토의견이 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-129-1-2"
+   }
+  },
+  {
+   "id": "listing-129-1-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 최근 사업연도의 개별재무제표에 대한 감사인의 감사의견이 감사범위 제한에 따른 한정인 경우</span>",
+   "option": {
+    "alias": "listing-129-1-2-ga"
+   }
+  },
+  {
+   "id": "listing-129-1-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 최근 반기의 개별재무제표에 대한 감사인의 검토의견이 부적정 또는 의견거절인 경우</span>",
+   "option": {
+    "alias": "listing-129-1-2-na"
+   }
+  },
+  {
+   "id": "listing-129-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 자본잠식: 최근 사업연도 말 현재 자본금의 100분의 50 이상이 잠식된 경우. 이 경우 종속회사가 있는 법인은 연결재무제표상의 자본금과 자본총계(비지배지분을 제외한다)를 기준으로 해당 요건을 적용한다.</span>",
+   "option": {
+    "alias": "listing-129-1-3"
+   }
+  },
+  {
+   "id": "listing-129-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 매출액 미달: 최근 사업연도 말 현재 매출액이 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-129-1-4"
+   }
+  },
+  {
+   "id": "listing-129-1-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 부동산개발사업이 총자산의 100분의 30을 초과하는 부동산투자회사로서 50억원 미만인 경우</span>",
+   "option": {
+    "alias": "listing-129-1-4-ga"
+   }
+  },
+  {
+   "id": "listing-129-1-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 부동산개발사업이 총자산의 100분의 30을 초과하지 않는 부동산투자회사로서 30억원 미만인 경우</span>",
+   "option": {
+    "alias": "listing-129-1-4-na"
+   }
+  },
+  {
+   "id": "listing-129-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 삭제 <small>&lt;2022. 12. 7.&gt;</small></span>",
+   "option": {
+    "alias": "listing-129-1-5"
+   }
+  },
+  {
+   "id": "listing-129-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 시가총액 미달: 상장시가총액이 50억원에 미달인 상태가 30일 동안 계속되는 경우</span>",
+   "option": {
+    "alias": "listing-129-1-6"
+   }
+  },
+  {
+   "id": "listing-129-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 파산신청 등: 「<a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">채무자 회생 및 파산에 관한 법률</a>」에 따른 회생절차개시신청이나 파산신청이 있는 경우. 다만, 파산신청의 경우 공익 실현과 투자자 보호 등을 고려하여 관리종목지정이 필요하지 않다고 거래소가 인정하는 경우는 제외한다.</span>",
+   "option": {
+    "alias": "listing-129-1-7"
+   }
+  },
+  {
+   "id": "listing-129-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 공시의무 위반: 다음 각 목의 어느 하나에 해당되어 벌점을 부과 받은 경우로서 해당 벌점을 포함하여 과거 1년 이내의 누계벌점이 15점 이상이 되는 경우</span>",
+   "option": {
+    "alias": "listing-129-1-8"
+   }
+  },
+  {
+   "id": "listing-129-1-8-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 공시규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#35\">제35조</a>에 따라 불성실공시법인으로 지정된 경우</span>",
+   "option": {
+    "alias": "listing-129-1-8-ga"
+   }
+  },
+  {
+   "id": "listing-129-1-8-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 공시규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#39\">제39조</a>의 개선계획서를 제출하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-129-1-8-na"
+   }
+  },
+  {
+   "id": "listing-129-1-8-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 공시규정 <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#88\">제88조</a>에 따른 공시책임자·공시담당자의 교체 요구에 불응한 경우</span>",
+   "option": {
+    "alias": "listing-129-1-8-da"
+   }
+  },
+  {
+   "id": "listing-129-1-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 자산구성요건 미달: 「부동산투자회사법」 제25조제1항(기업구조조정부동산투자회사의 경우에는 같은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제49조의2\">제49조의2</a>제1항으로 한다)에 따른 자산구성요건을 2분기 계속하여 미달한 경우 <small>&lt;개정 2025. 7. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-129-1-9"
+   }
+  },
+  {
+   "id": "listing-129-1-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">10. 배당요건 미달: 「부동산투자회사법」 제28조에 따른 배당요건에 미달한 경우</span>",
+   "option": {
+    "alias": "listing-129-1-10"
+   }
+  },
+  {
+   "id": "listing-129-1-11",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">11. 경영성과 미달: 비개발 위탁관리 부동산투자회사가 부동산개발사업에 대한 투자비율이 총자산의 100분의 30을 초과하도록 하는 결정을 한 경우로서 최근 사업연도의 매출액이 300억원 미만인 경우</span>",
+   "option": {
+    "alias": "listing-129-1-11"
+   }
+  },
+  {
+   "id": "listing-129-1-12",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">12. 상장폐지 사유의 발생: 제130조제1항 각 호(제7호는 제외한다)의 상장폐지사유가 발생한 경우</span>",
+   "option": {
+    "alias": "listing-129-1-12"
+   }
+  },
+  {
+   "id": "listing-129-1-13",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">13. 그 밖에 공익 실현과 투자자 보호를 위하여 관리종목으로 지정하는 것이 필요하다고 거래소가 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-129-1-13"
+   }
+  },
+  {
+   "id": "listing-129-2",
+   "type": "normal",
+   "content": "② 제1항에 따른 관리종목지정 사유가 해소된 경우 거래소는 지체 없이 그 관리종목지정을 해제한다. 이 경우 보통주권의 관리종목지정 해제에 관한 제47조제2항을 준용한다.",
+   "option": {
+    "alias": "listing-129-2"
+   }
+  },
+  {
+   "id": "listing-129-3",
+   "type": "normal",
+   "content": "③ 거래소는 관리종목지정 사유의 적용 방법, 관리종목 지정 및 해제 시기, 그 밖에 필요한 사항을 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-129-3"
+   }
+  },
+  {
+   "id": "listing-130",
+   "type": "heading2",
+   "content": "제130조(상장폐지)",
+   "option": {
+    "alias": "listing-130"
+   }
+  },
+  {
+   "id": "listing-130-1",
+   "type": "normal",
+   "content": "① 거래소는 부동산투자회사주권 상장법인이 다음 각 호의 어느 하나에 해당하는 경우에는 해당 부동산투자회사주권을 상장폐지한다. <small>&lt;개정 2015. 4. 29., 2015. 11. 4., 2016. 10. 5., 2018. 12. 20., 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-130-1"
+   }
+  },
+  {
+   "id": "listing-130-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 정기보고서 미제출: 사업보고서, 반기보고서 또는 분기보고서와 관련하여 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-130-1-1"
+   }
+  },
+  {
+   "id": "listing-130-1-1-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 사업보고서 미제출로 제129조제1항제1호에 따라 관리종목으로 지정된 상태에서 해당 사업보고서를 그 법정 제출기한부터 10일 이내에 제출하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-130-1-1-ga"
+   }
+  },
+  {
+   "id": "listing-130-1-1-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 분기보고서나 반기보고서의 미제출로 제129조제1항제1호에 따라 관리종목으로 지정된 상태에서 추가로 사업보고서, 반기보고서 또는 분기보고서를 법정 제출기한까지 제출하지 않은 경우</span>",
+   "option": {
+    "alias": "listing-130-1-1-na"
+   }
+  },
+  {
+   "id": "listing-130-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 감사인 의견 미달: 감사인의 감사의견이 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-130-1-2"
+   }
+  },
+  {
+   "id": "listing-130-1-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 최근 사업연도의 개별재무제표에 대한 감사의견이 부적정이거나 의견거절인 경우</span>",
+   "option": {
+    "alias": "listing-130-1-2-ga"
+   }
+  },
+  {
+   "id": "listing-130-1-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 감사범위 제한에 따른 한정으로 제129조제1항제2호가목에 따라 관리종목으로 지정된 상태에서 최근 사업연도에도 개별재무제표에 대한 감사의견이 감사범위 제한에 따른 한정인 경우</span>",
+   "option": {
+    "alias": "listing-130-1-2-na"
+   }
+  },
+  {
+   "id": "listing-130-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 최근 사업연도 말 현재 자본금 전액이 잠식된 경우</span>",
+   "option": {
+    "alias": "listing-130-1-3"
+   }
+  },
+  {
+   "id": "listing-130-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 삭제 <small>&lt;2022. 12. 7.&gt;</small></span>",
+   "option": {
+    "alias": "listing-130-1-4"
+   }
+  },
+  {
+   "id": "listing-130-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 삭제 <small>&lt;2022. 12. 7.&gt;</small></span>",
+   "option": {
+    "alias": "listing-130-1-5"
+   }
+  },
+  {
+   "id": "listing-130-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 시가총액 미달: 시가총액 미달로 제129조제1항제6호에 따라 관리종목으로 지정된 후 90일 동안 상장시가총액이 다음 각 목의 어느 하나라도 충족하지 못하는 경우</span>",
+   "option": {
+    "alias": "listing-130-1-6"
+   }
+  },
+  {
+   "id": "listing-130-1-6-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 50억원 이상인 상태가 10일 이상 계속될 것</span>",
+   "option": {
+    "alias": "listing-130-1-6-ga"
+   }
+  },
+  {
+   "id": "listing-130-1-6-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 50억원 이상인 일수가 30일 이상일 것</span>",
+   "option": {
+    "alias": "listing-130-1-6-na"
+   }
+  },
+  {
+   "id": "listing-130-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 해산: 법률에 따른 해산 사유가 발생한 경우</span>",
+   "option": {
+    "alias": "listing-130-1-7"
+   }
+  },
+  {
+   "id": "listing-130-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 최종부도 또는 은행거래 정지: 발행한 어음이나 수표가 최종부도로 처리되거나 은행과의 거래가 정지된 경우</span>",
+   "option": {
+    "alias": "listing-130-1-8"
+   }
+  },
+  {
+   "id": "listing-130-1-9",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">9. 주식양도 제한: 주식의 양도가 제한되는 경우. 다만, 법령·정관 등에 따라 양도가 제한되는 경우로서 그 제한이 유가증권시장의 매매거래를 해치지 않는다고 거래소가 인정하는 경우에는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-130-1-9"
+   }
+  },
+  {
+   "id": "listing-130-1-10",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">10. 자산구성요건 미달: 제129조제1항제9호에 따라 관리종목으로 지정된 후 1년 이내에 그 사유를 해소하지 못하는 경우</span>",
+   "option": {
+    "alias": "listing-130-1-10"
+   }
+  },
+  {
+   "id": "listing-130-1-11",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">11. 배당요건 미달: 최근 2사업연도간 계속하여 「부동산투자회사법」 제28조의 배당요건에 미달하는 경우</span>",
+   "option": {
+    "alias": "listing-130-1-11"
+   }
+  },
+  {
+   "id": "listing-130-1-12",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">12. 업무정지: 업무가 전부 정지되었거나 이에 준하는 상태에 있는 사실이 확인된 경우. 다만, 자기관리 부동산투자회사는 이 호를 적용하지 않는다.</span>",
+   "option": {
+    "alias": "listing-130-1-12"
+   }
+  },
+  {
+   "id": "listing-130-1-13",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">13. 경영성과 미달: 제129조제1항제11호에 따라 관리종목으로 지정된 후 1년 이내에 그 사유를 해소하지 못하는 경우</span>",
+   "option": {
+    "alias": "listing-130-1-13"
+   }
+  },
+  {
+   "id": "listing-130-2",
+   "type": "normal",
+   "content": "② 거래소는 다음 각 호의 어느 하나에 해당하는 부동산투자회사주권 상장법인에 대하여 제49조를 준용하여 상장적격성 실질심사를 실시한 결과 기업의 계속성, 경영의 투명성, 그 밖에 공익 실현과 투자자 보호 등을 종합적으로 고려하여 필요하다고 인정하는 경우에는 해당 부동산투자회사주권을 상장폐지한다. <small>&lt;개정 2014. 6. 18., 2015. 4. 29., 2015. 11. 4., 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-130-2"
+   }
+  },
+  {
+   "id": "listing-130-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 자본잠식으로 제129조제1항제3호에 따라 관리종목으로 지정된 상태에서 최근 사업연도 말 현재에도 자본금의 100분의 50 이상이 잠식된 경우</span>",
+   "option": {
+    "alias": "listing-130-2-1"
+   }
+  },
+  {
+   "id": "listing-130-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 매출액 미달: 제129조제1항제4호에 따라 관리종목으로 지정된 상태에서 최근 사업연도 말 현재 매출액이 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-130-2-2"
+   }
+  },
+  {
+   "id": "listing-130-2-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 부동산개발사업이 총자산의 100분의 30을 초과하는 부동산투자회사로서 50억원 미만인 경우</span>",
+   "option": {
+    "alias": "listing-130-2-2-ga"
+   }
+  },
+  {
+   "id": "listing-130-2-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 부동산개발사업이 총자산의 100분의 30을 초과하지 않는 부동산투자회사로서 30억원 미만인 경우</span>",
+   "option": {
+    "alias": "listing-130-2-2-na"
+   }
+  },
+  {
+   "id": "listing-130-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 회생절차개시신청으로 제129조제1항제7호에 따라 관리종목으로 지정된 상태에서 법원의 회생절차개시신청 기각, 회생절차개시결정 취소, 회생계획 불인가, 회생절차폐지의 결정 등이 있는 경우. 다만, 간이회생절차개시신청의 경우 「<a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률\">채무자 회생 및 파산에 관한 법률</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/채무자회생및파산에관한법률/제293조의5\">제293조의5</a>제2항제2호가목의 회생절차개시결정이 있거나 같은 조 제4항에 따라 회생절차가 속행되는 경우를 제외한다.</span>",
+   "option": {
+    "alias": "listing-130-2-3"
+   }
+  },
+  {
+   "id": "listing-130-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 공시의무 위반으로 제129조제1항제8호에 따라 관리종목으로 지정된 상태에서 다음 각 목의 어느 하나에 해당하는 법인</span>",
+   "option": {
+    "alias": "listing-130-2-4"
+   }
+  },
+  {
+   "id": "listing-130-2-4-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 불성실 공시에 따른 누계벌점이 최근 1년간 15점 이상 추가된 경우</span>",
+   "option": {
+    "alias": "listing-130-2-4-ga"
+   }
+  },
+  {
+   "id": "listing-130-2-4-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 기업 경영에 중대한 영향을 미칠 수 있는 사항에 대하여 고의나 중과실로 공시의무를 위반하여 불성실공시법인으로 지정된 경우</span>",
+   "option": {
+    "alias": "listing-130-2-4-na"
+   }
+  },
+  {
+   "id": "listing-130-2-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 상장 또는 상장폐지 심사 과정에서 제출한 서류에 투자자 보호와 관련하여 중요한 사항이 거짓으로 적혀있거나 빠져있는 사실이 발견된 경우</span>",
+   "option": {
+    "alias": "listing-130-2-5"
+   }
+  },
+  {
+   "id": "listing-130-2-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 자기관리 부동산투자회사가 제48조제2항제6호 각 목의 사유(제48조제2항제6호라목의 경우 세칙 제50조제1항제4호라목에 따른 판단은 제외한다)에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-130-2-6"
+   }
+  },
+  {
+   "id": "listing-130-3",
+   "type": "normal",
+   "content": "③ 다음 각 호의 상장폐지 사유에 해당하여 거래소로부터 통지를 받은 부동산투자회사주권 상장법인은 제25조를 준용하여 상장폐지에 대한 이의신청을 할 수 있다. <small>&lt;개정 2014. 6. 18., 2015. 11. 4., 2022. 12. 7.&gt;</small>",
+   "option": {
+    "alias": "listing-130-3"
+   }
+  },
+  {
+   "id": "listing-130-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 제1항제1호의 정기보고서 미제출 사유</span>",
+   "option": {
+    "alias": "listing-130-3-1"
+   }
+  },
+  {
+   "id": "listing-130-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제1항제2호의 감사인 의견 미달 사유</span>",
+   "option": {
+    "alias": "listing-130-3-2"
+   }
+  },
+  {
+   "id": "listing-130-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 삭제 <small>&lt;2015. 11. 4.&gt;</small></span>",
+   "option": {
+    "alias": "listing-130-3-3"
+   }
+  },
+  {
+   "id": "listing-130-3-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 삭제 <small>&lt;2015. 11. 4.&gt;</small></span>",
+   "option": {
+    "alias": "listing-130-3-4"
+   }
+  },
+  {
+   "id": "listing-130-3-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 제1항제8호의 최종부도 또는 은행거래 정지 사유</span>",
+   "option": {
+    "alias": "listing-130-3-5"
+   }
+  },
+  {
+   "id": "listing-130-3-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 제1항제9호의 주식양도 제한 사유</span>",
+   "option": {
+    "alias": "listing-130-3-6"
+   }
+  },
+  {
+   "id": "listing-130-3-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 제1항제12호의 업무정지 사유</span>",
+   "option": {
+    "alias": "listing-130-3-7"
+   }
+  },
+  {
+   "id": "listing-130-3-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 제2항 각 호의 상장적격성 실질심사 사유</span>",
+   "option": {
+    "alias": "listing-130-3-8"
+   }
+  },
+  {
+   "id": "listing-130-4",
+   "type": "normal",
+   "content": "④ 제1항 및 제2항의 상장폐지 사유에 대한 적용 방법과 그 밖에 필요한 사항은 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-130-4"
+   }
+  },
+  {
+   "id": "listing-131",
+   "type": "heading2",
+   "content": "제131조(관리종목지정과 상장폐지의 특례)",
+   "option": {
+    "alias": "listing-131"
+   }
+  },
+  {
+   "id": "listing-131-t0",
+   "type": "normal",
+   "content": "거래소는 천재지변, 전시사변, 그 밖에 경제사정의 급격한 변동으로 시장 관리상 필요하다고 인정하는 경우에는 일정한 기간을 정하여 시가총액 미달에 따른 제129조제1항제6호의 관리종목지정 사유와 제130조제1항제6호의 상장폐지 사유를 적용하지 않을 수 있다. <small>&lt;개정 2022. 12. 7.&gt;</small>"
+  },
+  {
+   "id": "listing-132",
+   "type": "heading2",
+   "content": "제132조(신고의무 등)",
+   "option": {
+    "alias": "listing-132"
+   }
+  },
+  {
+   "id": "listing-132-1",
+   "type": "normal",
+   "content": "① 부동산투자회사주권 상장법인은 거래소가 상장관리에 필요하다고 인정하여 세칙으로 정하는 사유가 발생한 경우에는 그 내용을 지체 없이 거래소에 신고해야 한다.",
+   "option": {
+    "alias": "listing-132-1"
+   }
+  },
+  {
+   "id": "listing-132-2",
+   "type": "normal",
+   "content": "② 부동산투자회사주권 상장법인에는 주권상장법인의 명의개서대행계약의 유지에 관한 제81조, 최대주주등의 소유주식변동상황 제출에 관한 제83조(자기관리부동산투자회사에 한정한다), 주주총회 참석에 관한 제84조의 규정을 준용한다. <small>&lt;개정 2014. 10. 1., 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-132-2"
+   }
+  }
+ ]
+}

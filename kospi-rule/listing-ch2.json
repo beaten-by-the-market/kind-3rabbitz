@@ -1,0 +1,929 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch2",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제1편 “총칙”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch2"
+   }
+  },
+  {
+   "id": "listing-4",
+   "type": "heading2",
+   "content": "제4조(신청에 따른 상장)",
+   "option": {
+    "alias": "listing-4"
+   }
+  },
+  {
+   "id": "listing-4-1",
+   "type": "normal",
+   "content": "① 증권은 상장신청인의 신청에 따라 상장한다.",
+   "option": {
+    "alias": "listing-4-1"
+   }
+  },
+  {
+   "id": "listing-4-2",
+   "type": "normal",
+   "content": "② 거래소는 다음 각 호의 어느 하나에 해당하는 경우에는 상장신청서의 접수를 거부할 수 있다.",
+   "option": {
+    "alias": "listing-4-2"
+   }
+  },
+  {
+   "id": "listing-4-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 상장신청서나 첨부서류 등이 이 규정과 거래소가 따로 정한 형식에 맞지 않은 경우</span>",
+   "option": {
+    "alias": "listing-4-2-1"
+   }
+  },
+  {
+   "id": "listing-4-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 투자자 보호에 중요한 사항이 상장신청서나 첨부서류 등에 거짓으로 적혀있거나 빠져있는 경우</span>",
+   "option": {
+    "alias": "listing-4-2-2"
+   }
+  },
+  {
+   "id": "listing-4-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 증권의 상장신청이 공익 실현과 투자자 보호 및 시장 관리 측면에서 부적절하다고 판단되는 경우</span>",
+   "option": {
+    "alias": "listing-4-2-3"
+   }
+  },
+  {
+   "id": "listing-4-3",
+   "type": "normal",
+   "content": "③ 거래소는 제1항에 따른 상장신청인의 신청에 따라 상장예비심사나 상장심사를 한다. 이 경우 그 절차·방법, 심사요건의 적용 등에 관하여 필요한 사항은 세칙으로 정할 수 있다. <small>&lt;신설 2015. 11. 4.&gt;</small>",
+   "option": {
+    "alias": "listing-4-3"
+   }
+  },
+  {
+   "id": "listing-5",
+   "type": "heading2",
+   "content": "제5조(상장의 제한)",
+   "option": {
+    "alias": "listing-5"
+   }
+  },
+  {
+   "id": "listing-5-1",
+   "type": "normal",
+   "content": "① 다음 각 호의 법인이 회계처리기준 위반으로 거래소로부터 상장예비심사의 신청을 기각당하거나 상장예비심사 결과의 효력이 상실된 경우에는 해당 기각이나 효력 상실이 결정된 날부터 3년 이내에 해당 증권의 상장예비심사를 다시 신청할 수 없다.",
+   "option": {
+    "alias": "listing-5-1"
+   }
+  },
+  {
+   "id": "listing-5-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 신규상장신청인(종류주권, 외국종류주권, 주식워런트증권의 신규상장신청인을 제외한다)</span>",
+   "option": {
+    "alias": "listing-5-1-1"
+   }
+  },
+  {
+   "id": "listing-5-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 재상장신청인</span>",
+   "option": {
+    "alias": "listing-5-1-2"
+   }
+  },
+  {
+   "id": "listing-5-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 우회상장 대상 법인</span>",
+   "option": {
+    "alias": "listing-5-1-3"
+   }
+  },
+  {
+   "id": "listing-5-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 합병상장의 상대방이 되는 주권비상장법인</span>",
+   "option": {
+    "alias": "listing-5-1-4"
+   }
+  },
+  {
+   "id": "listing-5-2",
+   "type": "normal",
+   "content": "② 제1항에 따라 상장이 제한되는 회계처리기준 위반은 세칙으로 정하는 재무서류와 관련하여 다음 각 호의 어느 하나에 해당하는 경우를 말한다. 이 경우 제1항 각 호의 법인이 외국기업인 경우에는 외국회계기준과 본국 감독당국의 조치(제1호 및 제2호에 상응하는 조치를 말한다)를 기준으로 한다. <small>&lt;개정 2014. 6. 18., 2019. 3. 20., 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-5-2"
+   }
+  },
+  {
+   "id": "listing-5-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 「외부감사 및 회계 등에 관한 규정」 제23조에 따른 재무제표 감리(이하 \"재무제표 감리\"라 한다) 결과 국내회계기준 위반으로 증권선물위원회로부터 수사기관에 대한 고발이나 통보가 되는 경우 <small>&lt;개정 2026. 12. 16.&gt;</small></span>",
+   "option": {
+    "alias": "listing-5-2-1"
+   }
+  },
+  {
+   "id": "listing-5-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 재무제표 감리 결과 국내회계기준 위반으로 증권선물위원회로부터 증권의 발행제한 또는 과징금 부과 조치(금융위원회의 과징금 부과 조치를 포함한다. 이하 같다)를 받은 경우로서 위반행위에 대한 조치결과를 반영하여 재무서류를 정정한 결과 기업규모나 경영성과에 관한 상장심사 요건을 충족하지 못하는 경우</span>",
+   "option": {
+    "alias": "listing-5-2-2"
+   }
+  },
+  {
+   "id": "listing-5-3",
+   "type": "normal",
+   "content": "③ 상장예비심사를 신청한 자(이하 \"상장예비심사신청인\"이라 한다)가 스스로 상장예비심사의 신청을 철회한 경우로서 제2항에 해당하는 때에도 제1항을 준용한다. 이 경우 \"해당 기각이나 효력 상실이 결정된 날\"은 \"해당 사실이 확인된 날\"로 한다.",
+   "option": {
+    "alias": "listing-5-3"
+   }
+  },
+  {
+   "id": "listing-5-4",
+   "type": "normal",
+   "content": "④ 거래소는 제1항과 제3항에 따라 상장예비심사의 신청을 제한하는 경우에는 그 사실과 제한기간을 상장예비심사신청인이나 상장법인에 알려야 한다.",
+   "option": {
+    "alias": "listing-5-4"
+   }
+  },
+  {
+   "id": "listing-6",
+   "type": "heading2",
+   "content": "제6조(일부상장의 금지)",
+   "option": {
+    "alias": "listing-6"
+   }
+  },
+  {
+   "id": "listing-6-1",
+   "type": "normal",
+   "content": "① 상장신청인은 상장하려는 특정한 종목의 증권 중에서 일부 수량만을 상장신청할 수 없다.",
+   "option": {
+    "alias": "listing-6-1"
+   }
+  },
+  {
+   "id": "listing-6-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 특정한 종목의 증권 중에서 일부 수량을 해외증권시장에 상장한 법인이 같은 종목의 증권을 유가증권시장에 상장하려는 경우에는 해외증권시장에 상장되지 않은 수량의 전부를 상장신청해야 한다. 이 경우 거래소는 유가증권시장에 상장하려는 증권의 수량을 기준으로 상장요건을 적용한다.",
+   "option": {
+    "alias": "listing-6-2"
+   }
+  },
+  {
+   "id": "listing-7",
+   "type": "heading2",
+   "content": "제7조(신청에 따른 상장폐지)",
+   "option": {
+    "alias": "listing-7"
+   }
+  },
+  {
+   "id": "listing-7-1",
+   "type": "normal",
+   "content": "① 상장법인은 상장증권의 종목별로 거래소에 상장폐지를 신청할 수 있다. 다만, 다음 각 호의 증권을 상장한 법인은 상장폐지를 신청할 수 없다.",
+   "option": {
+    "alias": "listing-7-1"
+   }
+  },
+  {
+   "id": "listing-7-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 기업인수목적회사주권</span>",
+   "option": {
+    "alias": "listing-7-1-1"
+   }
+  },
+  {
+   "id": "listing-7-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 상장지수펀드증권과 외국상장지수펀드증권</span>",
+   "option": {
+    "alias": "listing-7-1-2"
+   }
+  },
+  {
+   "id": "listing-7-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 환매 청구가 금지되는 투자회사주권과 수익증권</span>",
+   "option": {
+    "alias": "listing-7-1-3"
+   }
+  },
+  {
+   "id": "listing-7-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 주식워런트증권 또는 상장지수증권은 다음 각 호에 해당하는 경우에만 상장폐지를 신청할 수 있다. <small>&lt;개정 2014. 8. 27., 2020. 7. 22.&gt;</small>",
+   "option": {
+    "alias": "listing-7-2"
+   }
+  },
+  {
+   "id": "listing-7-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 주식워런트증권: 발행인 또는 유동성공급자가 해당 증권을 전부 보유한 경우</span>",
+   "option": {
+    "alias": "listing-7-2-1"
+   }
+  },
+  {
+   "id": "listing-7-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 상장지수증권: 다음 각 목의 어느 하나에 해당하는 경우</span>",
+   "option": {
+    "alias": "listing-7-2-2"
+   }
+  },
+  {
+   "id": "listing-7-2-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 발행인 또는 유동성공급자가 해당 증권을 전부 보유한 경우</span>",
+   "option": {
+    "alias": "listing-7-2-2-ga"
+   }
+  },
+  {
+   "id": "listing-7-2-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 해당 증권의 상장기간이 1년을 경과한 경우로서 발행인 또는 유동성공급자가 해당 증권총수의 100분의 95 이상을 보유한 경우</span>",
+   "option": {
+    "alias": "listing-7-2-2-na"
+   }
+  },
+  {
+   "id": "listing-7-3",
+   "type": "normal",
+   "content": "③ 상장법인이 제1항의 상장폐지를 신청하려면 세칙으로 정하는 상장폐지신청서와 첨부서류를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-7-3"
+   }
+  },
+  {
+   "id": "listing-7-4",
+   "type": "normal",
+   "content": "④ 거래소는 제164조에 따른 유가증권시장 상장공시위원회(이하 \"상장공시위원회\"라 한다)의 심의를 거쳐 상장폐지 여부를 결정한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 상장공시위원회의 심의를 거치지 않을 수 있다. <small>&lt;개정 2014. 8. 27.&gt;</small>",
+   "option": {
+    "alias": "listing-7-4"
+   }
+  },
+  {
+   "id": "listing-7-4-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 주권상장법인이 코스닥시장 상장법인으로 되기 위하여 상장폐지를 신청한 경우</span>",
+   "option": {
+    "alias": "listing-7-4-1"
+   }
+  },
+  {
+   "id": "listing-7-4-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제2항에 따라 주식워런트증권 또는 상장지수증권의 상장폐지를 신청한 경우</span>",
+   "option": {
+    "alias": "listing-7-4-2"
+   }
+  },
+  {
+   "id": "listing-7-4-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 채무증권, 외국채무증권에 대하여 상장폐지를 신청한 경우</span>",
+   "option": {
+    "alias": "listing-7-4-3"
+   }
+  },
+  {
+   "id": "listing-7-4-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 그 밖에 투자자 보호 측면에서 상장공시위원회의 심의가 필요하지 않다고 거래소가 인정한 경우</span>",
+   "option": {
+    "alias": "listing-7-4-4"
+   }
+  },
+  {
+   "id": "listing-7-5",
+   "type": "normal",
+   "content": "⑤ 상장공시위원회는 세칙으로 정하는 투자자 보호 사항의 이행 여부 등을 고려하여 상장폐지 신청을 심의한다.",
+   "option": {
+    "alias": "listing-7-5"
+   }
+  },
+  {
+   "id": "listing-8",
+   "type": "heading2",
+   "content": "제8조(신청에 따르지 않은 상장폐지)",
+   "option": {
+    "alias": "listing-8"
+   }
+  },
+  {
+   "id": "listing-8-t0",
+   "type": "normal",
+   "content": "거래소는 상장법인 또는 상장증권이 이 규정의 상장폐지 사유에 해당하는 경우에는 상장법인이 신청하지 않더라도 해당 증권을 상장폐지할 수 있다."
+  },
+  {
+   "id": "listing-9",
+   "type": "heading2",
+   "content": "제9조(정리매매)",
+   "option": {
+    "alias": "listing-9"
+   }
+  },
+  {
+   "id": "listing-9-1",
+   "type": "normal",
+   "content": "① 거래소는 특정한 종목의 증권을 상장폐지하는 경우에 일정한 기간을 정하여 그 증권의 매매거래(이하 \"정리매매\"라 한다)를 허용할 수 있다.",
+   "option": {
+    "alias": "listing-9-1"
+   }
+  },
+  {
+   "id": "listing-9-2",
+   "type": "normal",
+   "content": "② 제1항의 정리매매에 허용되는 기간은 7일(매매거래일을 기준으로 한다)로 하되 거래소가 달리 정하는 경우에는 그러지 아니한다.",
+   "option": {
+    "alias": "listing-9-2"
+   }
+  },
+  {
+   "id": "listing-10",
+   "type": "heading2",
+   "content": "제10조(상장서류)",
+   "option": {
+    "alias": "listing-10"
+   }
+  },
+  {
+   "id": "listing-10-1",
+   "type": "normal",
+   "content": "① 상장신청인이 이 규정에 따라 거래소에 제출한 서류는 상장이 거부되거나 상장신청을 철회한 경우에도 반환하지 않는다.",
+   "option": {
+    "alias": "listing-10-1"
+   }
+  },
+  {
+   "id": "listing-10-2",
+   "type": "normal",
+   "content": "② 상장신청인이나 상장법인이 외국법인등인 경우에 해당 외국법인등 또는 그의 상장대리인이 거래소에 제출하는 서류는 한국어로 작성해야 한다. 다만, 거래소가 필요하다고 인정하는 경우에는 해당 서류를 영어로 작성할 수 있으며, 이 경우 한국어 요약본을 첨부해야 한다.",
+   "option": {
+    "alias": "listing-10-2"
+   }
+  },
+  {
+   "id": "listing-10-3",
+   "type": "normal",
+   "content": "③ 제2항의 서류에 기재되는 내용 중 금액에 관한 사항은 세칙으로 정하는 외국환시세에 따라 환산하여 대한민국 통화로 표시해야 한다.",
+   "option": {
+    "alias": "listing-10-3"
+   }
+  },
+  {
+   "id": "listing-11",
+   "type": "heading2",
+   "content": "제11조(회계처리기준)",
+   "option": {
+    "alias": "listing-11"
+   }
+  },
+  {
+   "id": "listing-11-1",
+   "type": "normal",
+   "content": "① 상장신청서에 첨부하는 재무제표는 국내회계기준에 따라 작성한 것이어야 한다.",
+   "option": {
+    "alias": "listing-11-1"
+   }
+  },
+  {
+   "id": "listing-11-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 상장신청서에 첨부하는 재무제표가 외국기업의 재무제표인 경우에는 다음 각 호의 어느 하나에 해당하는 회계처리기준에 따라 작성한 것이어야 한다. 다만, 상장신청인의 자회사 또는 종속회사인 외국기업이 본국의 법령에 따라 다음 각 호의 회계처리기준 이외의 국제회계처리기준을 채택한 경우로서 세칙으로 정하는 사항을 제출하는 경우에는 예외로 한다. <small>&lt;개정 2016. 6. 8., 2019. 3. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-11-2"
+   }
+  },
+  {
+   "id": "listing-11-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">주식회사 등의 외부감사에 관한 법률</a>」(이하 \"<a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a>\"이라 한다) <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률/제5조\">제5조</a>제1항제1호의 한국채택 국제회계기준(이하 \"한국채택 국제회계기준\"이라 한다)</span>",
+   "option": {
+    "alias": "listing-11-2-1"
+   }
+  },
+  {
+   "id": "listing-11-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 국제회계기준위원회가 제정한 국제회계기준(이하 \"국제회계기준\"이라 한다)</span>",
+   "option": {
+    "alias": "listing-11-2-2"
+   }
+  },
+  {
+   "id": "listing-11-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 미국 내에서 일반적으로 인정되는 회계처리기준(이하 \"미국회계기준\"이라 한다)</span>",
+   "option": {
+    "alias": "listing-11-2-3"
+   }
+  },
+  {
+   "id": "listing-11-3",
+   "type": "normal",
+   "content": "③ 외국주권등 상장법인은 신규상장을 위하여 상장예비심사를 신청할 당시에 채택한 회계처리기준(제2항 각 호의 어느 하나에 해당하는 회계처리기준에 한정한다)을 상장 이후에 다른 종류의 회계처리기준으로 변경할 수 없다. 다만, 제2항 각 호의 회계처리기준 간 변경으로서 외국의 법령이 변경되는 등 불가피한 사유가 있다고 거래소가 인정하는 경우에는 이를 변경할 수 있다.",
+   "option": {
+    "alias": "listing-11-3"
+   }
+  },
+  {
+   "id": "listing-12",
+   "type": "heading2",
+   "content": "제12조(상장주선인의 선임)",
+   "option": {
+    "alias": "listing-12"
+   }
+  },
+  {
+   "id": "listing-12-1",
+   "type": "normal",
+   "content": "① 다음 각 호에 해당하는 상장신청인은 상장주선인을 선임해야 한다. 다만, 상장신청인이 제18조제9호에 따른 공공적법인등인 경우, 그 밖에 거래소가 상장주선인 선임이 필요하지 않다고 인정하는 경우에는 선임하지 않을 수 있다. <small>&lt;신설 2014. 6. 18., 2021. 8. 25.&gt;</small>",
+   "option": {
+    "alias": "listing-12-1"
+   }
+  },
+  {
+   "id": "listing-12-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 보통주권의 신규상장, 우회상장, 재상장 및 합병상장</span>",
+   "option": {
+    "alias": "listing-12-1-1"
+   }
+  },
+  {
+   "id": "listing-12-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 외국주권등의 신규상장 및 우회상장</span>",
+   "option": {
+    "alias": "listing-12-1-2"
+   }
+  },
+  {
+   "id": "listing-12-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 부동산투자회사주권의 신규상장</span>",
+   "option": {
+    "alias": "listing-12-1-3"
+   }
+  },
+  {
+   "id": "listing-12-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 그 밖에 공익 실현과 투자자 보호를 위하여 상장주선인의 선임이 필요하다고 인정하여 세칙으로 정하는 경우</span>",
+   "option": {
+    "alias": "listing-12-1-4"
+   }
+  },
+  {
+   "id": "listing-12-2",
+   "type": "normal",
+   "content": "② 상장주선인은 다음 각 호의 사항을 수행한다. <small>&lt;개정 2014. 6. 18., 2019. 8. 28.&gt;</small>",
+   "option": {
+    "alias": "listing-12-2"
+   }
+  },
+  {
+   "id": "listing-12-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 상장예비심사신청서와 첨부서류 등 상장을 위하여 거래소에 제출하는 서류의 작성과 그 제출에 관한 사항. 이 경우 거래소에 제출하는 서류는 세칙으로 정하는 요건을 충족해야 한다.</span>",
+   "option": {
+    "alias": "listing-12-2-1"
+   }
+  },
+  {
+   "id": "listing-12-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 주식분산 요건의 충족에 관한 사항</span>",
+   "option": {
+    "alias": "listing-12-2-2"
+   }
+  },
+  {
+   "id": "listing-12-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 이 규정에 따른 의무보유에 관한 사항</span>",
+   "option": {
+    "alias": "listing-12-2-3"
+   }
+  },
+  {
+   "id": "listing-12-3",
+   "type": "normal",
+   "content": "③ 상장주선인은 증권을 대상으로 투자매매업(인수업이 포함된 것을 말한다)과 투자중개업을 모두 인가받은 금융투자회사이어야 한다. 이 경우 상장주선인의 자격에 관하여 「금융투자업규정」 제4-19조제7호를 준용한다. <small>&lt;개정 2014. 6. 18.&gt;</small>",
+   "option": {
+    "alias": "listing-12-3"
+   }
+  },
+  {
+   "id": "listing-12-4",
+   "type": "normal",
+   "content": "④ 제1항부터 제3항까지의 규정에도 불구하고 대표주관회사가 있는 경우에는 그 대표주관회사가 상장주선인이 된다. <small>&lt;개정 2014. 6. 18.&gt;</small>",
+   "option": {
+    "alias": "listing-12-4"
+   }
+  },
+  {
+   "id": "listing-13",
+   "type": "heading2",
+   "content": "제13조(상장주선인의 의무)",
+   "option": {
+    "alias": "listing-13"
+   }
+  },
+  {
+   "id": "listing-13-1",
+   "type": "normal",
+   "content": "① 상장주선인은 거래소가 따로 정하는 기업실사점검표를 활용하여 상장신청인의 재무상황, 영업활동, 지배구조, 내부통제제도 등이 상장요건에 맞는지를 성실하게 심사해야 한다.",
+   "option": {
+    "alias": "listing-13-1"
+   }
+  },
+  {
+   "id": "listing-13-2",
+   "type": "normal",
+   "content": "② 상장주선인은 상장신청인에게 제21조 또는 제100조의 사유가 발생하였음이 확인된 경우에는 그 사실을 지체 없이 거래소에 알려야 한다.",
+   "option": {
+    "alias": "listing-13-2"
+   }
+  },
+  {
+   "id": "listing-13-3",
+   "type": "normal",
+   "content": "③ 상장신청인이 외국주권등을 신규상장하려는 법인인 경우에 상장주선인은 다음 각 호의 사항을 추가로 지켜야 한다.",
+   "option": {
+    "alias": "listing-13-3"
+   }
+  },
+  {
+   "id": "listing-13-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 상장신청인이 상장예비심사를 신청한 후에 국내에서 모집·매출한 외국주권등의 100분의 5에 해당하는 수량(그 금액이 50억원을 초과하는 경우에는 50억원에 해당하는 수량으로 한다)의 증권을 모집·매출 시의 발행가액으로 취득하여 상장신청일 현재 보유하고 있을 것. 이 경우 해당 증권의 취득 방법, 취득 수량의 산정기준 등은 세칙으로 정한다.</span>",
+   "option": {
+    "alias": "listing-13-3-1"
+   }
+  },
+  {
+   "id": "listing-13-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제1호에 따라 취득한 증권을 상장일부터 6개월 이내에 매각하지 않을 것. 다만, 법령상의 의무 이행 등 거래소가 필요하다고 인정하는 경우에는 그러지 아니한다.</span>",
+   "option": {
+    "alias": "listing-13-3-2"
+   }
+  },
+  {
+   "id": "listing-13-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제2호의 매각제한 의무를 지키겠다는 내용의 확인서를 상장예비심사를 신청하는 때에 거래소에 제출할 것</span>",
+   "option": {
+    "alias": "listing-13-3-3"
+   }
+  },
+  {
+   "id": "listing-13-3-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 상장 후 2년 동안 공시대리인[「유가증권시장 공시규정」(이하 \"공시규정\"이라 한다) <a class=\"link\" href=\"/r/document/always_present/3577236bb4534f7f#26\">제26조</a>의 공시대리인을 말한다. 이하 같다]으로서 해당 업무를 수행할 것. 다만, 신규상장신청인이 국내에 사무소를 설치하고, 한국어로 의사소통이 가능한 공시담당자(공시규정 제26조의 공시담당자를 말한다. 이하 같다)가 그 사무소에서 상근하는 경우에는 그러지 아니한다.</span>",
+   "option": {
+    "alias": "listing-13-3-4"
+   }
+  },
+  {
+   "id": "listing-13-3-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 상장 후 2년 동안 상장신청인에 대한 기업분석보고서를 작성하여 세칙으로 정하는 기준에 따라 거래소에 제출하고, 자신의 인터넷 홈페이지에 게시할 것. 다만, 한국금융투자협회의 「금융투자회사의 영업 및 업무에 관한 규정」에 따라 금융투자업자가 조사분석자료를 공표하거나 특정인에게 제공할 수 없는 경우에는 그러지 아니한다.</span>",
+   "option": {
+    "alias": "listing-13-3-5"
+   }
+  },
+  {
+   "id": "listing-13-4",
+   "type": "normal",
+   "content": "④ 제3항에도 불구하고 신규상장신청인이 세칙으로 정하는 해외증권시장(이하 \"적격 해외증권시장\"이라 한다)에 상장한 후 3년 이상이 지난 경우에는 제3항제1호부터 제3호까지의 규정을 적용하지 않는다.",
+   "option": {
+    "alias": "listing-13-4"
+   }
+  },
+  {
+   "id": "listing-14",
+   "type": "heading2",
+   "content": "제14조(상장대리인의 선임)",
+   "option": {
+    "alias": "listing-14"
+   }
+  },
+  {
+   "id": "listing-14-1",
+   "type": "normal",
+   "content": "① 다음 각 호의 증권에 대한 상장신청인은 국내에 주소나 거소가 있는 자로서 해당 법인과 거래소 사이에서 이 규정에 따른 모든 행위를 대리하는 상장대리인을 선임해야 한다.",
+   "option": {
+    "alias": "listing-14-1"
+   }
+  },
+  {
+   "id": "listing-14-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 외국주권등</span>",
+   "option": {
+    "alias": "listing-14-1-1"
+   }
+  },
+  {
+   "id": "listing-14-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 외국채무증권</span>",
+   "option": {
+    "alias": "listing-14-1-2"
+   }
+  },
+  {
+   "id": "listing-14-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 외국상장지수펀드증권</span>",
+   "option": {
+    "alias": "listing-14-1-3"
+   }
+  },
+  {
+   "id": "listing-14-2",
+   "type": "normal",
+   "content": "② 제1항의 상장대리인 선임계약은 해당 증권이 상장되어 있는 동안 유지되어야 한다.",
+   "option": {
+    "alias": "listing-14-2"
+   }
+  },
+  {
+   "id": "listing-14-3",
+   "type": "normal",
+   "content": "③ 다음 각 호의 증권에 대한 상장신청인은 해당 법인과 거래소 사이에서 이 규정에 따른 모든 행위를 대리하는 상장대리인을 선임할 수 있다.",
+   "option": {
+    "alias": "listing-14-3"
+   }
+  },
+  {
+   "id": "listing-14-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 투자회사주권</span>",
+   "option": {
+    "alias": "listing-14-3-1"
+   }
+  },
+  {
+   "id": "listing-14-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 부동산투자회사주권. 다만, 「부동산투자회사법」 제2조제1호가목에 따른 자기관리 부동산투자회사(이하 \"자기관리 부동산투자회사\"라 한다)의 주권은 제외한다.</span>",
+   "option": {
+    "alias": "listing-14-3-2"
+   }
+  },
+  {
+   "id": "listing-14-3-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 선박투자회사주권</span>",
+   "option": {
+    "alias": "listing-14-3-3"
+   }
+  },
+  {
+   "id": "listing-14-4",
+   "type": "normal",
+   "content": "④ 제3항의 상장대리인은 다음 각 호의 구분에 해당하는 자로 한정한다.",
+   "option": {
+    "alias": "listing-14-4"
+   }
+  },
+  {
+   "id": "listing-14-4-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 투자회사주권: <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제254조\">제254조</a>에 따른 일반사무관리회사</span>",
+   "option": {
+    "alias": "listing-14-4-1"
+   }
+  },
+  {
+   "id": "listing-14-4-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 부동산투자회사주권: 「부동산투자회사법」 제22조의2에 따른 일반사무등 위탁기관</span>",
+   "option": {
+    "alias": "listing-14-4-2"
+   }
+  },
+  {
+   "id": "listing-14-4-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 선박투자회사주권: 「선박투자회사법」 제2조제2호에 따른 선박운용회사</span>",
+   "option": {
+    "alias": "listing-14-4-3"
+   }
+  },
+  {
+   "id": "listing-14-5",
+   "type": "normal",
+   "content": "⑤ 제1항 또는 제3항에 따라 상장신청인이 상장대리인을 선임하거나 상장 후에 상장법인이 상장대리인을 변경한 경우에는 그 사실을 지체 없이 거래소에 알려야 한다.",
+   "option": {
+    "alias": "listing-14-5"
+   }
+  },
+  {
+   "id": "listing-15",
+   "type": "heading2",
+   "content": "제15조(외국법인등의 감사인 자격 등)",
+   "option": {
+    "alias": "listing-15"
+   }
+  },
+  {
+   "id": "listing-15-1",
+   "type": "normal",
+   "content": "① 외국주권등과 외국채무증권의 신규상장신청인이 이 규정에 따라 제출하는 감사보고서와 검토보고서는 다음 각 호의 어느 하나에 해당하는 자가 작성한 것이어야 한다.",
+   "option": {
+    "alias": "listing-15-1"
+   }
+  },
+  {
+   "id": "listing-15-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 「공인회계사법」 제23조에 따른 회계법인으로서 세칙으로 정하는 요건을 모두 충족한 자</span>",
+   "option": {
+    "alias": "listing-15-1-1"
+   }
+  },
+  {
+   "id": "listing-15-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 외국의 법령에 따라 회계감사를 할 수 있는 외국회계법인으로서 세칙으로 정하는 요건을 모두 충족한 자</span>",
+   "option": {
+    "alias": "listing-15-1-2"
+   }
+  },
+  {
+   "id": "listing-15-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 적격소재 외 외국지주회사가 이 규정에 따라 제출하는 감사보고서 및 검토보고서는 다음 각 호의 어느 하나의 요건을 충족하는 자가 작성한 것이어야 한다. <small>&lt;신설 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-15-2"
+   }
+  },
+  {
+   "id": "listing-15-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 회원사가 100개국 이상에 분포되어 있고 소속된 공인회계사의 수가 10만명 이상일 것</span>",
+   "option": {
+    "alias": "listing-15-2-1"
+   }
+  },
+  {
+   "id": "listing-15-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제1호의 자와 감사품질 관리계약을 체결하고 있을 것</span>",
+   "option": {
+    "alias": "listing-15-2-2"
+   }
+  },
+  {
+   "id": "listing-15-3",
+   "type": "normal",
+   "content": "③ 외국주권등 상장법인은 상장예비심사를 신청할 당시의 감사인(각각 제1항 각 호 및 제2항 각 호의 어느 하나에 해당하는 자로서 상장예비심사를 신청한 때에 제출한 최근 사업연도의 재무제표를 감사한 자를 말한다)을 상장예비심사 신청일이 속하는 사업연도를 포함하여 연속하는 3개 사업연도의 감사인으로 선임하여야 한다. <small>&lt;개정 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-15-3"
+   }
+  },
+  {
+   "id": "listing-15-4",
+   "type": "normal",
+   "content": "④ 외국주권등 상장법인은 제3항의 감사인 선임계약이 종료한 경우 매 연속하는 3개 사업연도의 감사인을 동일 감사인(각각 제1항 각 호 및 제2항 각 호의 어느 하나에 해당하는 자)으로 선임하여야 한다. 이 경우 감사인 선임계약은 매 사업연도 개시일부터 3개월 이내에 체결하여야 한다. <small>&lt;신설 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-15-4"
+   }
+  },
+  {
+   "id": "listing-15-5",
+   "type": "normal",
+   "content": "⑤ 제3항 및 제4항에도 불구하고 다음 각 호의 어느 하나에 해당하는 경우 외국주권등 상장법인은 각각 제1항 각 호 및 제2항 각 호의 어느 하나에 해당하는 자로 감사인을 변경할 수 있다. <small>&lt;신설 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-15-5"
+   }
+  },
+  {
+   "id": "listing-15-5-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 감사인이 폐업하거나 국내 또는 외국의 법령에 따라 업무정지 조치를 받은 경우</span>",
+   "option": {
+    "alias": "listing-15-5-1"
+   }
+  },
+  {
+   "id": "listing-15-5-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률시행령\">시행령</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률시행령/제19조\">제19조</a>에 상응하는 감사인 해임 사유가 발생하는 경우</span>",
+   "option": {
+    "alias": "listing-15-5-2"
+   }
+  },
+  {
+   "id": "listing-15-5-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제48조제1항제2호에 따른 상장폐지 사유가 발생하는 경우</span>",
+   "option": {
+    "alias": "listing-15-5-3"
+   }
+  },
+  {
+   "id": "listing-15-5-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제1호부터 제3호까지의 규정에 상응하는 경우로서 거래소가 인정하는 사유가 발생하는 경우</span>",
+   "option": {
+    "alias": "listing-15-5-4"
+   }
+  },
+  {
+   "id": "listing-15-6",
+   "type": "normal",
+   "content": "⑥ 외국주권등 상장법인은 제5항제2호에 따른 감사인 해임 사유가 발생한 경우에는 사업연도 종료 후 4개월 이내에 감사인을 해임하여야 하고 해임 후 2개월 이내에 각각 제1항 각 호 및 제2항 각 호의 어느 하나에 해당하는 자를 감사인으로 선임하여야 한다. <small>&lt;신설 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-15-6"
+   }
+  },
+  {
+   "id": "listing-16",
+   "type": "heading2",
+   "content": "제16조(상장계약)",
+   "option": {
+    "alias": "listing-16"
+   }
+  },
+  {
+   "id": "listing-16-1",
+   "type": "normal",
+   "content": "① 상장신청인이 증권을 상장하려면 거래소와 상장계약을 체결해야 한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그러지 아니한다.",
+   "option": {
+    "alias": "listing-16-1"
+   }
+  },
+  {
+   "id": "listing-16-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 국채증권의 상장을 의뢰하는 경우</span>",
+   "option": {
+    "alias": "listing-16-1-1"
+   }
+  },
+  {
+   "id": "listing-16-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 그 밖에 이미 상장된 증권과 같은 종류의 증권에 대해 상장을 신청하는 경우</span>",
+   "option": {
+    "alias": "listing-16-1-2"
+   }
+  },
+  {
+   "id": "listing-16-2",
+   "type": "normal",
+   "content": "② 제1항의 상장계약은 증권이 상장되는 날부터 효력이 생긴다.",
+   "option": {
+    "alias": "listing-16-2"
+   }
+  },
+  {
+   "id": "listing-16-3",
+   "type": "normal",
+   "content": "③ 제1항의 상장신청인은 세칙으로 정하는 상장계약서를 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-16-3"
+   }
+  },
+  {
+   "id": "listing-17",
+   "type": "heading2",
+   "content": "제17조(상장명세서)",
+   "option": {
+    "alias": "listing-17"
+   }
+  },
+  {
+   "id": "listing-17-1",
+   "type": "normal",
+   "content": "① 상장신청인이 상장예비심사를 신청한 후에 모집·매출을 하지 않는 경우에는 세칙으로 정하는 상장명세서를 작성하여 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-17-1"
+   }
+  },
+  {
+   "id": "listing-17-2",
+   "type": "normal",
+   "content": "② 거래소는 제1항의 상장명세서를 전자전달매체를 통하여 공표한다.",
+   "option": {
+    "alias": "listing-17-2"
+   }
+  }
+ ]
+}

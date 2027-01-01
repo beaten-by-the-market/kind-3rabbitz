@@ -1,0 +1,520 @@
+{
+ "elements": [
+  {
+   "id": "note-listing-ch8",
+   "type": "normal",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 유가증권시장 상장규정(2027년 1월 1일 시행, 규정 제2523호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요. 이 장은 제2편 “주권”에 속합니다.",
+   "option": {
+    "alias": "note-listing-ch8"
+   }
+  },
+  {
+   "id": "listing-77",
+   "type": "heading2",
+   "content": "제77조(사외이사)",
+   "option": {
+    "alias": "listing-77"
+   }
+  },
+  {
+   "id": "listing-77-1",
+   "type": "normal",
+   "content": "① 주권상장법인은 독립이사의 수를 이사 총수의 3분의 1 이상이 되도록 해야 한다. 다만, 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의8\">제542조의8</a>제1항 단서에 따라 최근 사업연도 말 현재 자산총액이 2조원 이상인 주권상장법인은 독립이사의 수를 3명 이상으로 하되, 이사 총수의 과반수가 되도록 해야 한다. <small>&lt;개정 2026. 9. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-77-1"
+   }
+  },
+  {
+   "id": "listing-77-2",
+   "type": "normal",
+   "content": "② 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의8\">제542조의8</a>제1항 본문, 같은 조 제2항부터 제5항까지, <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제165조의17\">제165조의17</a>제2항·제3항은 제1항의 독립이사에 관하여 준용한다. 다만, 외국주권등 상장법인에 대하여는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의8\">제542조의8</a>제2항부터 제5항까지의 규정만 준용한다. <small>&lt;개정 2026. 9. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-77-2"
+   }
+  },
+  {
+   "id": "listing-77-3",
+   "type": "normal",
+   "content": "③ 제1항 및 제2항에도 불구하고 외국주권등 상장법인(신규상장신청인을 포함한다)이 다음 각 호를 모두 충족하는 경우 이 조의 의무를 준수한 것으로 본다.",
+   "option": {
+    "alias": "listing-77-3"
+   }
+  },
+  {
+   "id": "listing-77-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 적격 해외증권시장에 상장한 후 3년 이상이 되었을 것</span>",
+   "option": {
+    "alias": "listing-77-3-1"
+   }
+  },
+  {
+   "id": "listing-77-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 독립이사가 1명 이상 있을 것. 이 경우 독립이사의 자격, 구성 등은 본국 및 상장된 적격 해외증권시장의 기준을 따르되, 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의8\">제542조의8</a>제3항의 독립이사 미달시 충원시기에 관한 규정을 지켜야 한다. <small>&lt;개정 2026. 9. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-77-3-2"
+   }
+  },
+  {
+   "id": "listing-78",
+   "type": "heading2",
+   "content": "제78조(감사위원회)",
+   "option": {
+    "alias": "listing-78"
+   }
+  },
+  {
+   "id": "listing-78-1",
+   "type": "normal",
+   "content": "① 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의11\">제542조의11</a>제1항에 따라 최근 사업연도 말 현재 자산총액이 2조원 이상인 주권상장법인은 총 위원의 3분의 2 이상을 독립이사로 구성한 감사위원회를 설치해야 한다. <small>&lt;개정 2026. 9. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-78-1"
+   }
+  },
+  {
+   "id": "listing-78-2",
+   "type": "normal",
+   "content": "② 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의11\">제542조의11</a>의 규정 및 같은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제542조의12\">제542조의12</a>의 규정은 제1항에 따른 감사위원회의 구성에 관하여 준용한다. 이 경우 같은 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제542조의10\">제542조의10</a>제1항에 따라 감사위원회를 설치한 주권상장법인도 동일하다. 다만, 외국주권등 상장법인에 대하여는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의11\">제542조의11</a>제2항부터 제4항까지의 규정 및 제542조의12제2항의 규정만 준용한다. <small>&lt;개정 2026. 9. 9.&gt;</small>",
+   "option": {
+    "alias": "listing-78-2"
+   }
+  },
+  {
+   "id": "listing-78-3",
+   "type": "normal",
+   "content": "③ 제1항 및 제2항에도 불구하고 외국주권등 상장법인(신규상장신청인을 포함한다)이 다음 각 호를 모두 충족하는 경우 이 조의 의무를 준수한 것으로 본다.",
+   "option": {
+    "alias": "listing-78-3"
+   }
+  },
+  {
+   "id": "listing-78-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 적격 해외증권시장에 상장한 후 3년 이상이 되었을 것</span>",
+   "option": {
+    "alias": "listing-78-3-1"
+   }
+  },
+  {
+   "id": "listing-78-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 감사를 선임하거나 다음 각 목의 모두를 충족하는 감사위원회를 설치하였을 것. 이 경우 감사 또는 감사위원회의 자격, 구성 등은 본국 및 상장된 적격 해외증권시장의 기준을 따르되, 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의11\">제542조의11</a>제4항 각 호 외의 부분 본문의 감사위원 미달시 충원시기에 관한 규정을 지켜야 한다.</span>",
+   "option": {
+    "alias": "listing-78-3-2"
+   }
+  },
+  {
+   "id": "listing-78-3-2-ga",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">가. 3명 이상의 이사로 구성할 것</span>",
+   "option": {
+    "alias": "listing-78-3-2-ga"
+   }
+  },
+  {
+   "id": "listing-78-3-2-na",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">나. 독립이사가 위원의 과반수 이상일 것 <small>&lt;개정 2026. 9. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-78-3-2-na"
+   }
+  },
+  {
+   "id": "listing-78-3-2-da",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">다. 감사위원회 대표는 독립이사일 것 <small>&lt;개정 2026. 9. 9.&gt;</small></span>",
+   "option": {
+    "alias": "listing-78-3-2-da"
+   }
+  },
+  {
+   "id": "listing-78-3-2-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 회계 및 재무전문가를 포함할 것</span>",
+   "option": {
+    "alias": "listing-78-3-2-ra"
+   }
+  },
+  {
+   "id": "listing-78_2",
+   "type": "heading2",
+   "content": "제78조의2(종속회사등 상장에 관한 특례)",
+   "option": {
+    "alias": "listing-78_2"
+   }
+  },
+  {
+   "id": "listing-78_2-1",
+   "type": "normal",
+   "content": "① 주권상장법인의 이사회는 종속회사 등 세칙으로 정하는 회사(이하 \"종속회사등\"이라 한다)가 유가증권시장·코스닥시장 또는 해외증권시장에 보통주권·주식예탁증권 또는 외국주권등을 상장(추가상장 및 변경상장은 제외한다)하려는 경우 다음 각 호의 사항을 이행하여야 한다.",
+   "option": {
+    "alias": "listing-78_2-1"
+   }
+  },
+  {
+   "id": "listing-78_2-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 종속회사등의 상장이 주권상장법인의 주주에게 미치는 영향을 평가하고 결의할 것</span>",
+   "option": {
+    "alias": "listing-78_2-1-1"
+   }
+  },
+  {
+   "id": "listing-78_2-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 주권상장법인의 주주에 대한 보호방안을 마련하고 결의할 것</span>",
+   "option": {
+    "alias": "listing-78_2-1-2"
+   }
+  },
+  {
+   "id": "listing-78_2-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제1호 및 제2호의 사항에 관하여 주권상장법인의 주주와 소통하거나 주주총회 또는 그와 유사한 방법으로 해당 주주의 동의 여부를 확인할 것</span>",
+   "option": {
+    "alias": "listing-78_2-1-3"
+   }
+  },
+  {
+   "id": "listing-78_2-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 제3호의 주주 소통 결과 또는 주주 동의 여부 등을 고려하여 종속회사등 상장에 대한 찬성 여부를 결의할 것</span>",
+   "option": {
+    "alias": "listing-78_2-1-4"
+   }
+  },
+  {
+   "id": "listing-78_2-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 제4호에 따라 결의한 찬성 여부를 종속회사등에 통지할 것</span>",
+   "option": {
+    "alias": "listing-78_2-1-5"
+   }
+  },
+  {
+   "id": "listing-78_2-2",
+   "type": "normal",
+   "content": "② 주권상장법인의 이사회는 이사회에서 정하는 바에 따라 다음 각 호의 요건을 모두 충족하는 별도의 위원회(이하 이 항에서 \"위원회\"라 한다)를 설치하고 제1호, 제2호 및 제4호의 결의를 함에 있어 사전에 해당 위원회의 심의 절차를 거쳐야 한다. 이 경우 위원회의 회의 운영 절차 등에 관한 사항은 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제390조\">제390조</a>·제391조·제391조의3 및 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제392조\">제392조</a>의 규정을 준용하여 정한다.",
+   "option": {
+    "alias": "listing-78_2-2"
+   }
+  },
+  {
+   "id": "listing-78_2-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 3인 이상의 위원으로 구성할 것</span>",
+   "option": {
+    "alias": "listing-78_2-2-1"
+   }
+  },
+  {
+   "id": "listing-78_2-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 제1호의 위원은 이사이거나 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」<a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의8\">제542조의8</a>제2항의 자격요건을 갖춘 외부전문가일 것</span>",
+   "option": {
+    "alias": "listing-78_2-2-2"
+   }
+  },
+  {
+   "id": "listing-78_2-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 독립이사가 위원장이고, 독립이사 및 외부전문가가 위원의 3분의 2 이상일 것</span>",
+   "option": {
+    "alias": "listing-78_2-2-3"
+   }
+  },
+  {
+   "id": "listing-78_2-2-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 위원회가 회사의 비용으로 독립된 전문가의 도움을 구할 수 있을 것</span>",
+   "option": {
+    "alias": "listing-78_2-2-4"
+   }
+  },
+  {
+   "id": "listing-78_2-t11",
+   "type": "normal",
+   "content": "[신설 2026. 7. 31.]"
+  },
+  {
+   "id": "listing-79",
+   "type": "heading2",
+   "content": "제79조(신고의무)",
+   "option": {
+    "alias": "listing-79"
+   }
+  },
+  {
+   "id": "listing-79-1",
+   "type": "normal",
+   "content": "① 주권상장법인은 다음 각 호의 어느 하나에 해당하는 사유가 발생한 경우 그 내용을 거래소에 신고해야 한다. <small>&lt;개정 2014. 6. 18.&gt;</small>",
+   "option": {
+    "alias": "listing-79-1"
+   }
+  },
+  {
+   "id": "listing-79-1-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 주주명부의 폐쇄일이나 기준일에 관한 결의·결정이 있는 경우</span>",
+   "option": {
+    "alias": "listing-79-1-1"
+   }
+  },
+  {
+   "id": "listing-79-1-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 보통주권 상장법인의 주식예탁증권 발행과 관련하여 세칙으로 정하는 사실이 발생한 경우</span>",
+   "option": {
+    "alias": "listing-79-1-2"
+   }
+  },
+  {
+   "id": "listing-79-1-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 세칙으로 정하는 명목회사의 최대주주가 변경된 사실이 확인된 경우. 다만, 해당 명목회사가 주권상장법인의 최대주주인 경우에 한정한다.</span>",
+   "option": {
+    "alias": "listing-79-1-3"
+   }
+  },
+  {
+   "id": "listing-79-1-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 명의개서대행회사(<a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제365조\">제365조</a>에 따른 명의개서대행회사를 말한다. 이하 같다)를 변경하거나 명의개서대행계약을 해지한 경우</span>",
+   "option": {
+    "alias": "listing-79-1-4"
+   }
+  },
+  {
+   "id": "listing-79-1-5",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 대표이사(집행임원 설치회사의 경우에는 대표집행임원을 말한다) 또는 본점소재지의 변경시 그 등기부등본. 다만, 본국 법령에 따라 제출이 불가능한 경우 해당 사실을 증명하는 서면으로 갈음할 수 있다.</span>",
+   "option": {
+    "alias": "listing-79-1-5"
+   }
+  },
+  {
+   "id": "listing-79-1-6",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">6. 업무규정 제20조의3제1항에 따라 유동성공급계약을 체결, 변경 또는 해지한 경우</span>",
+   "option": {
+    "alias": "listing-79-1-6"
+   }
+  },
+  {
+   "id": "listing-79-1-7",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">7. 보통주권 상장법인이 국내외 동시 상장기업인 경우 보통주권의 외국상장주권으로 교체 또는 외국상장주권의 보통주권으로의 교체를 하는 경우</span>",
+   "option": {
+    "alias": "listing-79-1-7"
+   }
+  },
+  {
+   "id": "listing-79-1-8",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 그 밖에 거래소가 상장관리에 필요하다고 인정하는 사항으로서 세칙으로 정하는 경우</span>",
+   "option": {
+    "alias": "listing-79-1-8"
+   }
+  },
+  {
+   "id": "listing-79-2",
+   "type": "normal",
+   "content": "② 제1항과 관련하여 신고기한 등은 세칙으로 정한다.",
+   "option": {
+    "alias": "listing-79-2"
+   }
+  },
+  {
+   "id": "listing-79-3",
+   "type": "normal",
+   "content": "③ 주권상장법인은 다른 주권상장법인의 주주총회가 현저히 많이 개최되는 날에 주주총회를 개최하는 경우에는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제363조\">제363조</a>에 따른 소집통지서(「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제542조의4\">제542조의4</a>에 따른 소집공고를 포함한다)를 발송하는 때에 그 이유를 거래소에 신고해야 한다. <small>&lt;신설 2018. 1. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-79-3"
+   }
+  },
+  {
+   "id": "listing-79-4",
+   "type": "normal",
+   "content": "④ 외국주권등 상장법인은 의결권 행사, 배당, 신주배정 등과 관련하여 주주의 권리를 행사할 자를 확정하기 위하여 주주명부를 폐쇄하거나 기준일을 정한 경우 해당 주주명부 폐쇄기간 또는 기준일의 2주 전(본국의 법령에서 통지 및 공고 기간이 다른 경우에는 그 기간으로 한다)에 전국을 대상으로 영업을 하는 1개 이상의 국내 일간신문에 그 사실을 공고해야 한다.",
+   "option": {
+    "alias": "listing-79-4"
+   }
+  },
+  {
+   "id": "listing-79-5",
+   "type": "normal",
+   "content": "⑤ 외국주권등 상장법인은 사업보고서의 법정 제출기한까지 내부회계관리제도(외부감사법상의 내부회계관리제도에 상응한 것을 말한다)의 운영에 관하여 세칙으로 정하는 서류를 거래소에 제출해야 한다. <small>&lt;개정 2019. 3. 20.&gt;</small>",
+   "option": {
+    "alias": "listing-79-5"
+   }
+  },
+  {
+   "id": "listing-79-6",
+   "type": "normal",
+   "content": "⑥ 외국주권등 상장법인은 제15조제2항부터 제5항까지의 규정에 따라 감사인을 선임, 변경 또는 해임한 경우 지체 없이 거래소에 신고하여야 한다. <small>&lt;신설 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-79-6"
+   }
+  },
+  {
+   "id": "listing-79-7",
+   "type": "normal",
+   "content": "⑦ 외국주권등 상장법인은 설립지(실질적인 소재지를 포함한다)의 변경이 있는 경우 지체 없이 거래소에 신고하여야 한다. <small>&lt;신설 2019. 6. 26.&gt;</small>",
+   "option": {
+    "alias": "listing-79-7"
+   }
+  },
+  {
+   "id": "listing-80",
+   "type": "heading2",
+   "content": "제80조",
+   "option": {
+    "alias": "listing-80"
+   }
+  },
+  {
+   "id": "listing-80-t0",
+   "type": "normal",
+   "content": "삭제 <small>&lt;2014. 10. 1.&gt;</small>"
+  },
+  {
+   "id": "listing-81",
+   "type": "heading2",
+   "content": "제81조(명의개서대행계약의 유지)",
+   "option": {
+    "alias": "listing-81"
+   }
+  },
+  {
+   "id": "listing-81-1",
+   "type": "normal",
+   "content": "① 주권상장법인은 상장이 계속되는 동안 명의개서대행회사와 명의개서대행계약을 유지해야 한다.",
+   "option": {
+    "alias": "listing-81-1"
+   }
+  },
+  {
+   "id": "listing-81-2",
+   "type": "normal",
+   "content": "② 제1항에도 불구하고 다음 각 호의 어느 하나에 해당하는 주권상장법인은 명의개서대행계약을 체결하지 않을 수 있다.",
+   "option": {
+    "alias": "listing-81-2"
+   }
+  },
+  {
+   "id": "listing-81-2-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 「은행법」에 따른 은행</span>",
+   "option": {
+    "alias": "listing-81-2-1"
+   }
+  },
+  {
+   "id": "listing-81-2-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 특수법인</span>",
+   "option": {
+    "alias": "listing-81-2-2"
+   }
+  },
+  {
+   "id": "listing-81-2-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 정부지배공공기관(정부가 전액을 출자한 법인이 주식을 가지고 있는 지주회사를 포함한다)</span>",
+   "option": {
+    "alias": "listing-81-2-3"
+   }
+  },
+  {
+   "id": "listing-82",
+   "type": "heading2",
+   "content": "제82조",
+   "option": {
+    "alias": "listing-82"
+   }
+  },
+  {
+   "id": "listing-82-t0",
+   "type": "normal",
+   "content": "삭제 <small>&lt;2019. 8. 28.&gt;</small>"
+  },
+  {
+   "id": "listing-83",
+   "type": "heading2",
+   "content": "제83조(최대주주등의 소유주식 변동 상황 신고)",
+   "option": {
+    "alias": "listing-83"
+   }
+  },
+  {
+   "id": "listing-83-1",
+   "type": "normal",
+   "content": "① 주권상장법인은 최대주주등의 소유주식 수에 변동이 있는 경우 세칙으로 정하는 최대주주의 소유주식변동신고서에 그 변동내용을 적어 지체 없이 거래소에 제출해야 한다.",
+   "option": {
+    "alias": "listing-83-1"
+   }
+  },
+  {
+   "id": "listing-83-2",
+   "type": "normal",
+   "content": "② 제1항의 소유주식 수를 산정하는 경우 자기주식 등 의결권이 없는 주식은 제외하고, 세칙으로 정하는 전문투자자가 소유한 주식은 포함한다.",
+   "option": {
+    "alias": "listing-83-2"
+   }
+  },
+  {
+   "id": "listing-83-3",
+   "type": "normal",
+   "content": "③ 제1항에도 불구하고 동일한 소유주식 변동에 대해 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제147조\">제147조</a> 또는 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률/제173조\">제173조</a>에 따른 보고의무가 해당 사유 발생일로부터 2일 이내에 이행된 경우에는 제1항의 소유주식변동신고서를 제출하지 않을 수 있다. <small>&lt;신설 2014. 10. 1.&gt;</small>",
+   "option": {
+    "alias": "listing-83-3"
+   }
+  },
+  {
+   "id": "listing-84",
+   "type": "heading2",
+   "content": "제84조(주주총회 참석)",
+   "option": {
+    "alias": "listing-84"
+   }
+  },
+  {
+   "id": "listing-84-t0",
+   "type": "normal",
+   "content": "주권상장법인은 다음 각 호의 어느 하나에 해당하는 경우 거래소의 임직원이 주주총회에 참석하는 것을 허용해야 한다."
+  },
+  {
+   "id": "listing-84-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 경영상 중대한 사실을 확인할 필요가 있는 경우</span>",
+   "option": {
+    "alias": "listing-84-0-1"
+   }
+  },
+  {
+   "id": "listing-84-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 주주총회의 의안이 관리종목지정이나 상장폐지와 관련되어 신속한 확인이 필요한 경우</span>",
+   "option": {
+    "alias": "listing-84-0-2"
+   }
+  },
+  {
+   "id": "listing-84-0-3",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 경영권 분쟁 등으로 임원의 선임이 적법하게 이루어지기 어려울 것으로 판단되는 경우</span>",
+   "option": {
+    "alias": "listing-84-0-3"
+   }
+  },
+  {
+   "id": "listing-84-0-4",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 그 밖에 공익 실현과 투자자 보호를 위하여 거래소가 주주총회의 진행 상황을 파악할 필요가 있다고 인정하는 경우</span>",
+   "option": {
+    "alias": "listing-84-0-4"
+   }
+  }
+ ]
+}
