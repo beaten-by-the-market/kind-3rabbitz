@@ -104,7 +104,7 @@
   {
    "id": "37-2-3",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">3. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률의 규정에 의한 파산, 해산 또는 회사의 회생절차 개시신청이나 사실상의 정리절차 개시</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 법률의 규정에 의한 파산, 해산 또는 회사의 회생절차 개시신청이나 사실상의 정리절차 개시</span>",
    "option": {
     "alias": "37-2-3"
    }
@@ -453,7 +453,7 @@
   {
    "id": "41-0-1",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">1. 공시내용이 「군사기밀보호법」 등의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 의하여 기밀에 해당되는 때</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 공시내용이 「군사기밀보호법」 등의 법률에 의하여 기밀에 해당되는 때</span>",
    "option": {
     "alias": "41-0-1"
    }
@@ -783,7 +783,7 @@
   {
    "id": "46-t0",
    "type": "normal",
-   "content": "코스닥시장상장법인은 한글로 공시한 후 5매매거래일(세칙으로 정하는 경우에는 3개월) 이내에 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>문으로 공시할 수 있다. <small>&lt;개정 2009. 1. 28., 2015. 7. 22., 2024. 11. 13.&gt;</small>"
+   "content": "코스닥시장상장법인은 한글로 공시한 후 5매매거래일(세칙으로 정하는 경우에는 3개월) 이내에 영문으로 공시할 수 있다. <small>&lt;개정 2009. 1. 28., 2015. 7. 22., 2024. 11. 13.&gt;</small>"
   },
   {
    "id": "47",

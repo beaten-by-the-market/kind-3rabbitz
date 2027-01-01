@@ -444,7 +444,7 @@
   {
    "id": "listing-2-1-24",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">24. \"본국\"이란 외국기업 설립의 준거가 된 <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">법률</a>이 제정된 국가를 말한다. 다만, 해당 국가를 본국으로 하는 것이 적당하지 않다고 한국거래소(이하 \"거래소\"라 한다)가 인정하는 경우에는 실질적인 소재지를 고려하여 달리 정할 수 있다.</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">24. \"본국\"이란 외국기업 설립의 준거가 된 법률이 제정된 국가를 말한다. 다만, 해당 국가를 본국으로 하는 것이 적당하지 않다고 한국거래소(이하 \"거래소\"라 한다)가 인정하는 경우에는 실질적인 소재지를 고려하여 달리 정할 수 있다.</span>",
    "option": {
     "alias": "listing-2-1-24"
    }
@@ -782,7 +782,7 @@
   {
    "id": "listing-2-1-45",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">45. \"자본전액잠식\"이란 자기자본이 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>이거나 부(-)인 상태를 말하며, 자본잠식률은 다음 산식에 따라 산정한 비율을 말한다.</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">45. \"자본전액잠식\"이란 자기자본이 영이거나 부(-)인 상태를 말하며, 자본잠식률은 다음 산식에 따라 산정한 비율을 말한다.</span>",
    "option": {
     "alias": "listing-2-1-45"
    }

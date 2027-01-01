@@ -19,7 +19,7 @@
   {
    "id": "listing-sub-83-1",
    "type": "normal",
-   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-87\">제87조</a>에 따라 외국기업이 제출하는 서류 등은 한국어로 작성하여야 한다. 다만, 거래소가 필요하다고 인정하는 경우에는 첨부 서류 등을 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>어로 작성할 수 있으며, 이 경우 한국어 요약본을 첨부하여야 한다.",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-87\">제87조</a>에 따라 외국기업이 제출하는 서류 등은 한국어로 작성하여야 한다. 다만, 거래소가 필요하다고 인정하는 경우에는 첨부 서류 등을 영어로 작성할 수 있으며, 이 경우 한국어 요약본을 첨부하여야 한다.",
    "option": {
     "alias": "listing-sub-83-1"
    }
@@ -144,7 +144,7 @@
   {
    "id": "listing-sub-85-3-5",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">5. <a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">법률</a>의 규정에 따라 업종이 전환된 경우</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 법률의 규정에 따라 업종이 전환된 경우</span>",
    "option": {
     "alias": "listing-sub-85-3-5"
    }

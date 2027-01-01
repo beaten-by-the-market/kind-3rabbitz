@@ -186,7 +186,7 @@
   {
    "id": "2-15",
    "type": "normal",
-   "content": "⑮ 이 편에서 \"본국\"이라 함은 상장외국법인의 설립시 준거가 된 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률이 제정된 국가를 말한다. 다만, 해당국을 본국으로 하는 것이 적당하지 아니하다고 인정하는 경우에는 거래소가 실질적인 소재지를 고려하여 달리 정할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "content": "⑮ 이 편에서 \"본국\"이라 함은 상장외국법인의 설립시 준거가 된 법률이 제정된 국가를 말한다. 다만, 해당국을 본국으로 하는 것이 적당하지 아니하다고 인정하는 경우에는 거래소가 실질적인 소재지를 고려하여 달리 정할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
    "option": {
     "alias": "2-15"
    }
@@ -378,7 +378,7 @@
   {
    "id": "3-1",
    "type": "normal",
-   "content": "① 이 편에서 적용하는 재무사항은 <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률/제2조\">제2조</a>제7호에 따른 감사인(이하 \"회계감사인\"이라 한다)의 감사결과 수정된 재무제표(지주회사 또는 지배회사인 코스닥시장상장법인의 경우에는 연결재무제표를 말한다. 이하 같다)에 따른다. 다만, 상장외국법인이 국제회계기준위원회가 제정한 국제회계기준 또는 미국 내에서 일반적으로 인정되는 회계처리기준(US GAAP)에 따라 재무제표를 작성하여 해당 법인의 본국 또는 해당 법인의 주권등이 상장된 국가의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 따라 회계감사를 받은 경우에는 해당 재무제표 및 해당 재무제표의 작성기준이 되는 회계처리기준에 의할 수 있다. <small>&lt;개정 2009. 1. 28., 2013. 2. 22., 2019. 5. 2.&gt;</small>",
+   "content": "① 이 편에서 적용하는 재무사항은 <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">외부감사법</a> <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률/제2조\">제2조</a>제7호에 따른 감사인(이하 \"회계감사인\"이라 한다)의 감사결과 수정된 재무제표(지주회사 또는 지배회사인 코스닥시장상장법인의 경우에는 연결재무제표를 말한다. 이하 같다)에 따른다. 다만, 상장외국법인이 국제회계기준위원회가 제정한 국제회계기준 또는 미국 내에서 일반적으로 인정되는 회계처리기준(US GAAP)에 따라 재무제표를 작성하여 해당 법인의 본국 또는 해당 법인의 주권등이 상장된 국가의 법률에 따라 회계감사를 받은 경우에는 해당 재무제표 및 해당 재무제표의 작성기준이 되는 회계처리기준에 의할 수 있다. <small>&lt;개정 2009. 1. 28., 2013. 2. 22., 2019. 5. 2.&gt;</small>",
    "option": {
     "alias": "3-1"
    }
@@ -863,7 +863,7 @@
   {
    "id": "6-1-2-na-6-ga",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:6em\">(가) 공개매수에 의한 출자. 다만, 외국기업이 발행한 주권을 대상으로 하는 외국 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 의한 공개매수의 경우 해당 국가에서 공개매수신고서 또는 이에 준하는 서류를 제출하는 때에 신고하여야 한다.</span>",
+   "content": "<span style=\"display:block;margin-left:6em\">(가) 공개매수에 의한 출자. 다만, 외국기업이 발행한 주권을 대상으로 하는 외국 법률에 의한 공개매수의 경우 해당 국가에서 공개매수신고서 또는 이에 준하는 서류를 제출하는 때에 신고하여야 한다.</span>",
    "option": {
     "alias": "6-1-2-na-6-ga"
    }
@@ -1407,7 +1407,7 @@
   {
    "id": "6-1-3-na-3",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제517조\">제517조</a> 또는 그 밖의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 의한 해산사유가 발생한 때</span>",
+   "content": "<span style=\"display:block;margin-left:4.5em\">(3) 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제517조\">제517조</a> 또는 그 밖의 법률에 의한 해산사유가 발생한 때</span>",
    "option": {
     "alias": "6-1-3-na-3"
    }
@@ -2612,7 +2612,7 @@
   {
    "id": "23-1",
    "type": "normal",
-   "content": "① 제20조 및 제21조의 규정에 의한 신고는 한글로 하여야 한다. 다만, 해당 상장외국법인이 불가피한 사유로 인하여 한글로 신고할 수 없다고 거래소가 인정하는 경우에는 해당 상장외국법인에게 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>어로 신고하게 한 후, 해당 상장외국법인이 동 사유가 해소된 때 지체없이 한글로 신고하도록 요구할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
+   "content": "① 제20조 및 제21조의 규정에 의한 신고는 한글로 하여야 한다. 다만, 해당 상장외국법인이 불가피한 사유로 인하여 한글로 신고할 수 없다고 거래소가 인정하는 경우에는 해당 상장외국법인에게 영어로 신고하게 한 후, 해당 상장외국법인이 동 사유가 해소된 때 지체없이 한글로 신고하도록 요구할 수 있다. <small>&lt;개정 2009. 1. 28.&gt;</small>",
    "option": {
     "alias": "23-1"
    }
@@ -3690,7 +3690,7 @@
   {
    "id": "37-2-3",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">3. <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률의 규정에 의한 파산, 해산 또는 회사의 회생절차 개시신청이나 사실상의 정리절차 개시</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 법률의 규정에 의한 파산, 해산 또는 회사의 회생절차 개시신청이나 사실상의 정리절차 개시</span>",
    "option": {
     "alias": "37-2-3"
    }
@@ -4039,7 +4039,7 @@
   {
    "id": "41-0-1",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">1. 공시내용이 「군사기밀보호법」 등의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 의하여 기밀에 해당되는 때</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 공시내용이 「군사기밀보호법」 등의 법률에 의하여 기밀에 해당되는 때</span>",
    "option": {
     "alias": "41-0-1"
    }
@@ -4369,7 +4369,7 @@
   {
    "id": "46-t0",
    "type": "normal",
-   "content": "코스닥시장상장법인은 한글로 공시한 후 5매매거래일(세칙으로 정하는 경우에는 3개월) 이내에 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>문으로 공시할 수 있다. <small>&lt;개정 2009. 1. 28., 2015. 7. 22., 2024. 11. 13.&gt;</small>"
+   "content": "코스닥시장상장법인은 한글로 공시한 후 5매매거래일(세칙으로 정하는 경우에는 3개월) 이내에 영문으로 공시할 수 있다. <small>&lt;개정 2009. 1. 28., 2015. 7. 22., 2024. 11. 13.&gt;</small>"
   },
   {
    "id": "47",
@@ -4815,7 +4815,7 @@
   {
    "id": "50_7-0-2-ra",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:3em\">라. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」<a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제517조\">제517조</a> 또는 그 밖의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 따른 해산사유가 발생한 때</span>",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」<a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제517조\">제517조</a> 또는 그 밖의 법률에 따른 해산사유가 발생한 때</span>",
    "option": {
     "alias": "50_7-0-2-ra"
    }
@@ -5205,7 +5205,7 @@
   {
    "id": "50_10-0-2-ra",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:3em\">라. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」<a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제517조\">제517조</a> 또는 그 밖의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률에 따른 해산사유가 발생한 때</span>",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」<a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제517조\">제517조</a> 또는 그 밖의 법률에 따른 해산사유가 발생한 때</span>",
    "option": {
     "alias": "50_10-0-2-ra"
    }
@@ -6059,7 +6059,7 @@
   {
    "id": "50_24-t0",
    "type": "normal",
-   "content": "기업성장집합투자증권 상장법인은 한글로 공시한 후 5매매거래일 이내에 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>문으로 공시할 수 있다."
+   "content": "기업성장집합투자증권 상장법인은 한글로 공시한 후 5매매거래일 이내에 영문으로 공시할 수 있다."
   },
   {
    "id": "50_24-t1",
@@ -13274,7 +13274,7 @@
   {
    "id": "listing-2-1-24",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">24. \"본국\"이란 외국기업 설립의 준거가 된 <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">법률</a>이 제정된 국가를 말한다. 다만, 해당 국가를 본국으로 하는 것이 적당하지 않다고 한국거래소(이하 \"거래소\"라 한다)가 인정하는 경우에는 실질적인 소재지를 고려하여 달리 정할 수 있다.</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">24. \"본국\"이란 외국기업 설립의 준거가 된 법률이 제정된 국가를 말한다. 다만, 해당 국가를 본국으로 하는 것이 적당하지 않다고 한국거래소(이하 \"거래소\"라 한다)가 인정하는 경우에는 실질적인 소재지를 고려하여 달리 정할 수 있다.</span>",
    "option": {
     "alias": "listing-2-1-24"
    }
@@ -13612,7 +13612,7 @@
   {
    "id": "listing-2-1-45",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">45. \"자본전액잠식\"이란 자기자본이 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>이거나 부(-)인 상태를 말하며, 자본잠식률은 다음 산식에 따라 산정한 비율을 말한다.</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">45. \"자본전액잠식\"이란 자기자본이 영이거나 부(-)인 상태를 말하며, 자본잠식률은 다음 산식에 따라 산정한 비율을 말한다.</span>",
    "option": {
     "alias": "listing-2-1-45"
    }
@@ -16086,7 +16086,7 @@
   {
    "id": "listing-32-2-2",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">2. 특별한 <a class=\"link\" href=\"https://www.law.go.kr/법령/주식회사등의외부감사에관한법률\">법률</a>에 따라 직접 설립된 법인</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 특별한 법률에 따라 직접 설립된 법인</span>",
    "option": {
     "alias": "listing-32-2-2"
    }
@@ -17497,7 +17497,7 @@
   {
    "id": "listing-51-1",
    "type": "normal",
-   "content": "① 보통주식 상장법인에 세칙으로 정하는 최대주주 변경이 발생하는 경우로서, 변경 후 최대주주가 법인 또는 조합 등의 외관을 가지고 있으나 실질적으로 영업활동을 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>위하지 않는 등 세칙으로 정하는 자에 해당하는 경우 변경 후 최대주주등(보통주식 상장법인의 임원에는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제401조의2\">제401조의2</a>제1항 각 호의 자를 포함한다)은 세칙으로 정하는 서류를 제출하는 날부터 1년 동안 다음 각 호의 주식등을 의무보유하여야 한다.",
+   "content": "① 보통주식 상장법인에 세칙으로 정하는 최대주주 변경이 발생하는 경우로서, 변경 후 최대주주가 법인 또는 조합 등의 외관을 가지고 있으나 실질적으로 영업활동을 영위하지 않는 등 세칙으로 정하는 자에 해당하는 경우 변경 후 최대주주등(보통주식 상장법인의 임원에는 「<a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">상법</a>」 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법/제401조의2\">제401조의2</a>제1항 각 호의 자를 포함한다)은 세칙으로 정하는 서류를 제출하는 날부터 1년 동안 다음 각 호의 주식등을 의무보유하여야 한다.",
    "option": {
     "alias": "listing-51-1"
    }
@@ -18088,7 +18088,7 @@
   {
    "id": "listing-54-1-3",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">3. 해산 등: 피흡수 합병 또는 파산선고 등으로 <a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">법률</a>에 따른 해산 사유가 발생한 경우 또는 주식의 포괄적 교환 등으로 다른 법인의 완전자회사가 되는 경우</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 해산 등: 피흡수 합병 또는 파산선고 등으로 법률에 따른 해산 사유가 발생한 경우 또는 주식의 포괄적 교환 등으로 다른 법인의 완전자회사가 되는 경우</span>",
    "option": {
     "alias": "listing-54-1-3"
    }
@@ -20402,7 +20402,7 @@
   {
    "id": "listing-73-2-8",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">8. 다른 회사의 주식의 소유, 영업·자산양수, 분할 또는 분할합병 등 합병 외의 사업활동을 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>위하는 사실이 확인된 경우</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">8. 다른 회사의 주식의 소유, 영업·자산양수, 분할 또는 분할합병 등 합병 외의 사업활동을 영위하는 사실이 확인된 경우</span>",
    "option": {
     "alias": "listing-73-2-8"
    }
@@ -24538,7 +24538,7 @@
   {
    "id": "listing-sub-17-1-3",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">3. 전문 경영인의 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>입 등 지배구조의 투명성을 확보하기 위한 경우</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 전문 경영인의 영입 등 지배구조의 투명성을 확보하기 위한 경우</span>",
    "option": {
     "alias": "listing-sub-17-1-3"
    }
@@ -25524,7 +25524,7 @@
   {
    "id": "listing-sub-24-1-3",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">3. 다음 각 목의 어느 하나에 따른 업무를 제외한 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>리를 목적으로 하는 업무에서 발생한 매출액이 최근 사업연도의 손익계산서를 기준으로 전체 매출액의 100분의 30 미만일 것</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 다음 각 목의 어느 하나에 따른 업무를 제외한 영리를 목적으로 하는 업무에서 발생한 매출액이 최근 사업연도의 손익계산서를 기준으로 전체 매출액의 100분의 30 미만일 것</span>",
    "option": {
     "alias": "listing-sub-24-1-3"
    }
@@ -26115,7 +26115,7 @@
   {
    "id": "listing-sub-30-3-3",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제2호 각 목에서 정하는 날 현재 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률\">법</a>률의 규정이나 매매, 그 밖의 계약에 따라 인도청구권 등의 대상이 되는 주식 또는 주식 관련 사채(권리행사로 증가할 주식을 기준으로 한다)</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">3. 제2호 각 목에서 정하는 날 현재 법률의 규정이나 매매, 그 밖의 계약에 따라 인도청구권 등의 대상이 되는 주식 또는 주식 관련 사채(권리행사로 증가할 주식을 기준으로 한다)</span>",
    "option": {
     "alias": "listing-sub-30-3-3"
    }
@@ -26435,7 +26435,7 @@
   {
    "id": "listing-sub-33-3-1",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">1. 보통주식 상장법인이 다음 각 목의 요건을 모두 충족하고, 우회상장 대상 법인이 국민경제의 균형 있는 발전과 자본시장의 효율적인 자금조달 기능을 해치거나 선량한 풍속, 그 밖의 사회질서에 반한다고 인정되는 업종을 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>위하지 않을 것</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 보통주식 상장법인이 다음 각 목의 요건을 모두 충족하고, 우회상장 대상 법인이 국민경제의 균형 있는 발전과 자본시장의 효율적인 자금조달 기능을 해치거나 선량한 풍속, 그 밖의 사회질서에 반한다고 인정되는 업종을 영위하지 않을 것</span>",
    "option": {
     "alias": "listing-sub-33-3-1"
    }
@@ -26523,7 +26523,7 @@
   {
    "id": "listing-sub-33-3-2-ma",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:3em\">마. 우회상장 대상 법인이 국민경제의 균형 있는 발전과 자본시장의 효율적인 자금조달 기능을 해치거나 선량한 풍속, 그 밖의 사회질서에 반한다고 인정되는 업종을 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>위하지 않을 것</span>",
+   "content": "<span style=\"display:block;margin-left:3em\">마. 우회상장 대상 법인이 국민경제의 균형 있는 발전과 자본시장의 효율적인 자금조달 기능을 해치거나 선량한 풍속, 그 밖의 사회질서에 반한다고 인정되는 업종을 영위하지 않을 것</span>",
    "option": {
     "alias": "listing-sub-33-3-2-ma"
    }
@@ -28985,7 +28985,7 @@
   {
    "id": "listing-sub-61-1-4",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">4. 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-56\">제56조</a>제1항제6호에 따른 주된 영업정지: 다음 각 목의 어느 하나에 해당하여 잔여 사업부문만으로 실질적인 영업을 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>위하기 어려운 경우. 이 경우 매출액을 기준으로 주된 영업을 판단하되, 거래소가 필요하다고 인정하는 경우에는 부가가치(액)을 기준으로 판단할 수 있다. <small>&lt;개정 2025. 7. 9.&gt;</small></span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4. 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-56\">제56조</a>제1항제6호에 따른 주된 영업정지: 다음 각 목의 어느 하나에 해당하여 잔여 사업부문만으로 실질적인 영업을 영위하기 어려운 경우. 이 경우 매출액을 기준으로 주된 영업을 판단하되, 거래소가 필요하다고 인정하는 경우에는 부가가치(액)을 기준으로 판단할 수 있다. <small>&lt;개정 2025. 7. 9.&gt;</small></span>",
    "option": {
     "alias": "listing-sub-61-1-4"
    }
@@ -29064,7 +29064,7 @@
   {
    "id": "listing-sub-61-1-4_2",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">4의2. 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-56\">제56조</a>제1항제6호의2에 따른 기술성장기업의 사업목적 추가·변경: 기술성장기업이 공시규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#6\">제6조</a>제1항제1호사목에 따른 사업목적의 추가·변경을 공시한 경우. 다만, 기존의 주된 사업과 유사한 범주의 사업이나 기존의 주된 사업에 부수적으로 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>위될 수 있는 사업으로의 사업목적 추가·변경은 제외한다. <small>&lt;신설 2026. 7. 1.&gt;</small></span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">4의2. 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-56\">제56조</a>제1항제6호의2에 따른 기술성장기업의 사업목적 추가·변경: 기술성장기업이 공시규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#6\">제6조</a>제1항제1호사목에 따른 사업목적의 추가·변경을 공시한 경우. 다만, 기존의 주된 사업과 유사한 범주의 사업이나 기존의 주된 사업에 부수적으로 영위될 수 있는 사업으로의 사업목적 추가·변경은 제외한다. <small>&lt;신설 2026. 7. 1.&gt;</small></span>",
    "option": {
     "alias": "listing-sub-61-1-4_2"
    }
@@ -29429,7 +29429,7 @@
   {
    "id": "listing-sub-62-11",
    "type": "normal",
-   "content": "⑪ 거래소는 상장적격성 실질심사를 객관적으로 수행할 수 있는 학계, <a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">법률</a>, 회계 등 전문가로 기업심사위원회를 구성하여야 한다. 이 경우 기업심사위원회의 운영에 관한 세부사항은 거래소가 따로 정한다.",
+   "content": "⑪ 거래소는 상장적격성 실질심사를 객관적으로 수행할 수 있는 학계, 법률, 회계 등 전문가로 기업심사위원회를 구성하여야 한다. 이 경우 기업심사위원회의 운영에 관한 세부사항은 거래소가 따로 정한다.",
    "option": {
     "alias": "listing-sub-62-11"
    }
@@ -30580,7 +30580,7 @@
   {
    "id": "listing-sub-83-1",
    "type": "normal",
-   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-87\">제87조</a>에 따라 외국기업이 제출하는 서류 등은 한국어로 작성하여야 한다. 다만, 거래소가 필요하다고 인정하는 경우에는 첨부 서류 등을 <a class=\"link\" href=\"https://www.law.go.kr/법령/자본시장과금융투자업에관한법률시행령\">영</a>어로 작성할 수 있으며, 이 경우 한국어 요약본을 첨부하여야 한다.",
+   "content": "① 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-87\">제87조</a>에 따라 외국기업이 제출하는 서류 등은 한국어로 작성하여야 한다. 다만, 거래소가 필요하다고 인정하는 경우에는 첨부 서류 등을 영어로 작성할 수 있으며, 이 경우 한국어 요약본을 첨부하여야 한다.",
    "option": {
     "alias": "listing-sub-83-1"
    }
@@ -30705,7 +30705,7 @@
   {
    "id": "listing-sub-85-3-5",
    "type": "normal",
-   "content": "<span style=\"display:block;margin-left:1.5em\">5. <a class=\"link\" href=\"https://www.law.go.kr/법령/상법\">법률</a>의 규정에 따라 업종이 전환된 경우</span>",
+   "content": "<span style=\"display:block;margin-left:1.5em\">5. 법률의 규정에 따라 업종이 전환된 경우</span>",
    "option": {
     "alias": "listing-sub-85-3-5"
    }
