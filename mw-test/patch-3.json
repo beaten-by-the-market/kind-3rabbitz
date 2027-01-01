@@ -1,0 +1,20 @@
+{
+ "elements": [
+  {
+   "id": "listing-54-1-13-ga-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">1) 1,000원 이상인 상태가 10일 이상 계속될 것 <small>&lt;신설 2026. 12. 16.&gt;</small></span>",
+   "option": {
+    "alias": "listing-54-1-13-ga-1"
+   }
+  },
+  {
+   "id": "listing-54-1-13-ga-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:4.5em\">2) 1,000원 이상인 일수가 30일 이상일 것 <small>&lt;신설 2026. 12. 16.&gt;</small></span>",
+   "option": {
+    "alias": "listing-54-1-13-ga-2"
+   }
+  }
+ ]
+}

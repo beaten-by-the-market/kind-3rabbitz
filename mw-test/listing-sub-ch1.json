@@ -3,7 +3,7 @@
   {
    "id": "note-listing-sub-ch1",
    "type": "normal",
-   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정 시행세칙(2026년 10월 2일 시행, 규정 제2514호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정 시행세칙(2027년 1월 1일 시행, 규정 제2531호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
    "option": {
     "alias": "note-listing-sub-ch1"
    }
@@ -1311,6 +1311,14 @@
    "content": "<span style=\"display:block;margin-left:3em\">다. 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-54\">제54조</a>제1항제4호·제12호·제13호의 상장폐지 사유에 해당하는 경우: 해당 사유 확인일의 다음 날부터 상장폐지 사유를 해소한 날까지 매매거래를 정지할 것 <small>&lt;신설 2026. 9. 9.&gt;</small></span>",
    "option": {
     "alias": "listing-sub-19-1-2-da"
+   }
+  },
+  {
+   "id": "listing-sub-19-1-2-ra",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:3em\">라. 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-54\">제54조</a>제1항제12호의 시가총액 미달 또는 같은 항 제13호의 주가 미달 사유가 발생한 경우로서 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-55\">제55조</a>제1항제7호의2 또는 같은 항 제7호의3에 따른 이의신청에 따라 개선기간을 부여하는 경우: 개선기간 시작일부터 매매거래정지를 해제할 것 <small>&lt;신설 2026. 12. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-19-1-2-ra"
    }
   },
   {

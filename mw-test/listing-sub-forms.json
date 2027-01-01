@@ -3,7 +3,7 @@
   {
    "id": "note-listing-sub-forms",
    "type": "normal",
-   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정 시행세칙(2026년 10월 2일 시행, 규정 제2514호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정 시행세칙(2027년 1월 1일 시행, 규정 제2531호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
    "option": {
     "alias": "note-listing-sub-forms"
    }
@@ -72,7 +72,7 @@
   {
    "id": "listing-sub-table-7",
    "type": "normal",
-   "content": "[별표 7] 업종별 질적심사기준 (기업의 계속성) <small>&lt;개정 2023.12.28,2025. 12. 30.,2026. 7. 1.,2026. 7. 31.&gt;</small>",
+   "content": "[별표 7] 업종별 질적심사기준 (기업의 계속성) <small>&lt;개정 2023.12.28,2025. 12. 30.,2026. 7. 1.,2026. 7. 31.,2026. 12. 31.&gt;</small>",
    "option": {
     "alias": "listing-sub-table-7"
    }
@@ -96,7 +96,7 @@
   {
    "id": "listing-sub-table-10",
    "type": "normal",
-   "content": "[별표 10] 관리종목 지정·해제 시기 <small>&lt;개정 2022.12.9, 2025. 7. 9, 2025. 11. 24.,2026. 3. 16.,2026. 7. 1.&gt;</small>",
+   "content": "[별표 10] 관리종목 지정·해제 시기 <small>&lt;개정 2022.12.9, 2025. 7. 9, 2025. 11. 24.,2026. 3. 16.,2026. 7. 1.,2026. 12. 31.&gt;</small>",
    "option": {
     "alias": "listing-sub-table-10"
    }
@@ -523,6 +523,14 @@
    "content": "[별지 제45호 서식] 상장계약위약금 부과 통지서 <small>&lt;신설 2026. 7. 31.&gt;</small>",
    "option": {
     "alias": "listing-sub-form-45"
+   }
+  },
+  {
+   "id": "listing-sub-form-46",
+   "type": "normal",
+   "content": "[별지 제46호 서식] 이익요건 충족 여부 확인을 위한 상장폐지 유예 신청서 <small>&lt;신설 2026. 12. 31.&gt;</small>",
+   "option": {
+    "alias": "listing-sub-form-46"
    }
   }
  ]

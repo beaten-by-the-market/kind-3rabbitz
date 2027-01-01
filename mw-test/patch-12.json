@@ -1,0 +1,20 @@
+{
+ "elements": [
+  {
+   "id": "listing-sub-60-3-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-54\">제54조</a>제1항제1호의 감사인 의견 미달 사유에 해당하는 경우에는 특별한 사유가 없는 한 개선기간은 1년을 초과할 수 없다. <small>&lt;신설 2026. 12. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-60-3-1"
+   }
+  },
+  {
+   "id": "listing-sub-60-3-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-54\">제54조</a>제1항제12호의 시가총액 미달 사유 또는 같은 항 제13호의 주가 미달 사유에 해당하는 경우에는 특별한 사유가 없는 한 개선기간은 120일(해당 종목의 매매거래일을 기준으로 한다. 다만, 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-54\">제54조</a>제1항제12호의2 각 목의 어느 하나라도 충족하지 못하는 것이 확정된 날의 다음날부터는 해당 종목의 매매거래정지일을 포함한다)로 한다. <small>&lt;신설 2026. 12. 31.&gt;</small></span>",
+   "option": {
+    "alias": "listing-sub-60-3-2"
+   }
+  }
+ ]
+}

@@ -3,7 +3,7 @@
   {
    "id": "note-listing-sub-addenda",
    "type": "normal",
-   "content": "2026년 12월 30일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정 시행세칙(2026년 10월 2일 시행, 규정 제2514호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
+   "content": "2027년 1월 1일 <a class=\"link\" href=\"https://rule.krx.co.kr\">KRX 법무포털(rule.krx.co.kr)</a>에서 가져온 코스닥시장 상장규정 시행세칙(2027년 1월 1일 시행, 규정 제2531호)입니다. 효력이 있는 원문은 법무포털에서 확인하세요.",
    "option": {
     "alias": "note-listing-sub-addenda"
    }
@@ -959,6 +959,78 @@
    "id": "listing-sub-b2514-t0",
    "type": "normal",
    "content": "이 세칙은 2026년 10월 2일부터 시행한다."
+  },
+  {
+   "id": "listing-sub-b2531",
+   "type": "heading1",
+   "content": "부칙 &lt;제2531호, 2026. 12. 31.&gt;",
+   "option": {
+    "alias": "listing-sub-b2531"
+   }
+  },
+  {
+   "id": "listing-sub-b2531-1",
+   "type": "normal",
+   "content": "제1조(시행일)이 세칙은 2027년 1월 1일부터 시행한다.",
+   "option": {
+    "alias": "listing-sub-b2531-1"
+   }
+  },
+  {
+   "id": "listing-sub-b2531-2",
+   "type": "normal",
+   "content": "제2조(질적 심사기준에 관한 적용례)별표7 제4호, 제9호 및 제10호의 개정규정은 이 세칙 시행일 이후 상장예비심사를 신청하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-sub-b2531-2"
+   }
+  },
+  {
+   "id": "listing-sub-b2531-3",
+   "type": "normal",
+   "content": "제3조(관리종목 지정해제에 관한 적용례 및 경과조치)① 별표 10 제1호의5) 및 5의2)의 개정규정은 다음 각 호의 어느 하나에 해당하는 법인부터 적용한다.",
+   "option": {
+    "alias": "listing-sub-b2531-3"
+   }
+  },
+  {
+   "id": "listing-sub-b2531-3-0-1",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">1. 이 세칙 시행 이후 규정 <a class=\"link\" href=\"/r/document/always_present/541206ab686d5b58#listing-53\">제53조</a>제1항제5호·제5호의2 또는 제67조제1항(시가총액 미달 또는 주가 미달에 따른 경우로 한정한다)에 따라 관리종목으로 지정되는 법인</span>",
+   "option": {
+    "alias": "listing-sub-b2531-3-0-1"
+   }
+  },
+  {
+   "id": "listing-sub-b2531-3-0-2",
+   "type": "normal",
+   "content": "<span style=\"display:block;margin-left:1.5em\">2. 규정 제2524호 「코스닥시장 상장규정 일부개정규정」부칙(이하 ‘규정 부칙’이라 한다)제2조제2항본문 또는 제3조제2항에 따라 관리종목으로 지정된 것으로 보는 법인</span>",
+   "option": {
+    "alias": "listing-sub-b2531-3-0-2"
+   }
+  },
+  {
+   "id": "listing-sub-b2531-3-2",
+   "type": "normal",
+   "content": "② 규정 부칙 제2조제3항 또는 제3조제3항에 따라 관리종목지정을 해제하는 경우에는 각각 종전의 별표 10 제1호의5) 또는 5의2)에 따르되, 이 세칙 시행 전에 관리종목으로 지정된 후 90일(해당 종목의 매매거래일을 기준으로 한다) 이내에 충족하여야 한다. 이 경우 90일의 기간과 연속 일수는 이 세칙 시행 전후를 통산한다.",
+   "option": {
+    "alias": "listing-sub-b2531-3-2"
+   }
+  },
+  {
+   "id": "listing-sub-b2531-3-3",
+   "type": "normal",
+   "content": "③ 규정 부칙 제4조제2항에 따라 관리종목 지정을 해제하는 경우 시가총액의 충족여부는 2028년 1월 1일 이후에도 기존의 시가총액 기준으로 판단하며, 연속 일수와 누적 일수는 2028년 1월 1일 전후를 통산한다.",
+   "option": {
+    "alias": "listing-sub-b2531-3-3"
+   }
+  },
+  {
+   "id": "listing-sub-b2531-4",
+   "type": "normal",
+   "content": "제4조(상장적격성 실질심사 기준 관련 경과조치)이 세칙 시행 전에 이루어진 종전의 세칙 제61조제1항제3호가목의 \"검찰의 기소\" 또는 같은 호 나목의 \"검찰 고발·통보\"는 각각 개정세칙 제61조제1항제3호가목의 \"검사의 공소제기\" 또는 같은 호 나목의 \"수사기관에의 고발·통보\"에 해당하는 것으로 본다.",
+   "option": {
+    "alias": "listing-sub-b2531-4"
+   }
   }
  ]
 }
